@@ -15,8 +15,7 @@ from pathlib import Path
 
 from lib.retrieval import keyword_filter
 
-BOOK = Path(__file__).resolve().parents[2]
-DATA = BOOK / "examples" / "data" / "railway"
+DATA = Path(__file__).resolve().parents[1] / "data" / "railway"  # examples/data/: the examples run from their own folder
 
 # Answer forms follow the task files' answer types: a number, yes or no, a clause ID, a station or traveller ID, a
 # date, a word, or the declined form (plan 7.1). The tool rule names the requests that call for a tool.
