@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 1667,
+ "finish_reason": "stop",
+ "item_id": "tools-0024",
+ "job_id": "tools-4b/list-6/tools-0024",
+ "key": "5386617c4b40a11b3cb2e769ab869bfbab883b5d535732a479060d5887f406ab",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1667,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "list-6",
+ "split": "dev"
+}

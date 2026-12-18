@@ -1,0 +1,19 @@
+recorded 4B, dev items in the comparison: 20
+recorded 4B, dev items in the comparison, unanswerable: 10
+recorded 4B, dev items in the comparison, answerable: 10
+recorded 4B, unanswerable items, distinct underlying questions, out of 10: 5
+recorded 4B, false answers without the decline rule, replies that are no, out of 10: 10
+recorded 4B, false answers without the decline rule, other replies, out of 10: 0
+recorded 4B, false declines with the decline rule, answerable items, out of 10: 4
+recorded 4B, false declines with the decline rule, gold clause in the top five, out of 4: 1
+false answers, unanswerable, with the decline rule: 0.000 (95% interval 0.000 to 0.000; n = 10; recorded 4B; dev, unanswerable)
+false answers, unanswerable, without the decline rule: 1.000 (95% interval 1.000 to 1.000; n = 10; recorded 4B; dev, unanswerable)
+false answers, without the rule minus with it: +1.000 (95% interval 1.000 to 1.000; n = 10 paired; recorded 4B; dev, unanswerable)
+false declines, answerable, with the decline rule: 0.400 (95% interval 0.100 to 0.700; n = 10; recorded 4B; dev, answerable)
+false declines, answerable, without the decline rule: 0.000 (95% interval 0.000 to 0.000; n = 10; recorded 4B; dev, answerable)
+false declines, without the rule minus with it: -0.400 (95% interval -0.700 to -0.100; n = 10 paired; recorded 4B; dev, answerable)
+accuracy, prose with the decline rule: 0.650 (95% interval 0.450 to 0.850; n = 20; recorded 4B; dev, all 20)
+accuracy, JSON with the decline rule: 0.750 (95% interval 0.550 to 0.900; n = 20; recorded 4B; dev, all 20)
+accuracy, without the decline rule: 0.300 (95% interval 0.100 to 0.500; n = 20; recorded 4B; dev, all 20)
+accuracy, JSON minus prose: no difference this run can detect at n = 20: +0.100 (95% interval 0.000 to 0.250; n = 20 paired; recorded 4B; dev, all 20)
+accuracy, without the rule minus prose: no difference this run can detect at n = 20: -0.350 (95% interval -0.650 to 0.000; n = 20 paired; recorded 4B; dev, all 20)

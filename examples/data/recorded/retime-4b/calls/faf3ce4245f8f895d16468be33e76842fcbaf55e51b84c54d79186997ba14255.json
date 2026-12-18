@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 10,
+ "evaluated_tokens": 11625,
+ "finish_reason": "stop",
+ "item_id": "history-0056",
+ "job_id": "retime-4b/v0-12288/history-0056",
+ "key": "faf3ce4245f8f895d16468be33e76842fcbaf55e51b84c54d79186997ba14255",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 11625,
+ "reply": "2027-02-04",
+ "reused_tokens": 0,
+ "setting": "v0-12288",
+ "split": "dev"
+}

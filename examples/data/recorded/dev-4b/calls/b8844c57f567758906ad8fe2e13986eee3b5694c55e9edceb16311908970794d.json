@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 8,
+ "evaluated_tokens": 1621,
+ "finish_reason": "stop",
+ "item_id": "policy-0003",
+ "job_id": "dev-4b-b8844c57f567",
+ "key": "b8844c57f567758906ad8fe2e13986eee3b5694c55e9edceb16311908970794d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1621,
+ "reply": "<answer>\nyes\n</answer>",
+ "reused_tokens": 0,
+ "setting": "hand-tuned",
+ "split": "dev"
+}

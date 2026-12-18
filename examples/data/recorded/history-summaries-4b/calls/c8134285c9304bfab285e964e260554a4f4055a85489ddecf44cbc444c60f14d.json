@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 124,
+ "evaluated_tokens": 1966,
+ "finish_reason": "stop",
+ "item_id": "late-18",
+ "job_id": "history-summaries-4b/summary-write/late-18",
+ "key": "c8134285c9304bfab285e964e260554a4f4055a85489ddecf44cbc444c60f14d",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1966,
+ "reply": "Travel date: 2027-02-13  \nPassengers: 2  \nStations: Linden Hollow to Kestrel Lane  \nTicket class: Standard or First (available)  \nRailcard: Young Railcard (eligible for discounts)  \nStep-free access: Available on all listed options  \nBuffet: Not available on Quennel Line  \nLuggage rules: Not applicable (Quennel Line has no buffet; luggage policy not specified)  \nQuiet carriage: Not available on Mardell Line (no data)  \nTollmere Line step-free: Not confirmed; data unavailable.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

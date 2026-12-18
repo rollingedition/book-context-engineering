@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 4083,
+ "finish_reason": "stop",
+ "item_id": "history-0089",
+ "job_id": "budget-v0/history-0089",
+ "key": "9960bb68f5cd3d94dd340d7aabb63b1cfde183bf23c9c0ddb4d709701d37cabe",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 4083,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "v0-budget-4096",
+ "split": "dev"
+}

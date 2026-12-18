@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 55,
+ "evaluated_tokens": 2574,
+ "finish_reason": "stop",
+ "item_id": "tools-0068",
+ "job_id": "tools-0-6b/count-12/tools-0068",
+ "key": "b58f04b2dbed134b7fe2bfde2cdad11d575f5aab6a2008b9a069096633a484a0",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 2574,
+ "reply": "{\"name\": \"report_lost_property\", \"arguments\": {\"traveller_id\": \"t-001\", \"station\": \"st-001\", \"date\": \"2023-04-01\", \"item\": \"refund\"}}",
+ "reused_tokens": 0,
+ "setting": "count-12",
+ "split": "dev"
+}

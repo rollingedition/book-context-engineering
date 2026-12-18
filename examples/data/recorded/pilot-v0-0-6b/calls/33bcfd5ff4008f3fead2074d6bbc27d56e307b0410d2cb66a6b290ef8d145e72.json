@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 58,
+ "evaluated_tokens": 13048,
+ "finish_reason": "stop",
+ "item_id": "tools-0026",
+ "job_id": "pilot-v0/tools-0026",
+ "key": "33bcfd5ff4008f3fead2074d6bbc27d56e307b0410d2cb66a6b290ef8d145e72",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 13048,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2027-02-08\", \"destination\": \"Elm Tarn\", \"origin\": \"Osier Bank\", \"passengers\": 6, \"railcard\": \"senior\"}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

@@ -1,0 +1,30 @@
+calls in the day: 500
+policy questions in the day: 407
+tool requests in the day: 93
+changing-first, prompt tokens: 750,440
+changing-first, reused tokens: 11,091
+changing-first, reused share: 0.015
+stable-first, prompt tokens: 746,868
+stable-first, reused tokens: 241,687
+stable-first, reused share: 0.324
+largest prompt in the day, either layout: 1,754 tokens
+gaps longer than five minutes: 86 of 499 gaps
+Anthropic, five-minute cache, changing-first input cost (no cache is one): 1.241
+Anthropic, five-minute cache, changing-first reused share at most: 0.008
+Anthropic, five-minute cache, stable-first input cost (no cache is one): 0.946
+Anthropic, five-minute cache, stable-first reused share at most: 0.265
+Anthropic, one-hour cache, changing-first input cost (no cache is one): 1.985
+Anthropic, one-hour cache, changing-first reused share at most: 0.008
+Anthropic, one-hour cache, stable-first input cost (no cache is one): 1.394
+Anthropic, one-hour cache, stable-first reused share at most: 0.319
+OpenAI, automatic cache, changing-first reused share at most: 0.008
+OpenAI, automatic cache, stable-first reused share at most: 0.015
+Google, implicit cache, changing-first reused share at most: 0.000
+Google, implicit cache, stable-first reused share at most: 0.000
+changing-first share so far after one hundred calls: 0.017
+stable-first share so far after one hundred calls: 0.327
+changing-first share so far after two hundred and fifty calls: 0.023
+stable-first share so far after two hundred and fifty calls: 0.332
+changing-first share so far after five hundred calls: 0.015
+stable-first share so far after five hundred calls: 0.324
+figure: figures/reused-share-by-layout.svg

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 1012,
+ "finish_reason": "stop",
+ "item_id": "policy-0039",
+ "job_id": "instructions-0-6b/prose/policy-0039",
+ "key": "5737e1febc6f48f450fdef1b34399fdf092aa27fd94a4a553ebc42201dd1a855",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1012,
+ "reply": "yes",
+ "reused_tokens": 0,
+ "setting": "prose",
+ "split": "dev"
+}

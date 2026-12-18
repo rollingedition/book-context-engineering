@@ -1,0 +1,7 @@
+largest of the four, prompt tokens: 2,175
+policy-0140, reply 'yes', gold 'no', wrong, prompt tokens 1,011, clear
+policy-0050, reply 'yes', gold '46', wrong, prompt tokens 1,765, clear
+policy-0183, reply '[2.4, tariff-2027-01, in force from 2027-01-04] The published', gold '2.4', wrong, prompt tokens 2,142, clear
+policy-0144, reply '[4.1, tariff-2027-01, in force from 2027-01-04] YES', gold '2.80', wrong, prompt tokens 2,175, clear
+live 0.6B, no tools, correct out of 4: 0
+near ties, first answer token under 0.2 logits apart, out of 4: 0

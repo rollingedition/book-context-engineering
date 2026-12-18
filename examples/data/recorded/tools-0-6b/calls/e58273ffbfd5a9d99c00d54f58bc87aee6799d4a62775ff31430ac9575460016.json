@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 38,
+ "evaluated_tokens": 1444,
+ "finish_reason": "stop",
+ "item_id": "tools-0024",
+ "job_id": "tools-0-6b/retrieve-top-5/tools-0024",
+ "key": "e58273ffbfd5a9d99c00d54f58bc87aee6799d4a62775ff31430ac9575460016",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1444,
+ "reply": "{\"name\": \"quote_season_fare\", \"arguments\": {\"destination\": \"st-011\", \"months\": 1, \"origin\": \"st-015\"}}",
+ "reused_tokens": 0,
+ "setting": "retrieve-top-5",
+ "split": "dev"
+}

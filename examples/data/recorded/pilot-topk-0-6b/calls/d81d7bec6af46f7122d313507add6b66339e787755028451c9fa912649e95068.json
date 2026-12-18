@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 22,
+ "evaluated_tokens": 2947,
+ "finish_reason": "stop",
+ "item_id": "policy-0159",
+ "job_id": "pilot-topk/policy-0159",
+ "key": "d81d7bec6af46f7122d313507add6b66339e787755028451c9fa912649e95068",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2947,
+ "reply": "{\"name\": \"yes\", \"arguments\": {\"railcard\": \"2027-01\"}}",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 67,
+ "evaluated_tokens": 2054,
+ "finish_reason": "stop",
+ "item_id": "tools-0112",
+ "job_id": "pilot-v0/tools-0112",
+ "key": "9123838387c92e0c3ade9fc50b0b3bc3c5001ceb09e1fcc5e31b3e28d91c02b3",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 2054,
+ "reply": "{\"name\": \"set_alert\", \"arguments\": {\"date\": \"2027-01-21\", \"origin\": \"Larkspur Mere\", \"destination\": \"Linden Hollow\", \"traveller_id\": \"t-00472\", \"delay_minutes\": 59}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

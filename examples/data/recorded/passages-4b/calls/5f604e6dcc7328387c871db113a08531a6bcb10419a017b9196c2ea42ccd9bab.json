@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 2048,
+ "finish_reason": "stop",
+ "item_id": "policy-0169",
+ "job_id": "passages-4b/position-last/policy-0169",
+ "key": "5f604e6dcc7328387c871db113a08531a6bcb10419a017b9196c2ea42ccd9bab",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2048,
+ "reply": "no",
+ "reused_tokens": 0,
+ "setting": "position-last",
+ "split": "dev"
+}

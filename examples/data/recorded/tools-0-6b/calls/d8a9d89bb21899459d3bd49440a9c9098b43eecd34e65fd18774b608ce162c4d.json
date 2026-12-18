@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 40,
+ "evaluated_tokens": 959,
+ "finish_reason": "stop",
+ "item_id": "tools-0040",
+ "job_id": "tools-0-6b/near-miss-wording-1/tools-0040",
+ "key": "d8a9d89bb21899459d3bd49440a9c9098b43eecd34e65fd18774b608ce162c4d",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 959,
+ "reply": "{\"name\": \"change_booking\", \"arguments\": {\"booking_ref\": \"bk-680945\", \"new_date\": \"2027-01-28\"}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-1",
+ "split": "dev"
+}

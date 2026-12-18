@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 49,
+ "evaluated_tokens": 6030,
+ "finish_reason": "stop",
+ "item_id": "tools-0005",
+ "job_id": "tools-0-6b/count-48/tools-0005",
+ "key": "89ce9f1633b29b1341795e48ccf0fda46410032c47f58a24bfa8668f0a5df8e9",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 6030,
+ "reply": "{\"name\": \"claim_delay_compensation\", \"arguments\": {\"booking_ref\": \"bk-505515\", \"traveller_id\": \"t-00206\", \"delay_minutes\": 47}}",
+ "reused_tokens": 0,
+ "setting": "count-48",
+ "split": "dev"
+}

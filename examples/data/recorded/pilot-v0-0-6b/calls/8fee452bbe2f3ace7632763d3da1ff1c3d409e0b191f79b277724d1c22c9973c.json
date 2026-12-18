@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 52,
+ "evaluated_tokens": 7152,
+ "finish_reason": "stop",
+ "item_id": "tools-0057",
+ "job_id": "pilot-v0/tools-0057",
+ "key": "8fee452bbe2f3ace7632763d3da1ff1c3d409e0b191f79b277724d1c22c9973c",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 7152,
+ "reply": "{\"name\": \"quote_season_ticket\", \"arguments\": {\"traveller_id\": \"t-00419\", \"origin\": \"st-LindenHollow\", \"destination\": \"st-ThistleCombe\", \"months\": 1}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

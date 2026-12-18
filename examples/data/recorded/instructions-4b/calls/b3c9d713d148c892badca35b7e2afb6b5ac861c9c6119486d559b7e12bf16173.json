@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 992,
+ "finish_reason": "stop",
+ "item_id": "policy-0191",
+ "job_id": "instructions-4b/prose-no-decline/policy-0191",
+ "key": "b3c9d713d148c892badca35b7e2afb6b5ac861c9c6119486d559b7e12bf16173",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 992,
+ "reply": "no",
+ "reused_tokens": 0,
+ "setting": "prose-no-decline",
+ "split": "dev"
+}

@@ -1,0 +1,11 @@
+accuracy, top 1: 0.500 (95% interval 0.250 to 0.750; n = 20; recorded 4B; dev, all 20)
+accuracy, top 1, every gold clause in the top k: 0.889 (95% interval 0.667 to 1.000; n = 9; recorded 4B; dev, present)
+prompt tokens, top 1, mean: 290
+accuracy, top 3: 0.500 (95% interval 0.300 to 0.750; n = 20; recorded 4B; dev, all 20)
+accuracy, top 3, every gold clause in the top k: 0.833 (95% interval 0.583 to 1.000; n = 12; recorded 4B; dev, present)
+prompt tokens, top 3, mean: 597
+accuracy, top 5: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 4B; dev, all 20)
+accuracy, top 5, every gold clause in the top k: 0.714 (95% interval 0.500 to 0.929; n = 14; recorded 4B; dev, present)
+prompt tokens, top 5, mean: 914
+accuracy, top 3 minus top 1: no difference this run can detect at n = 20: +0.000 (95% interval -0.200 to 0.200; n = 20 paired; recorded 4B; dev, all 20)
+accuracy, top 5 minus top 1: no difference this run can detect at n = 20: +0.050 (95% interval -0.200 to 0.300; n = 20 paired; recorded 4B; dev, all 20)

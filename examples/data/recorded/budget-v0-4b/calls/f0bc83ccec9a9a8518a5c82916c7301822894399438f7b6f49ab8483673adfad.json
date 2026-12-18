@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 68,
+ "evaluated_tokens": 2050,
+ "finish_reason": "stop",
+ "item_id": "tools-0112",
+ "job_id": "budget-v0/tools-0112",
+ "key": "f0bc83ccec9a9a8518a5c82916c7301822894399438f7b6f49ab8483673adfad",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 2050,
+ "reply": "{\"name\": \"set_alert\", \"arguments\": {\"traveller_id\": \"t-00472\", \"origin\": \"st-001\", \"destination\": \"st-002\", \"date\": \"2027-01-21\", \"delay_minutes\": 59}}",
+ "reused_tokens": 0,
+ "setting": "v0-budget-4096",
+ "split": "dev"
+}

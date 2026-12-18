@@ -1,0 +1,23 @@
+dev subset: 20 answerable policy items of split dev, in item-ID order; n = 20
+scoring: an unparsed reply counts as wrong
+rendered for the first dev item, no model call:
+default adapter with no adapter set: XMLAdapter, use_native_function_calling = True
+ChatAdapter, system message lines: 21
+ChatAdapter, instruction starts at system line: 19
+ChatAdapter, system message first lines: Your input fields are: | 1. `context` (str):  | 2. `question` (str):
+ChatAdapter, user message first line: '[[ ## context ## ]]'
+ChatAdapter, user message last line: 'Respond with the corresponding output fields, starting with '
+XMLAdapter, system message lines: 13
+XMLAdapter, instruction starts at system line: 11
+XMLAdapter, system message first lines: Your input fields are: | 1. `context` (str):  | 2. `question` (str):
+XMLAdapter, user message first line: '<context>'
+XMLAdapter, user message last line: 'Use this format for text outputs. Put field tags on separate'
+ChatAdapter, prompt tokens: median 1,619, largest 1,760 (n = 20)
+ChatAdapter, replies parsed: 20 of 20
+ChatAdapter, accuracy: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 4B; dev)
+XMLAdapter, prompt tokens: median 1,597, largest 1,738 (n = 20)
+XMLAdapter, replies parsed: 17 of 20
+XMLAdapter, accuracy: 0.550 (95% interval 0.300 to 0.750; n = 20; recorded 4B; dev)
+prompt tokens, XMLAdapter minus ChatAdapter, per item: fewer on 20, more on 0, equal on 0; n = 20
+expected before the number: a paired difference on 20 items is not expected to show at n = 20 (about 0.3 or more would)
+accuracy, XMLAdapter minus ChatAdapter: no difference this run can detect at n = 20: +0.000 (95% interval -0.200 to 0.200; n = 20 paired; recorded 4B; dev)

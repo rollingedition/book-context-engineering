@@ -1,0 +1,7 @@
+# The recording runtime for Context Engineering's recorded calls (recordings/queue.py). Pins as used on 2026-12-17.
+# llama-cpp-python is built from source, with CPU only; that takes about 4.5 minutes:
+#   pip install --no-binary llama-cpp-python llama-cpp-python==0.3.38
+llama-cpp-python==0.3.38
+jinja2==3.1.6
+tokenizers==0.23.3
+numpy==2.5.5

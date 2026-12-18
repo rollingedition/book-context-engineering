@@ -1,0 +1,101 @@
+{
+ "files": [
+  {
+   "bytes": 674,
+   "path": "DATA_CARD.md",
+   "sha256": "884eddf47f84c99be1e65c81d975c145bb94629ea4fe7080d92bec5037f3ccfb"
+  },
+  {
+   "bytes": 241,
+   "path": "LICENSE",
+   "sha256": "ba32f5d6abc99abaa77c17600bee41c18f1405309d9a3d0bded0688093858b3d"
+  },
+  {
+   "bytes": 1779035,
+   "path": "conversations/history.jsonl",
+   "sha256": "32ab60fb4e32882eb2889977ae49e4d3e323b4e29bdcf8deec7ca6ab1dd1ee96"
+  },
+  {
+   "bytes": 44057,
+   "path": "conversations/sessions.jsonl",
+   "sha256": "3199b8ec49a3ab843af46a8e275654014060cb64dc0541a68b6d129609e6b051"
+  },
+  {
+   "bytes": 10697,
+   "path": "conversations/token_counts.json",
+   "sha256": "9370f53b985777eca57b1d89008faea581e070d9e7786779cc143748c3463b85"
+  },
+  {
+   "bytes": 1262,
+   "path": "network/lines.json",
+   "sha256": "abe920093123629b6f7d613d1d7f532c4d49d4b2c99faff48e55cdc44b945b91"
+  },
+  {
+   "bytes": 3138,
+   "path": "network/stations.json",
+   "sha256": "b827db76056aed7ede943430f306c39eb22706875057b11d31ec99aa190edde6"
+  },
+  {
+   "bytes": 173,
+   "path": "tariff/amended.json",
+   "sha256": "52096054d33f22bae64ee057786c9fdedb861bd87d66c08b15aa410a524f8b4d"
+  },
+  {
+   "bytes": 298830,
+   "path": "tariff/clauses.jsonl",
+   "sha256": "d82d33613c00b73121e031acb67f0b8f65db20083085c31ef02388ea49686ff2"
+  },
+  {
+   "bytes": 117082,
+   "path": "tariff/tariff-2027-01.txt",
+   "sha256": "f2c6fa315f4e48cc21c26a7d22637b210ff2bdcdd605925f6581d260106bc447"
+  },
+  {
+   "bytes": 117094,
+   "path": "tariff/tariff-2027-07.txt",
+   "sha256": "2856f8a5b3a9c9c454f66b5dec22ba9e95f1bd5bac8d41cd8316babf19c856ba"
+  },
+  {
+   "bytes": 23681,
+   "path": "tasks/history.jsonl",
+   "sha256": "7a4fbb71659bb5f6eeac908e4ff695bb262abfbbd210b1f22c569c72605be0b9"
+  },
+  {
+   "bytes": 14611,
+   "path": "tasks/memory.jsonl",
+   "sha256": "f7a0c1f47c5ff9eff645c5819320528a079c5422125b7ee2cc79f57eed3eb44f"
+  },
+  {
+   "bytes": 70674,
+   "path": "tasks/policy.jsonl",
+   "sha256": "5e645eab16fb8ecf7f85714fdc31641d77295a21ce40a877bc823b9e96d3636d"
+  },
+  {
+   "bytes": 39194,
+   "path": "tasks/tools.jsonl",
+   "sha256": "f8f2d7e5a7d165b4b0cd897fe193f033384f7c3e1ef8e2d728cc44a7fba50e68"
+  },
+  {
+   "bytes": 46363,
+   "path": "timetable/departures.json",
+   "sha256": "1a146a32afa7f3ada5b15b307c5e225bd6c662336f10e7b7b380603fa7b176b9"
+  },
+  {
+   "bytes": 26342,
+   "path": "tools/catalogue.json",
+   "sha256": "fc096b7e069ecb902168bb238c3e964437d85acec48c88b923389f72dc532c50"
+  },
+  {
+   "bytes": 2085,
+   "path": "tools/lists.json",
+   "sha256": "f16830f0af40a08997399e65eb7e1c2983027792890659b9d36501e116120681"
+  },
+  {
+   "bytes": 73209,
+   "path": "travellers/travellers.jsonl",
+   "sha256": "fe492162fa5f374629e6a278a14f96d20739cc4020f4985b5b1b2d8c111fe8cc"
+  }
+ ],
+ "generator": "examples/lib/world.py",
+ "seed": 0
+}

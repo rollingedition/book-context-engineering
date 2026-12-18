@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 67,
+ "evaluated_tokens": 2549,
+ "finish_reason": "stop",
+ "item_id": "tools-0058",
+ "job_id": "tools-0-6b/count-12/tools-0058",
+ "key": "a5c72b7964279caa2a92790a14458e21d9d66ecdb2a05bc511048e70ddb94208",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 2549,
+ "reply": "{\"name\": \"book_group\", \"arguments\": {\"traveller_id\": \"t-00402\", \"origin\": \"st-030\", \"destination\": \"st-031\", \"date\": \"2027-02-03\", \"passengers\": 5}}",
+ "reused_tokens": 0,
+ "setting": "count-12",
+ "split": "dev"
+}

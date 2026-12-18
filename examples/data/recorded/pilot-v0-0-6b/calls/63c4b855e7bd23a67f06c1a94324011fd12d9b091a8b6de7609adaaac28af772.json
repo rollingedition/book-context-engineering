@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 9476,
+ "finish_reason": "length",
+ "item_id": "policy-0074",
+ "job_id": "pilot-v0/policy-0074",
+ "key": "63c4b855e7bd23a67f06c1a94324011fd12d9b091a8b6de7609adaaac28af772",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 9476,
+ "reply": "{\"name\": \"yes\", \"date\": \"2027-08-04\", \"station\": \"Sallow\", \"clause_id\":",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

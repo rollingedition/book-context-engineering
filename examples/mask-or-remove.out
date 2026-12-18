@@ -1,0 +1,17 @@
+free, tool selection: 0.850 (95% interval 0.700 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+free, argument accuracy: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 0.6B; dev, all 20)
+free, wrong picks: 3 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+masked, tool selection: 0.950 (95% interval 0.850 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+masked, argument accuracy: 0.600 (95% interval 0.399 to 0.800; n = 20; recorded 0.6B; dev, all 20)
+masked, wrong picks: 1 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+removed, tool selection: 0.900 (95% interval 0.750 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+removed, argument accuracy: 0.600 (95% interval 0.400 to 0.800; n = 20; recorded 0.6B; dev, all 20)
+removed, wrong picks: 0 near-miss, 1 unrelated, 1 with no tool call, 0 naming a tool not in the list.
+masked minus baseline, tool selection: no difference this run can detect at n = 20: +0.100 (95% interval 0.000 to 0.250; n = 20 paired; recorded 0.6B; dev, all 20)
+masked minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.050 (95% interval 0.000 to 0.150; n = 20 paired; recorded 0.6B; dev, all 20)
+removed minus baseline, tool selection: no difference this run can detect at n = 20: +0.050 (95% interval -0.150 to 0.250; n = 20 paired; recorded 0.6B; dev, all 20)
+removed minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.050 (95% interval -0.200 to 0.250; n = 20 paired; recorded 0.6B; dev, all 20)
+masked replies that parse as a tool call: 20 of 20
+full prompt, 24 tools, free and masked: 3,798 tokens on average (largest 3,816)
+removed prompt, six allowed names: 1,336 to 1,691 tokens
+removed prompt, first differing token: 715 to 870

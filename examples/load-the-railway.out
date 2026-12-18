@@ -1,0 +1,12 @@
+tariff clause records, both versions: 320
+clause records in tariff-2027-01: 160
+clause records in tariff-2027-07: 160
+distinct clause IDs: 160
+parts: 12
+tokens in the tariff-2027-01 tariff text: 26,299
+tokens in the tariff-2027-07 tariff text: 26,302
+tools in the v0 list: 12
+policy items, dev 100, held-out 50, train 50
+tools items, dev 60, held-out 30, train 30
+history items, dev 50, held-out 25, train 25
+memory items, dev 30, held-out 15, train 15

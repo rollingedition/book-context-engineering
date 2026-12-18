@@ -1,0 +1,4 @@
+recorded 0.6B, tool rule, no tools offered, dev pilot policy, correct out of 25: 0
+recorded 0.6B, no tool rule, no tools offered, dev pilot policy, correct out of 25: 5
+recorded 0.6B, tool rule, no tools offered, replies that are tool calls, out of 25: 25
+recorded 0.6B, no tool rule, no tools offered, replies that are tool calls, out of 25: 0

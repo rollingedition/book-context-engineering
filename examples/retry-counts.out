@@ -1,0 +1,6 @@
+invalid JSON replies, 0.6B: 4 of 20 (recorded 0.6B; dev, 20 items)
+invalid JSON replies, 0.6B, because the object must have exactly the keys answer: 4 of 4
+retry calls to price: 4
+retry prompt tokens, total: 4,410
+retry prompt tokens, largest: 1,143
+invalid replies a retry made valid: 4 of 4 (recorded 0.6B retries; dev)

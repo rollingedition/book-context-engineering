@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 2048,
+ "finish_reason": "stop",
+ "item_id": "policy-0008",
+ "job_id": "passages-4b/position-middle/policy-0008",
+ "key": "53f771af738c11e49b90e1fa3a38de1a50517a7b2161082e9e2e496fecdac98b",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2048,
+ "reply": "no",
+ "reused_tokens": 0,
+ "setting": "position-middle",
+ "split": "dev"
+}

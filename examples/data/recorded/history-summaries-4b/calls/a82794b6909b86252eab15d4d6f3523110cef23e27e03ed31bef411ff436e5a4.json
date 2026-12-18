@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 124,
+ "evaluated_tokens": 1887,
+ "finish_reason": "stop",
+ "item_id": "late-19",
+ "job_id": "history-summaries-4b/summary-write/late-19",
+ "key": "a82794b6909b86252eab15d4d6f3523110cef23e27e03ed31bef411ff436e5a4",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1887,
+ "reply": "Travel date: 2027-01-28. Passengers: 3. Route: Kestrel Lane to Lichen Wold (st-021 to st-022). Ticket class: Standard or First (available). No railcard held. Step-free access: Not confirmed for all stops on Tollmere, Sallow, or Quennel Lines. No buffet available on any line. Quiet carriage: Not confirmed as near front on any line. First night service: Not available on any line. Luggage rules: Not specified. All queries require line-specific details.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

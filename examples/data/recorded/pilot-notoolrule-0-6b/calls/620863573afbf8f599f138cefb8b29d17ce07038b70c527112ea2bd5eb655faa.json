@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 6573,
+ "finish_reason": "stop",
+ "item_id": "policy-0159",
+ "job_id": "pilot-notoolrule/policy-0159",
+ "key": "620863573afbf8f599f138cefb8b29d17ce07038b70c527112ea2bd5eb655faa",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 6573,
+ "reply": "yes",
+ "reused_tokens": 0,
+ "setting": "v0-notoolrule",
+ "split": "dev"
+}

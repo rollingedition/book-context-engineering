@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 4,
+ "evaluated_tokens": 816,
+ "finish_reason": "stop",
+ "item_id": "policy-0150",
+ "job_id": "instructions-0-6b/rule-first/policy-0150",
+ "key": "bc7d929b66110868c16b0def07396fd95bb447b34f82476fb91ef649f1f38c15",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 816,
+ "reply": "11.5",
+ "reused_tokens": 0,
+ "setting": "rule-first",
+ "split": "dev"
+}

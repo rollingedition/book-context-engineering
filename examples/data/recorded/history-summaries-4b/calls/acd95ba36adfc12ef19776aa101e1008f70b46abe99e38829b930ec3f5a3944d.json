@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 93,
+ "evaluated_tokens": 1971,
+ "finish_reason": "stop",
+ "item_id": "late-10",
+ "job_id": "history-summaries-4b/summary-write/late-10",
+ "key": "acd95ba36adfc12ef19776aa101e1008f70b46abe99e38829b930ec3f5a3944d",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1971,
+ "reply": "Travel date: 2027-02-14. Passengers: 2. Route: Alder Stile to Pewter Vale. Ticket class: Standard or First (available). Railcard: Young Railcard held. No luggage rules specified for Sallow or Tollmere Lines. Quiet carriage on Quennel Line not confirmed. First night service on Sallow Line: 23:00. All details based on available data.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

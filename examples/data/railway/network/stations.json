@@ -1,0 +1,202 @@
+[
+ {
+  "line": "Sallow",
+  "name": "Larkspur Mere",
+  "station_id": "st-001"
+ },
+ {
+  "line": "Sallow",
+  "name": "Mallow Green",
+  "station_id": "st-002"
+ },
+ {
+  "line": "Sallow",
+  "name": "Harrow Field",
+  "station_id": "st-003"
+ },
+ {
+  "line": "Sallow",
+  "name": "Linden Hollow",
+  "station_id": "st-004"
+ },
+ {
+  "line": "Sallow",
+  "name": "Velvet Tor",
+  "station_id": "st-005"
+ },
+ {
+  "line": "Sallow",
+  "name": "Kiln Brook",
+  "station_id": "st-006"
+ },
+ {
+  "line": "Sallow",
+  "name": "Ravel Wick",
+  "station_id": "st-007"
+ },
+ {
+  "line": "Sallow",
+  "name": "Cairn Ferry",
+  "station_id": "st-008"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Bramble Lantern",
+  "station_id": "st-009"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Quilt Moor",
+  "station_id": "st-010"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Alder Stile",
+  "station_id": "st-011"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Tansy Ford",
+  "station_id": "st-012"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Cobble Reach",
+  "station_id": "st-013"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Dapple Gate",
+  "station_id": "st-014"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Eddy Knoll",
+  "station_id": "st-015"
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Fennel Pass",
+  "station_id": "st-016"
+ },
+ {
+  "line": "Mardell",
+  "name": "Gorse Ridge",
+  "station_id": "st-017"
+ },
+ {
+  "line": "Mardell",
+  "name": "Hazel Stoke",
+  "station_id": "st-018"
+ },
+ {
+  "line": "Mardell",
+  "name": "Ivy Sluice",
+  "station_id": "st-019"
+ },
+ {
+  "line": "Mardell",
+  "name": "Juniper Crest",
+  "station_id": "st-020"
+ },
+ {
+  "line": "Mardell",
+  "name": "Kestrel Lane",
+  "station_id": "st-021"
+ },
+ {
+  "line": "Mardell",
+  "name": "Lichen Wold",
+  "station_id": "st-022"
+ },
+ {
+  "line": "Mardell",
+  "name": "Marl Corner",
+  "station_id": "st-023"
+ },
+ {
+  "line": "Mardell",
+  "name": "Nettle Hythe",
+  "station_id": "st-024"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Osier Bank",
+  "station_id": "st-025"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Pewter Vale",
+  "station_id": "st-026"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Heather Bend",
+  "station_id": "st-027"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Rowan Sike",
+  "station_id": "st-028"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Sorrel Weir",
+  "station_id": "st-029"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Thistle Combe",
+  "station_id": "st-030"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Umber Holt",
+  "station_id": "st-031"
+ },
+ {
+  "line": "Tollmere",
+  "name": "Vetch Cross",
+  "station_id": "st-032"
+ },
+ {
+  "line": "Quennel",
+  "name": "Willow Staithe",
+  "station_id": "st-033"
+ },
+ {
+  "line": "Quennel",
+  "name": "Yarrow Fold",
+  "station_id": "st-034"
+ },
+ {
+  "line": "Quennel",
+  "name": "Ashen Moor",
+  "station_id": "st-035"
+ },
+ {
+  "line": "Quennel",
+  "name": "Brindle Mill",
+  "station_id": "st-036"
+ },
+ {
+  "line": "Quennel",
+  "name": "Clover Hay",
+  "station_id": "st-037"
+ },
+ {
+  "line": "Quennel",
+  "name": "Dunlin Quay",
+  "station_id": "st-038"
+ },
+ {
+  "line": "Quennel",
+  "name": "Elm Tarn",
+  "station_id": "st-039"
+ },
+ {
+  "line": "Quennel",
+  "name": "Flint Wharf",
+  "station_id": "st-040"
+ }
+]

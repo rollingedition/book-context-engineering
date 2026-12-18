@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 9,
+ "evaluated_tokens": 14518,
+ "finish_reason": "stop",
+ "item_id": "history-0072",
+ "job_id": "pilot-v0/history-0072",
+ "key": "fc50c1455e1ce1cb3035991865fce54cbf48bd619a1c39aa9c2aabec64a17142",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 14518,
+ "reply": "Noted, I have updated the search.",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

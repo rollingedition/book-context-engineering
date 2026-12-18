@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 1457,
+ "finish_reason": "stop",
+ "item_id": "policy-0004",
+ "job_id": "adapter-swap-4b-99cf00cf339e",
+ "key": "99cf00cf339e2437cc4a7bf16c9338f66b12eb343533634282c8e3ee20f4125d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1457,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "xml",
+ "split": "dev"
+}

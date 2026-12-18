@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 27,
+ "evaluated_tokens": 5997,
+ "finish_reason": "stop",
+ "item_id": "policy-0085",
+ "job_id": "pilot-v0/policy-0085",
+ "key": "12ad79a3a387ee062afd7069cfc20e8f392a20353d5989ba1efdb2830a430200",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 5997,
+ "reply": "{\"name\": \"12.7\", \"arguments\": {\"date\": \"2027-03-15\"}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

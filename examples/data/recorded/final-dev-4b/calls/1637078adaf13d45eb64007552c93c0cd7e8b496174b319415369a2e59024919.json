@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 1524,
+ "finish_reason": "stop",
+ "item_id": "policy-0023",
+ "job_id": "final-dev-4b-1637078adaf1",
+ "key": "1637078adaf13d45eb64007552c93c0cd7e8b496174b319415369a2e59024919",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1524,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "final-spec",
+ "split": "dev"
+}

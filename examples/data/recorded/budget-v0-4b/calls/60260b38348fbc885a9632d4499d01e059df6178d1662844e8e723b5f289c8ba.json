@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 4018,
+ "finish_reason": "stop",
+ "item_id": "tools-0089",
+ "job_id": "budget-v0/tools-0089",
+ "key": "60260b38348fbc885a9632d4499d01e059df6178d1662844e8e723b5f289c8ba",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 4018,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "v0-budget-4096",
+ "split": "dev"
+}

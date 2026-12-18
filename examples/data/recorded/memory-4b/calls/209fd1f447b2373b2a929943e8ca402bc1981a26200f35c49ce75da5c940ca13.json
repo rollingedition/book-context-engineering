@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 127,
+ "finish_reason": "stop",
+ "item_id": "memory-04",
+ "job_id": "memory-4b/read-by-key/memory-04",
+ "key": "209fd1f447b2373b2a929943e8ca402bc1981a26200f35c49ce75da5c940ca13",
+ "kind": "memory",
+ "max_tokens": 32,
+ "prompt_tokens": 127,
+ "reply": "window",
+ "reused_tokens": 0,
+ "setting": "read-by-key",
+ "split": "dev"
+}

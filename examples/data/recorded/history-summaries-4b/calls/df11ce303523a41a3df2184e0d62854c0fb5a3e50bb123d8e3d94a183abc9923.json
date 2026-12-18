@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 102,
+ "evaluated_tokens": 1916,
+ "finish_reason": "stop",
+ "item_id": "late-09",
+ "job_id": "history-summaries-4b/summary-write/late-09",
+ "key": "df11ce303523a41a3df2184e0d62854c0fb5a3e50bb123d8e3d94a183abc9923",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1916,
+ "reply": "Travel date: 2027-02-13  \nPassengers: 4  \nStations: Hazel Stoke to Bramble Lantern  \nTicket class: Standard or First (available)  \nRailcard: Young Railcard (applied)  \nNo buffet services on any of the lines. Step-free access varies by line; not guaranteed at every stop. Quiet carriages are generally near the front on Mardell and Tollmere lines. First night service times: Not available for specified lines.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 75,
+ "evaluated_tokens": 1449,
+ "finish_reason": "stop",
+ "item_id": "tools-0089",
+ "job_id": "tools-0-6b/retrieve-top-5/tools-0089",
+ "key": "c99605cbd5879f1493fc2e18a895b5f28dc18dcef59167b92b8b3d1917fa330e",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1449,
+ "reply": "{\"name\": \"book_ticket\", \"arguments\": {\"traveller_id\": \"bk-714695\", \"origin\": \"st-001\", \"destination\": \"st-001\", \"date\": \"2023-04-01\", \"passengers\": 1, \"ticket_class\": \"standard\"}}",
+ "reused_tokens": 0,
+ "setting": "retrieve-top-5",
+ "split": "dev"
+}

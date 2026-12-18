@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 50,
+ "evaluated_tokens": 1031,
+ "finish_reason": "stop",
+ "item_id": "policy-0011",
+ "job_id": "formats-0-6b/reason-first/policy-0011",
+ "key": "8ae2f7ef3c1f00ea0855dccccc95e3768967354f9f3c69db658987a951cd9066",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1031,
+ "reply": "{\n  \"reasoning\": \"The tariff clause 9.5 states that the minimum party size for a group booking on the Tollmere Line is 6 passengers. Therefore, the answer is 6.\",\n  \"answer\": \"6\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

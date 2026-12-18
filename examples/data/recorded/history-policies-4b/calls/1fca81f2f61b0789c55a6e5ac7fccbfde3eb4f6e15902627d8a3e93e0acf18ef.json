@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 4069,
+ "finish_reason": "stop",
+ "item_id": "late-18",
+ "job_id": "history-policies-4b/full-4096/late-18",
+ "key": "1fca81f2f61b0789c55a6e5ac7fccbfde3eb4f6e15902627d8a3e93e0acf18ef",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 4069,
+ "reply": "young",
+ "reused_tokens": 0,
+ "setting": "full-4096",
+ "split": "dev"
+}

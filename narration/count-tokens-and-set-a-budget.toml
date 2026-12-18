@@ -1,0 +1,42 @@
+# Chapter count-tokens-and-set-a-budget's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.tokens-by-hand]
+say = "The code splits one sentence by spaces, counts the words, then prints the pinned tokenizer's pieces for the same sentence and their count. The sentence has {{out:tokens-by-hand:words by the space rule}} words and {{out:tokens-by-hand:pinned tokens}} tokens. The traveller's ID takes one token for each character, and the average is {{out:tokens-by-hand:tokens per word on average}} tokens per word."
+
+[examples.counts-match-recordings]
+say = "The code rebuilds the prompts of the recorded runs it lists, counts each one with that model's own tokenizer and template, and checks the count and the prompt's key against the recording. It prints, for each recorded run, the calls and the mismatches, then the total: {{out:counts-match-recordings:recorded calls checked}} calls, with {{out:counts-match-recordings:mismatches against prompt_tokens (must be zero)}} mismatches."
+
+[examples.template-overhead]
+say = "The code counts an empty system and user pair, then adds one message at a time, and prints what each part adds. An empty pair with its reply opening costs {{out:template-overhead:empty system and user pair, tokens}} tokens, each further message {{out:template-overhead:one more message, tokens}}, and the reply opening {{out:template-overhead:reply opening, tokens}}, which the pair already includes. The {{out:template-overhead:tools offered}} tools cost {{out:template-overhead:tools block through the template's tool argument, tokens}} tokens through the template's tool argument. The case's v0 writes them as JSON lines instead, which cost {{out:template-overhead:tools as v0 writes them, tokens}} tokens, or {{out:template-overhead:per tool on average, tokens}} on average for each. Turning thinking off for the 0.6B adds {{out:template-overhead:0.6B thinking off, extra tokens per prompt}} tokens."
+
+[examples.three-tokenizers]
+say = "The code counts one text, the travel assistant's instructions, under three tokenizers: Qwen3, SmolLM2 and Phi-4-mini. The text is {{out:three-tokenizers:characters}} characters long. Qwen3 counts {{out:three-tokenizers:tokens under Qwen3}} tokens, SmolLM2 {{out:three-tokenizers:tokens under SmolLM2}} and Phi-4-mini {{out:three-tokenizers:tokens under Phi-4-mini}}."
+
+[examples.pack-to-budget]
+say = "The code packs each dev pilot item to 4,096 tokens, keeping the instructions and the question first, then the clauses in order, the conversation from its newest turn, and the tools in list order. It prints what each part kept and dropped. The largest packed prompt is {{out:pack-to-budget:largest packed prompt, tokens}} tokens. Of the items with a gold clause, v0 keeps it for {{out:pack-to-budget:v0 kept the gold clause, items}} and the packed prompts for {{out:pack-to-budget:packed to 4,096, kept the gold clause, items}}."
+
+[examples.v0-with-interval]
+say = "The code scores v0 on the dev pilot items with a 95 per cent bootstrap interval, then scores the same items with v0 packed to the budget, and prints their paired difference with its interval. It also counts the items the two runs scored differently, and how many of the losses had their gold clause dropped and what kind each loss was."
+
+[[tables]]
+section = "overhead-from-the-chat-template"
+starts = "| Part | Tokens |"
+say = "A table of the template's costs: the empty pair, each further message, the reply opening, and the tools block through the template's tool argument, with its fixed part and its marginal cost per tool. Below those, the tools as v0 writes them as JSON lines, and the same tools as compact JSON, which v0 does not use. The first rows are what the template adds; the last rows cost the tools in two ways."
+
+[[tables]]
+section = "pack-a-context-to-its-budget"
+starts = "| Part | Kept, as printed |"
+say = "A table of what each tier of the packing kept: the instructions and the question, the clauses, the conversation and the tools. Each row gives the count kept out of the count the tier had. The dropped counts are in the prose after it."
+
+[[tables]]
+section = "intervals-over-items"
+starts = "| Run | Result |"
+say = "A table of three results on the same dev pilot items: v0 with its interval, v0 packed to the budget with its interval, and the paired difference between them with its interval."
+
+[terms]
+"0.6B (Qwen3-0.6B," = "zero point six B (the smaller Chwen three model,"
+"SHA-256" = "S H A two fifty-six"
+"SmolLM2" = "Smol L M two"

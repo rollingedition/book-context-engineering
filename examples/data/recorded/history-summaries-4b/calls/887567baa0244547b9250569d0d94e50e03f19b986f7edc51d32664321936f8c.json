@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 155,
+ "evaluated_tokens": 1979,
+ "finish_reason": "stop",
+ "item_id": "late-13",
+ "job_id": "history-summaries-4b/summary-write/late-13",
+ "key": "887567baa0244547b9250569d0d94e50e03f19b986f7edc51d32664321936f8c",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1979,
+ "reply": "No buffet is available on the Wrenhill Line.  \n\nFor your journey from Kiln Brook to Lichen Wold on 2027-02-05 for 2 passengers:  \n- Travel date: 2027-02-05  \n- Passengers: 2  \n- Stations: Kiln Brook to Lichen Wold (Tollmere Line)  \n- Ticket class: Standard (available)  \n- Railcard: Not held  \n- Step-free access: Available on some options (e.g., 06:29, 11:32, 18:31 departures)  \n\nNo information on luggage rules or buffet services for the Mardell or Wrenhill Lines.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

@@ -1,0 +1,90 @@
+# The final context spec for Context Engineering: one versioned file, read by the examples (examples/lib/spec.py)
+# and checked by the gate in chapter 10. Built from chapters 3 to 9's decisions; each part names its chapter.
+# Changing a value is a new version: bump `version` and say what moved in notes/build/ch10-examples.md.
+
+version = "spec-1"
+chapter = "optimise-the-prompt-with-dspy"
+
+[budget]
+# Full prompt, content tokens plus the chat template, on the model's own tokenizer (chapter 2, section 7.5).
+# 4B: chapter 7's ceiling for every prompt in the book. The 0.6B's window is 16,384, but its arms are form-only.
+prompt_ceiling = 4096
+prompt_target = 2048          # chapter 5's position length and plan 8.10's "at or under 2,048 where the program allows"
+output_short = 32             # recordings/queue.py's short-answer limit (chapters 5 and 7)
+
+[parts.instruction]
+# Chapter 3's decision: the instruction is prose, the decline line last. Chapter 6: the tool rule goes in only when
+# the request offers tools. Chapter 10 may change it on measurements; this is the chapter 3 instruction as shipped.
+policy = "lib.instructions.PROSE"          # context.INSTRUCTIONS_NO_TOOLS
+tool_request = "lib.context.INSTRUCTIONS"  # adds chapter 6's tool rule
+decline_line_last = true
+
+[parts.examples]
+# Chapter 4: no shots for the 4B until a run shows a gain on enough items; the 0.6B keeps shots only if its form holds.
+# No shot set is kept for these arms, so the part is empty. The shot order is recorded with every prompt that has one.
+count = 0
+source = "train"
+seed = "chapter4/shots"
+
+[parts.directory]
+# Chapter 6: every arm carries the station directory.
+header = "lib.tools.STATIONS_HEADER"
+body = "lib.tools.directory()"
+present = "always"
+
+[parts.tools]
+# Chapter 6: a tool request carries its own allowed set (the item's tool and five others from the 24-tool list),
+# in list order. A policy call carries no tool list.
+allowed_extra = 5
+source_pool = 24
+present = "tool_requests_only"
+
+[parts.passages]
+# Chapter 5: the top five clauses by BM25 on fixed settings, whole clauses, ties sorted by clause ID,
+# the highest-ranked first. Chapter 5 measured position only at 2,048 tokens, on the 4B.
+retriever = "bm25"
+top_k = 5
+order = "rank"
+unit = "whole_clause"
+present = "policy_calls_only"
+
+[parts.state]
+# Chapter 7: for a fact that can change, the history policy is a structured trip-state field that code overwrites,
+# sent with the question. The running summary is not used for those facts. Empty on a single-question call.
+policy = "trip_state"
+fields = ["date", "party_size", "origin", "destination", "class", "railcard"]
+present = "when_conversation"
+
+[history]
+# Chapter 7's decisions: full transcript as the baseline; structured state for changing facts; memory one value per key;
+# consent checked at write and at read. No vendor memory or compaction feature.
+changing_facts = "structured_state"
+baseline = "full_transcript"
+memory = "one_value_per_key"
+
+[output]
+# Chapter 8: a program reads a grammar-constrained JSON reply (schema in the prompt); a person reads one line of text.
+# The travel assistant's answer is read by a person, so it is one line in the form the question asks.
+person_reply = "one_line_text"
+program_reply = "grammar_json"
+form = "lib.instructions.FORM"
+accuracy_claimed_for = ["4b"]            # the 0.6B's results are form results only (chapter 8, section 0)
+
+[layout]
+# Chapter 9: stable-first. Stable parts (instruction, examples, directory, tools, passages, state) come first and the
+# question last, so the cache reuses the longest prefix. changing-first is measured for comparison only.
+order = "stable-first"
+closing = ""
+
+[models]
+main = "4b"          # accuracy claims
+form = "0.6b"        # form, tool choice and cache identity; accuracy only above the 0.3 floor
+floor = 0.3
+
+[optimiser]
+# Chapter 10's DSPy program runs over this spec. Seeds, threads and the metric budget are fixed here.
+seed = 0
+threads = 1
+gepa_max_metric_calls = 40
+gepa_reflection_model = "4b"
+gepa_prompt_ceiling = 4096

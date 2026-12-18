@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 28,
+ "evaluated_tokens": 1528,
+ "finish_reason": "stop",
+ "item_id": "policy-0023",
+ "job_id": "cache-0-6b/off/policy-0023",
+ "key": "259748ef4c059970432160a42349d9a500327a5609cf4722f883e637683a4a42",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1528,
+ "reply": "2.14, tariff-2027-01, yes, 2027-01-30",
+ "reused_tokens": 0,
+ "setting": "cache-off",
+ "split": "dev"
+}

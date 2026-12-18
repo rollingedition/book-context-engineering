@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 899,
+ "finish_reason": "stop",
+ "item_id": "tools-0098",
+ "job_id": "tools-0-6b/near-miss-wording-1/tools-0098",
+ "key": "9d165e7a325f1af0f7b92867c797d65ec2357d333df82d71606db08c2c33e8f1",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 899,
+ "reply": "{\"name\": \"refund_quote\", \"arguments\": {\"booking_ref\": \"bk-906600\"}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-1",
+ "split": "dev"
+}

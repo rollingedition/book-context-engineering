@@ -1,0 +1,9 @@
+exact match: 0.520 (95% interval 0.320 to 0.720; n = 25; recorded 4B; dev, chapter 1 policy)
+normalised match: 0.560 (95% interval 0.360 to 0.760; n = 25; recorded 4B; dev, chapter 1 policy)
+recorded 4B, right values exact match marks wrong: 1 of 25
+  policy-0074: gold 'no', parsed 'NO'
+recorded 4B, replies that open with a clause header, wrong on both scorers: 2 of 25
+recorded 4B, policy-0016: gold '2.1', reply '[2.1, tariff-2027-07]'
+recorded 4B, policy-0063: gold '7.5', reply '[7.5, tariff-2027-07]'
+recorded 0.6B, policy-0001: gold '1', reply '1.12, tariff-2027-01, in force from 2027-01-04', parsed '1.12, tariff-2027-01, in force from 2027-01-04', normalised right: False
+recorded 0.6B, policy-0025: gold '1', reply '1.12, tariff-2027-01, in force from 2027-01-04', parsed '1.12, tariff-2027-01, in force from 2027-01-04', normalised right: False

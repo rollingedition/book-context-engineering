@@ -1,0 +1,38 @@
+# Chapter order-context-for-the-cache's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.common-prefix-by-hand]
+say = "The code takes the first two calls of the day, counts each one's tokens, and finds the longest run of tokens that both begin with. It prints that run's length, {{out:common-prefix-by-hand:longest common prefix}}, and the token where the two calls first differ: {{out:common-prefix-by-hand:first differing token}}. No model runs here."
+
+[examples.counters-agree]
+say = "The code reads the 0.6B's recorded calls with the cache off and on. On each of the 40 calls it checks that the reused tokens plus the evaluated tokens equal the prompt's tokens, and it stops if one does not. Then it takes the 20 warm calls and computes, for each, the common prefix with the call before in tokens, and compares that with the tokens the runtime reused. It prints the recorded totals, {{out:counters-agree:0.6B cache record, recorded calls}}, and how many warm calls agree, {{out:counters-agree:warm calls with a call before them in the arm, where the book's count equals the runtime's}}. No model runs here."
+
+[examples.layouts-compared]
+say = "The code builds the first ten calls of the day in both layouts. For each call it counts the tokens it reuses from the call before, once in changing-first order and once in stable-first order. It prints the totals over the ten calls: changing-first, {{out:layouts-compared:changing-first, ten calls}}; stable-first, {{out:layouts-compared:stable-first, ten calls}}. It also prints the two breaks the chapter names: a policy call followed by a tool request reuses {{out:layouts-compared:stable-first, policy call then tool request}}, and a tool request followed by a tool request reuses {{out:layouts-compared:stable-first, tool request then tool request}}."
+
+[examples.cache-breakers]
+say = "The code takes one tool request of {{out:cache-breakers:unedited call, prompt tokens}} prompt tokens, and makes four edits to it in the stable-first layout. The tool block starts at {{out:cache-breakers:tool block starts at token}}. A timestamp near the top leaves {{out:cache-breakers:timestamp at the top, tokens reused}} tokens reused. A traveller ID near the top leaves {{out:cache-breakers:traveller identifier at the top, tokens reused}}. Reordering the tool list reuses {{out:cache-breakers:tools reordered, tokens reused}}. Removing one tool reuses {{out:cache-breakers:one tool removed, tokens reused}}, and the change starts {{out:cache-breakers:tokens into the tool list where the removal's change starts}} tokens into the tool list."
+
+[examples.day-of-traffic]
+say = "The code draws the day of traffic, {{out:day-of-traffic:calls in the day}} calls, from the case's own items, and sorts them into time order. It builds each call in both layouts and counts the tokens each call reuses from the call before. It prints the reused share of each layout over the day: changing-first, {{out:day-of-traffic:changing-first, reused share}}; stable-first, {{out:day-of-traffic:stable-first, reused share}}. Then it applies each vendor's own rule to the same prompts, with its minimum and its lifetime, and prints the Anthropic input cost, where one means no cache at all. The one-hour Anthropic rate for stable-first prints {{out:day-of-traffic:Anthropic, one-hour cache, stable-first input cost (no cache is one)}}."
+
+[examples.cache-on-off-answers]
+say = "The code takes 20 dev policy items and reads the recorded 0.6B's replies with the cache off and with it on, each prompt in the stable-first layout. It counts the items whose reply changed: {{out:cache-on-off-answers:changed answers at the pins}}. It also prints the reused tokens that the cache-on calls reported: {{out:cache-on-off-answers:reused tokens reported by the cache-on calls}}. No model runs here."
+
+[terms]
+"refund_status" = "refund status"
+"stable-first" = "stable first"
+"changing-first" = "changing first"
+"OpenAI" = "Open A I"
+"GPT-5.6" = "GPT five point six"
+"cache-0-6b" = "cache zero point six B"
+"ID" = "I D"
+"S1" = "S one"
+"S2" = "S two"
+"2026-12-17" = "the seventeenth of December, twenty twenty-six"
+"1.000" = "one point zero zero zero"
+"1.25" = "one point two five"
+
+[words]

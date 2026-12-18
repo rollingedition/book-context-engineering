@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 57,
+ "evaluated_tokens": 867,
+ "finish_reason": "stop",
+ "item_id": "policy-0150",
+ "job_id": "formats-0-6b/reason-first/policy-0150",
+ "key": "400a582f78597eaaef990f0aa3775abe6f0af7996a9c44f6067f17b189cdb1e2",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 867,
+ "reply": "{\n  \"reasoning\": \"The tariff clause 11.5 applies to the Wrenhill Line and states that a delay on night services of the Wrenhill Line needed for compensation is set at 75 minutes.\",\n  \"answer\": \"75 minutes\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

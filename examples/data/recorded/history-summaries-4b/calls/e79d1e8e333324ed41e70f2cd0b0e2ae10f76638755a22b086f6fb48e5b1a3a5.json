@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 84,
+ "evaluated_tokens": 2009,
+ "finish_reason": "stop",
+ "item_id": "late-15",
+ "job_id": "history-summaries-4b/summary-write/late-15",
+ "key": "e79d1e8e333324ed41e70f2cd0b0e2ae10f76638755a22b086f6fb48e5b1a3a5",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 2009,
+ "reply": "Travel date: 2027-02-13. Passengers: 3. Route: Flint Wharf to Sorrel Weir. Ticket class: Standard or First (available). Senior Railcard applied. Step-free access available on selected options. Multiple departures from 07:01 to 21:26. Seats available range from 1 to 117.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

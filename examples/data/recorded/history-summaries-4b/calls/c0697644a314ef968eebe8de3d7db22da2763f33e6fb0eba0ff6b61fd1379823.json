@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 108,
+ "evaluated_tokens": 1904,
+ "finish_reason": "stop",
+ "item_id": "late-11",
+ "job_id": "history-summaries-4b/summary-write/late-11",
+ "key": "c0697644a314ef968eebe8de3d7db22da2763f33e6fb0eba0ff6b61fd1379823",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1904,
+ "reply": "Travel date: 2027-02-10  \nPassengers: 3  \nStations: Marl Corner to Thistle Combe  \nTicket class: Standard (some options include First)  \nRailcard: Young Railcard (applied)  \nNo buffet information available for any line.  \nStep-free access: Not confirmed for all stops on any line.  \nQuiet carriage: Not specified for any line.  \nLuggage rules: Not available for any line.  \nFirst night service: Not available for any line.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

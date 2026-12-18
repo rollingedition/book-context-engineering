@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 25,
+ "evaluated_tokens": 2934,
+ "finish_reason": "stop",
+ "item_id": "policy-0100",
+ "job_id": "pilot-topk/policy-0100",
+ "key": "94989f730dcff3b75ee8e0fb9fd686206f9c7c22f83796e1230a1bf9245d51a0",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2934,
+ "reply": "{\"name\": \"in-force\", \"arguments\": {\"date\": \"2027-08-14\"}}",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

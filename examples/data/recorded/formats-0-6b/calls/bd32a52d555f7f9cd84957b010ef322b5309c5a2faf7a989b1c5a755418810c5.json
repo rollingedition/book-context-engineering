@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 61,
+ "evaluated_tokens": 1096,
+ "finish_reason": "stop",
+ "item_id": "policy-0157",
+ "job_id": "formats-0-6b/reason-first/policy-0157",
+ "key": "bd32a52d555f7f9cd84957b010ef322b5309c5a2faf7a989b1c5a755418810c5",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1096,
+ "reply": "{\n  \"reasoning\": \"The tariff clause that applies to a 12-month season ticket on the Mardell Line is tariff-2027-01, which states the price is GBP 86.10.\",\n  \"answer\": \"10.5\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

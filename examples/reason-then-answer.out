@@ -1,0 +1,9 @@
+reason-first, invalid replies: 3 of 20 (cut off 0; stopped at the limit but valid 0; recorded 0.6B; dev, 20 items)
+reason-first, output tokens, mean: 69
+reason-first, invalid replies whose answer is a number (int or float): 3 of 3
+reason-first, invalid because the answer must be a string: 3 of 20
+answer-first, invalid replies: 20 of 20 (cut off 0; stopped at the limit but valid 0; recorded 0.6B; dev, 20 items)
+answer-first, output tokens, mean: 56
+answer-first, invalid replies whose answer is a number (int or float): 20 of 20
+answer-first, invalid because the answer must be a string: 20 of 20
+invalid rate, answer-first minus reason-first, 0.6B: +0.850 (95% interval 0.700 to 1.000; n = 20 paired; recorded 0.6B; dev, 20 items)

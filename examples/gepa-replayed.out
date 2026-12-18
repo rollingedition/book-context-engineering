@@ -1,0 +1,7 @@
+instruction, what GEPA changed (sentences, '-' removed, '+' added; unchanged lines left out):
+no change: GEPA kept the hand-tuned instruction
+candidate 0: dev score 0.550 (n = 20 dev policy items)
+metric calls used: 44 of 40 (max_metric_calls = 40); seed 0; one thread
+calls answered from the recording: 52
+prompt tokens spent by the optimiser: 97,247
+prompt tokens per call, mean over the calls answered: 1,870

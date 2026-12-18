@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 67,
+ "evaluated_tokens": 1141,
+ "finish_reason": "stop",
+ "item_id": "tools-0058",
+ "job_id": "tools-0-6b/near-miss-wording-1/tools-0058",
+ "key": "7b389785648762651c41d542cb8833163cd9ae038b4dca081d6e21358a57f953",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1141,
+ "reply": "{\"name\": \"book_group\", \"arguments\": {\"traveller_id\": \"t-00402\", \"origin\": \"st-031\", \"destination\": \"st-035\", \"date\": \"2027-02-03\", \"passengers\": 5}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-1",
+ "split": "dev"
+}

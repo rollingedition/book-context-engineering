@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 74,
+ "evaluated_tokens": 2205,
+ "finish_reason": "stop",
+ "item_id": "tools-0045",
+ "job_id": "tools-0-6b/project-projected/tools-0045",
+ "key": "18876b0680d3f157dcc35cc4ac90fa261ff9595b046deefe15451c8f1351d2f3",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 2205,
+ "reply": "{\"name\": \"book_ticket\", \"arguments\": {\"date\": \"2027-10-10\", \"destination\": \"st-014\", \"origin\": \"st-035\", \"passengers\": 2, \"ticket_class\": \"first\", \"traveller_id\": \"t-00363\"}}",
+ "reused_tokens": 0,
+ "setting": "project-projected",
+ "split": "dev"
+}

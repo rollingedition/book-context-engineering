@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 20,
+ "evaluated_tokens": 925,
+ "finish_reason": "stop",
+ "item_id": "policy-0192",
+ "job_id": "instructions-0-6b/long/policy-0192",
+ "key": "41ae90c2d2288a85d03d20daae0461c257b234cb9b92c1beb4189be59667f6fe",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 925,
+ "reply": "2027-04-18, yes, GBP 2.00.",
+ "reused_tokens": 0,
+ "setting": "long",
+ "split": "dev"
+}

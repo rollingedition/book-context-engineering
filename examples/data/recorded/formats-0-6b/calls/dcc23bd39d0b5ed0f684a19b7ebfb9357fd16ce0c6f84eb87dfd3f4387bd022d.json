@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 53,
+ "evaluated_tokens": 923,
+ "finish_reason": "stop",
+ "item_id": "policy-0083",
+ "job_id": "formats-0-6b/reason-first/policy-0083",
+ "key": "dcc23bd39d0b5ed0f684a19b7ebfb9357fd16ce0c6f84eb87dfd3f4387bd022d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 923,
+ "reply": "{\n  \"reasoning\": \"The tariff clause [4.3] states that the refund fee on standard tickets requested after departure is 15 per cent. Therefore, the answer is 15 per cent.\",\n  \"answer\": \"15\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

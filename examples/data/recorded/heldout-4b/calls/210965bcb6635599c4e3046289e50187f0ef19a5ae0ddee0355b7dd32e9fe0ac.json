@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 3,
+ "evaluated_tokens": 1469,
+ "finish_reason": "stop",
+ "item_id": "policy-0128",
+ "job_id": "heldout-4b-210965bcb663",
+ "key": "210965bcb6635599c4e3046289e50187f0ef19a5ae0ddee0355b7dd32e9fe0ac",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1469,
+ "reply": "25 minutes",
+ "reused_tokens": 0,
+ "setting": "final-spec",
+ "split": "held-out"
+}

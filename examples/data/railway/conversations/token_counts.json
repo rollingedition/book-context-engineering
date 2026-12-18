@@ -1,0 +1,607 @@
+{
+ "conversations": [
+  {
+   "conversation_id": "conv-0001",
+   "over_threshold": false,
+   "tokens": 2051,
+   "turns": 29
+  },
+  {
+   "conversation_id": "conv-0002",
+   "over_threshold": false,
+   "tokens": 2819,
+   "turns": 44
+  },
+  {
+   "conversation_id": "conv-0003",
+   "over_threshold": false,
+   "tokens": 3040,
+   "turns": 38
+  },
+  {
+   "conversation_id": "conv-0004",
+   "over_threshold": false,
+   "tokens": 4110,
+   "turns": 41
+  },
+  {
+   "conversation_id": "conv-0005",
+   "over_threshold": false,
+   "tokens": 3363,
+   "turns": 25
+  },
+  {
+   "conversation_id": "conv-0006",
+   "over_threshold": false,
+   "tokens": 3147,
+   "turns": 26
+  },
+  {
+   "conversation_id": "conv-0007",
+   "over_threshold": false,
+   "tokens": 4915,
+   "turns": 62
+  },
+  {
+   "conversation_id": "conv-0008",
+   "over_threshold": false,
+   "tokens": 3644,
+   "turns": 25
+  },
+  {
+   "conversation_id": "conv-0009",
+   "over_threshold": false,
+   "tokens": 4257,
+   "turns": 43
+  },
+  {
+   "conversation_id": "conv-0010",
+   "over_threshold": true,
+   "tokens": 11327,
+   "turns": 94
+  },
+  {
+   "conversation_id": "conv-0011",
+   "over_threshold": false,
+   "tokens": 1255,
+   "turns": 17
+  },
+  {
+   "conversation_id": "conv-0012",
+   "over_threshold": false,
+   "tokens": 1638,
+   "turns": 22
+  },
+  {
+   "conversation_id": "conv-0013",
+   "over_threshold": false,
+   "tokens": 159,
+   "turns": 11
+  },
+  {
+   "conversation_id": "conv-0014",
+   "over_threshold": true,
+   "tokens": 9172,
+   "turns": 58
+  },
+  {
+   "conversation_id": "conv-0015",
+   "over_threshold": false,
+   "tokens": 3439,
+   "turns": 28
+  },
+  {
+   "conversation_id": "conv-0016",
+   "over_threshold": false,
+   "tokens": 2883,
+   "turns": 28
+  },
+  {
+   "conversation_id": "conv-0017",
+   "over_threshold": false,
+   "tokens": 5620,
+   "turns": 44
+  },
+  {
+   "conversation_id": "conv-0018",
+   "over_threshold": false,
+   "tokens": 7218,
+   "turns": 52
+  },
+  {
+   "conversation_id": "conv-0019",
+   "over_threshold": false,
+   "tokens": 4242,
+   "turns": 35
+  },
+  {
+   "conversation_id": "conv-0020",
+   "over_threshold": true,
+   "tokens": 8486,
+   "turns": 73
+  },
+  {
+   "conversation_id": "conv-0021",
+   "over_threshold": false,
+   "tokens": 3504,
+   "turns": 39
+  },
+  {
+   "conversation_id": "conv-0022",
+   "over_threshold": false,
+   "tokens": 5549,
+   "turns": 69
+  },
+  {
+   "conversation_id": "conv-0023",
+   "over_threshold": true,
+   "tokens": 8333,
+   "turns": 55
+  },
+  {
+   "conversation_id": "conv-0024",
+   "over_threshold": false,
+   "tokens": 2582,
+   "turns": 24
+  },
+  {
+   "conversation_id": "conv-0025",
+   "over_threshold": false,
+   "tokens": 7481,
+   "turns": 51
+  },
+  {
+   "conversation_id": "conv-0026",
+   "over_threshold": false,
+   "tokens": 4273,
+   "turns": 39
+  },
+  {
+   "conversation_id": "conv-0027",
+   "over_threshold": false,
+   "tokens": 3252,
+   "turns": 35
+  },
+  {
+   "conversation_id": "conv-0028",
+   "over_threshold": false,
+   "tokens": 5921,
+   "turns": 48
+  },
+  {
+   "conversation_id": "conv-0029",
+   "over_threshold": true,
+   "tokens": 8477,
+   "turns": 62
+  },
+  {
+   "conversation_id": "conv-0030",
+   "over_threshold": false,
+   "tokens": 4827,
+   "turns": 56
+  },
+  {
+   "conversation_id": "conv-0031",
+   "over_threshold": false,
+   "tokens": 6367,
+   "turns": 52
+  },
+  {
+   "conversation_id": "conv-0032",
+   "over_threshold": false,
+   "tokens": 6016,
+   "turns": 59
+  },
+  {
+   "conversation_id": "conv-0033",
+   "over_threshold": true,
+   "tokens": 9420,
+   "turns": 64
+  },
+  {
+   "conversation_id": "conv-0034",
+   "over_threshold": false,
+   "tokens": 5450,
+   "turns": 32
+  },
+  {
+   "conversation_id": "conv-0035",
+   "over_threshold": false,
+   "tokens": 996,
+   "turns": 24
+  },
+  {
+   "conversation_id": "conv-0036",
+   "over_threshold": false,
+   "tokens": 7291,
+   "turns": 48
+  },
+  {
+   "conversation_id": "conv-0037",
+   "over_threshold": true,
+   "tokens": 8124,
+   "turns": 49
+  },
+  {
+   "conversation_id": "conv-0038",
+   "over_threshold": false,
+   "tokens": 4204,
+   "turns": 36
+  },
+  {
+   "conversation_id": "conv-0039",
+   "over_threshold": false,
+   "tokens": 1156,
+   "turns": 25
+  },
+  {
+   "conversation_id": "conv-0040",
+   "over_threshold": false,
+   "tokens": 195,
+   "turns": 15
+  },
+  {
+   "conversation_id": "conv-0041",
+   "over_threshold": false,
+   "tokens": 4128,
+   "turns": 47
+  },
+  {
+   "conversation_id": "conv-0042",
+   "over_threshold": false,
+   "tokens": 4003,
+   "turns": 49
+  },
+  {
+   "conversation_id": "conv-0043",
+   "over_threshold": true,
+   "tokens": 8487,
+   "turns": 50
+  },
+  {
+   "conversation_id": "conv-0044",
+   "over_threshold": true,
+   "tokens": 8085,
+   "turns": 47
+  },
+  {
+   "conversation_id": "conv-0045",
+   "over_threshold": false,
+   "tokens": 3421,
+   "turns": 31
+  },
+  {
+   "conversation_id": "conv-0046",
+   "over_threshold": false,
+   "tokens": 2767,
+   "turns": 17
+  },
+  {
+   "conversation_id": "conv-0047",
+   "over_threshold": false,
+   "tokens": 7099,
+   "turns": 56
+  },
+  {
+   "conversation_id": "conv-0048",
+   "over_threshold": false,
+   "tokens": 6488,
+   "turns": 45
+  },
+  {
+   "conversation_id": "conv-0049",
+   "over_threshold": false,
+   "tokens": 3807,
+   "turns": 38
+  },
+  {
+   "conversation_id": "conv-0050",
+   "over_threshold": false,
+   "tokens": 4184,
+   "turns": 36
+  },
+  {
+   "conversation_id": "conv-0051",
+   "over_threshold": false,
+   "tokens": 7669,
+   "turns": 70
+  },
+  {
+   "conversation_id": "conv-0052",
+   "over_threshold": false,
+   "tokens": 1555,
+   "turns": 16
+  },
+  {
+   "conversation_id": "conv-0053",
+   "over_threshold": false,
+   "tokens": 1538,
+   "turns": 15
+  },
+  {
+   "conversation_id": "conv-0054",
+   "over_threshold": false,
+   "tokens": 2769,
+   "turns": 39
+  },
+  {
+   "conversation_id": "conv-0055",
+   "over_threshold": false,
+   "tokens": 3144,
+   "turns": 37
+  },
+  {
+   "conversation_id": "conv-0056",
+   "over_threshold": false,
+   "tokens": 5727,
+   "turns": 51
+  },
+  {
+   "conversation_id": "conv-0057",
+   "over_threshold": false,
+   "tokens": 2265,
+   "turns": 30
+  },
+  {
+   "conversation_id": "conv-0058",
+   "over_threshold": false,
+   "tokens": 4151,
+   "turns": 32
+  },
+  {
+   "conversation_id": "conv-0059",
+   "over_threshold": false,
+   "tokens": 1122,
+   "turns": 14
+  },
+  {
+   "conversation_id": "conv-0060",
+   "over_threshold": false,
+   "tokens": 1841,
+   "turns": 10
+  },
+  {
+   "conversation_id": "conv-0061",
+   "over_threshold": false,
+   "tokens": 3122,
+   "turns": 25
+  },
+  {
+   "conversation_id": "conv-0062",
+   "over_threshold": false,
+   "tokens": 1112,
+   "turns": 13
+  },
+  {
+   "conversation_id": "conv-0063",
+   "over_threshold": false,
+   "tokens": 6865,
+   "turns": 68
+  },
+  {
+   "conversation_id": "conv-0064",
+   "over_threshold": false,
+   "tokens": 951,
+   "turns": 21
+  },
+  {
+   "conversation_id": "conv-0065",
+   "over_threshold": false,
+   "tokens": 3787,
+   "turns": 31
+  },
+  {
+   "conversation_id": "conv-0066",
+   "over_threshold": false,
+   "tokens": 4004,
+   "turns": 49
+  },
+  {
+   "conversation_id": "conv-0067",
+   "over_threshold": false,
+   "tokens": 3170,
+   "turns": 40
+  },
+  {
+   "conversation_id": "conv-0068",
+   "over_threshold": false,
+   "tokens": 6882,
+   "turns": 72
+  },
+  {
+   "conversation_id": "conv-0069",
+   "over_threshold": false,
+   "tokens": 3872,
+   "turns": 42
+  },
+  {
+   "conversation_id": "conv-0070",
+   "over_threshold": true,
+   "tokens": 9089,
+   "turns": 81
+  },
+  {
+   "conversation_id": "conv-0071",
+   "over_threshold": false,
+   "tokens": 842,
+   "turns": 14
+  },
+  {
+   "conversation_id": "conv-0072",
+   "over_threshold": false,
+   "tokens": 5213,
+   "turns": 43
+  },
+  {
+   "conversation_id": "conv-0073",
+   "over_threshold": false,
+   "tokens": 3710,
+   "turns": 25
+  },
+  {
+   "conversation_id": "conv-0074",
+   "over_threshold": true,
+   "tokens": 11885,
+   "turns": 96
+  },
+  {
+   "conversation_id": "conv-0075",
+   "over_threshold": false,
+   "tokens": 5278,
+   "turns": 58
+  },
+  {
+   "conversation_id": "conv-0076",
+   "over_threshold": true,
+   "tokens": 9273,
+   "turns": 76
+  },
+  {
+   "conversation_id": "conv-0077",
+   "over_threshold": false,
+   "tokens": 1615,
+   "turns": 21
+  },
+  {
+   "conversation_id": "conv-0078",
+   "over_threshold": false,
+   "tokens": 5860,
+   "turns": 44
+  },
+  {
+   "conversation_id": "conv-0079",
+   "over_threshold": false,
+   "tokens": 1969,
+   "turns": 20
+  },
+  {
+   "conversation_id": "conv-0080",
+   "over_threshold": false,
+   "tokens": 3687,
+   "turns": 47
+  },
+  {
+   "conversation_id": "conv-0081",
+   "over_threshold": false,
+   "tokens": 7018,
+   "turns": 68
+  },
+  {
+   "conversation_id": "conv-0082",
+   "over_threshold": false,
+   "tokens": 2789,
+   "turns": 19
+  },
+  {
+   "conversation_id": "conv-0083",
+   "over_threshold": true,
+   "tokens": 10753,
+   "turns": 95
+  },
+  {
+   "conversation_id": "conv-0084",
+   "over_threshold": false,
+   "tokens": 2738,
+   "turns": 31
+  },
+  {
+   "conversation_id": "conv-0085",
+   "over_threshold": false,
+   "tokens": 5636,
+   "turns": 45
+  },
+  {
+   "conversation_id": "conv-0086",
+   "over_threshold": false,
+   "tokens": 2210,
+   "turns": 39
+  },
+  {
+   "conversation_id": "conv-0087",
+   "over_threshold": false,
+   "tokens": 6044,
+   "turns": 33
+  },
+  {
+   "conversation_id": "conv-0088",
+   "over_threshold": false,
+   "tokens": 5724,
+   "turns": 49
+  },
+  {
+   "conversation_id": "conv-0089",
+   "over_threshold": false,
+   "tokens": 4120,
+   "turns": 37
+  },
+  {
+   "conversation_id": "conv-0090",
+   "over_threshold": false,
+   "tokens": 2065,
+   "turns": 30
+  },
+  {
+   "conversation_id": "conv-0091",
+   "over_threshold": false,
+   "tokens": 7072,
+   "turns": 55
+  },
+  {
+   "conversation_id": "conv-0092",
+   "over_threshold": true,
+   "tokens": 9068,
+   "turns": 77
+  },
+  {
+   "conversation_id": "conv-0093",
+   "over_threshold": false,
+   "tokens": 6153,
+   "turns": 41
+  },
+  {
+   "conversation_id": "conv-0094",
+   "over_threshold": false,
+   "tokens": 4768,
+   "turns": 42
+  },
+  {
+   "conversation_id": "conv-0095",
+   "over_threshold": true,
+   "tokens": 12424,
+   "turns": 97
+  },
+  {
+   "conversation_id": "conv-0096",
+   "over_threshold": false,
+   "tokens": 3802,
+   "turns": 32
+  },
+  {
+   "conversation_id": "conv-0097",
+   "over_threshold": false,
+   "tokens": 6850,
+   "turns": 56
+  },
+  {
+   "conversation_id": "conv-0098",
+   "over_threshold": true,
+   "tokens": 12185,
+   "turns": 76
+  },
+  {
+   "conversation_id": "conv-0099",
+   "over_threshold": false,
+   "tokens": 4128,
+   "turns": 27
+  },
+  {
+   "conversation_id": "conv-0100",
+   "over_threshold": true,
+   "tokens": 8425,
+   "turns": 49
+  }
+ ],
+ "over_threshold": 17,
+ "threshold": 8000,
+ "tokenizer": "Qwen/Qwen3-4B-Instruct-2507"
+}

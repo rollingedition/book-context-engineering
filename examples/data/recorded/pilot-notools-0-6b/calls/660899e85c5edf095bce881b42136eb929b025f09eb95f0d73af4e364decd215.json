@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 2727,
+ "finish_reason": "length",
+ "item_id": "policy-0114",
+ "job_id": "pilot-notools/policy-0114",
+ "key": "660899e85c5edf095bce881b42136eb929b025f09eb95f0d73af4e364decd215",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2727,
+ "reply": "{\"name\": \"4.12\", \"arguments\": {\"ticket\": \"flexible\", \"date\": \"2027-03-0",
+ "reused_tokens": 0,
+ "setting": "v0-notools",
+ "split": "dev"
+}

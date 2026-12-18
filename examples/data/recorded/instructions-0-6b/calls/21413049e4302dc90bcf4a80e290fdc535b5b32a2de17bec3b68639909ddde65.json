@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 29,
+ "evaluated_tokens": 1028,
+ "finish_reason": "stop",
+ "item_id": "policy-0037",
+ "job_id": "instructions-0-6b/json/policy-0037",
+ "key": "21413049e4302dc90bcf4a80e290fdc535b5b32a2de17bec3b68639909ddde65",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1028,
+ "reply": "2027-04-04, YES, no clause ID, no date, no station or traveller ID, no word.",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

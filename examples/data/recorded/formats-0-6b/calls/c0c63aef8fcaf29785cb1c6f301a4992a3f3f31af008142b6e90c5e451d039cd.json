@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 56,
+ "evaluated_tokens": 1031,
+ "finish_reason": "stop",
+ "item_id": "policy-0011",
+ "job_id": "formats-0-6b/answer-first/policy-0011",
+ "key": "c0c63aef8fcaf29785cb1c6f301a4992a3f3f31af008142b6e90c5e451d039cd",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1031,
+ "reply": "{\n  \"answer\": 9.5,\n  \"reasoning\": \"The minimum party size for a group booking on the Tollmere Line is 6 passengers. A traveller files the fare band the ticket was bought under only for journeys that start in the same week.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

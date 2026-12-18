@@ -1,0 +1,5 @@
+recall at 1, the statement that states the current value: 0.550 (95% interval 0.350 to 0.750; n = 20; BM25, no model; dev, all 20 travellers)
+recall at 3, the statement that states the current value: 1.000 (95% interval 1.000 to 1.000; n = 20; BM25, no model; dev, all 20 travellers)
+top statement is a stale one: 9 of 20
+stale-first rankings that are exact score ties with the current statement: 4 of 9
+stale-first rankings where the stale statement outscores the current one: 5 of 9

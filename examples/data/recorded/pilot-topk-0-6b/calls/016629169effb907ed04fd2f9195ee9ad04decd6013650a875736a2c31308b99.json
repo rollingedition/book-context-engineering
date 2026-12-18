@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 2775,
+ "finish_reason": "length",
+ "item_id": "policy-0013",
+ "job_id": "pilot-topk/policy-0013",
+ "key": "016629169effb907ed04fd2f9195ee9ad04decd6013650a875736a2c31308b99",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2775,
+ "reply": "{\"name\": \"claim_delay_compensation\", \"arguments\": {\"traveller_id\": \"t-12345\", \"booking_ref\": \"",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 1441,
+ "finish_reason": "stop",
+ "item_id": "tools-0045",
+ "job_id": "tools-0-6b/mask-removed/tools-0045",
+ "key": "cbbad9381a8a2a60509e92f3e2bf1e81e4b667d1737e208ac54e2186c09b5901",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1441,
+ "reply": "{\"name\": \"claim_status\", \"arguments\": {\"claim_ref\": \"cl-954524\"}}",
+ "reused_tokens": 0,
+ "setting": "mask-removed",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 1488,
+ "finish_reason": "stop",
+ "item_id": "policy-0017",
+ "job_id": "final-dev-4b-11469fc129d7",
+ "key": "11469fc129d736df2986ddb98361327d49197f1483797eb1ed378350d65561e6",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1488,
+ "reply": "85 centimetres",
+ "reused_tokens": 0,
+ "setting": "final-spec",
+ "split": "dev"
+}

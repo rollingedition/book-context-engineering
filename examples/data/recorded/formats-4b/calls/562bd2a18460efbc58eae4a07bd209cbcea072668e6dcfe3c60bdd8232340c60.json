@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 7,
+ "evaluated_tokens": 833,
+ "finish_reason": "stop",
+ "item_id": "policy-0150",
+ "job_id": "formats-4b/grammar/policy-0150",
+ "key": "562bd2a18460efbc58eae4a07bd209cbcea072668e6dcfe3c60bdd8232340c60",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 833,
+ "reply": "{\"answer\":\"75 minutes\"}",
+ "reused_tokens": 0,
+ "setting": "grammar",
+ "split": "dev"
+}

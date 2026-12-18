@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 49,
+ "evaluated_tokens": 1053,
+ "finish_reason": "stop",
+ "item_id": "policy-0025",
+ "job_id": "formats-0-6b/json/policy-0025",
+ "key": "2546872ed6983663777034dbd4b354b8cf958e94346c74efb9f3eb492671adb8",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1053,
+ "reply": "{\n  \"answer\": \"yes\",\n  \"date\": \"2027-02-02\",\n  \"station\": \"No\",\n  \"clause_id\": \"6.3\",\n  \"type\": \"yes\"\n}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

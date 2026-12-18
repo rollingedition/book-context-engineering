@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 10,
+ "evaluated_tokens": 2043,
+ "finish_reason": "stop",
+ "item_id": "early-05",
+ "job_id": "history-probe-4b/full-2048/early-05",
+ "key": "bb787c95f1d37744ef551f6762c670d808815012116aba7004243036a54ddab0",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 2043,
+ "reply": "2027-02-03",
+ "reused_tokens": 0,
+ "setting": "full-2048",
+ "split": "dev"
+}

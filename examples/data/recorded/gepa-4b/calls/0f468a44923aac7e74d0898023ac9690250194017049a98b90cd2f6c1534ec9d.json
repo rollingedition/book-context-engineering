@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 21,
+ "evaluated_tokens": 1590,
+ "finish_reason": "stop",
+ "item_id": "-",
+ "job_id": "gepa-4b-0f468a44923a",
+ "key": "0f468a44923aac7e74d0898023ac9690250194017049a98b90cd2f6c1534ec9d",
+ "kind": "dspy",
+ "max_tokens": 256,
+ "prompt_tokens": 1590,
+ "reply": "<answer>\n[2.1, tariff-2027-07]\n</answer>",
+ "reused_tokens": 0,
+ "setting": "gepa",
+ "split": "train"
+}

@@ -1,0 +1,67 @@
+{
+ "script": "recordings/queue.py",
+ "model": "Qwen/Qwen3-0.6B-GGUF",
+ "model_version": "23749fefcc72300e3a2ad315e1317431b06b590a",
+ "prompt_sha256": "d2ac14585c660737429a40bb5d96926590df308375044228bad4d641f820ba4f",
+ "pins": {
+  "repo": "Qwen/Qwen3-0.6B-GGUF",
+  "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+  "file": "Qwen3-0.6B-Q8_0.gguf",
+  "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+  "size": 639446688,
+  "licence": "apache-2.0"
+ },
+ "thinking": "off: rendered with enable_thinking=False",
+ "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+ "vcpus": 4,
+ "threads": 4,
+ "llama_cpp": {
+  "llama_cpp_python": "0.3.38",
+  "system_info": "CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |"
+ },
+ "settings": {
+  "temperature": 0.0,
+  "top_k": 1,
+  "seed": 0,
+  "n_ctx": 16384,
+  "stop": [
+   "<|im_end|>"
+  ],
+  "max_tokens": {
+   "short": 32,
+   "json": 256
+  },
+  "reset_before_each_cold_call": true
+ },
+ "load_average_at_start_of_last_run": "3.90 3.93 3.92",
+ "data_manifest_sha256": "17380338e6a7e824dcc8a1a576baf8773b505ae718c40f0bd553376a4793ba87",
+ "jobs": 25,
+ "created": "2026-12-17",
+ "outputs": [
+  "calls/0a79f0afad313db02424825ac67f87c548c21ac4f03a72a4b0af0cb60ce857f1.json",
+  "calls/0b1551f3f21f9e21dbdd859f317128694e8bea98d7a71174d440250c723810d5.json",
+  "calls/18a73c4ea76a00b39a5e692d96fff3a6661050d2b9f751dad74b5d8ee886453c.json",
+  "calls/20f2d1958c6ea5cff8d5aff0af6cea9c03edc1f49006cd9c2c56b198a783f913.json",
+  "calls/2c66903d00f2ed65b60d507d3b1f3e160c56c4e5d085dd77c462c2210257fbc3.json",
+  "calls/3502067542575876138d5b90685a2eab6cd69cfaa4f9f3d20e5be15f96caa3b0.json",
+  "calls/3510d57c0ea5231d5bf57a99a08a68c014b0103b0ae7c9b758e5bf64fc60b73e.json",
+  "calls/52cfb6c05c97b89ca43a7405e3cad4cd2997bfe15436f4df5f6efa09ebdc349b.json",
+  "calls/5c0b9af51316ed2d7d21c6fbb327ac46030b742a4860db5ccb741eabf5f9255d.json",
+  "calls/64e37e0736b195ae9dcda6adbd5e7b076998296f52e55f711a7f07a912231ffb.json",
+  "calls/660899e85c5edf095bce881b42136eb929b025f09eb95f0d73af4e364decd215.json",
+  "calls/6f2b9649c30445c80d2481d83cf22f91ebe3b6c554fb84cf2f5ecf42594de34d.json",
+  "calls/71992e5f5ec205b72ea15c9f335848b9d873046fa57f310d2f7c8e93a1d8226a.json",
+  "calls/7616b049cd2cfa6a89cbf9c21a757f5f2b7cbe098a5158ff7bc3b4b2fb75cf35.json",
+  "calls/78303893417b4b8bfc800849b77c0af577e23ff7e4c1dff3e83a9979ef402a50.json",
+  "calls/8267302d9a6dd9f406c7e36466f335245805b180f862797dbda6e60bd12090d5.json",
+  "calls/8aace210666e60fa57d467a95b1f11de45568bb0c5a89f1cc0d6b253aacea65b.json",
+  "calls/8f1ae217ae186c3f73aeac84b3c8a73832aa08623e35f30e3aadea81126c75cf.json",
+  "calls/9d0274169d7fbae5d52d6cd14fae54ab1e781a1328b4d20d26252f689f85dcc6.json",
+  "calls/b5e61694d283aafe9a583e3714d41ffec6777cf25049e2b00ad9185f41ddfd7e.json",
+  "calls/ba2960efe8787a7e41fa5647c71988a71ba608bd449d424693fcfec8c693d141.json",
+  "calls/bae118be98d21ef5958e3328f19294df34895870dfc66e72b01447ececa990a0.json",
+  "calls/bcac5d530dcdc8acf2729cdf1aa6e9266217b7f2de1923badab723e0fd857f63.json",
+  "calls/d907de218c21759854f84af84b0946cda44e7ed8a6ab2e3769d466239288ae6d.json",
+  "calls/f6803557395b02f20d0e62410625571570adc1d6a841a2b0830b471b4d7e05df.json"
+ ]
+}

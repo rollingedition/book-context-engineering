@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 13,
+ "evaluated_tokens": 850,
+ "finish_reason": "stop",
+ "item_id": "policy-0097",
+ "job_id": "formats-0-6b/grammar/policy-0097",
+ "key": "a4e65c21baff3b5f7077895efb70ede3eee200155a5d3137c472457c1f92b317",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 850,
+ "reply": "{\n  \"answer\": \"11.10\"\n}",
+ "reused_tokens": 0,
+ "setting": "grammar",
+ "split": "dev"
+}

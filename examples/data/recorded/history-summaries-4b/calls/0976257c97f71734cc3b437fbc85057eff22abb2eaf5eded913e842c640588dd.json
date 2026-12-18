@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 95,
+ "evaluated_tokens": 1991,
+ "finish_reason": "stop",
+ "item_id": "late-05",
+ "job_id": "history-summaries-4b/summary-write/late-05",
+ "key": "0976257c97f71734cc3b437fbc85057eff22abb2eaf5eded913e842c640588dd",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1991,
+ "reply": "Travel date: 2027-02-10. Passengers: 2. Route: Elm Tarn to Nettle Hythe. Ticket class: Standard or First (available). Railcard: Young Railcard held. Step-free access: Not confirmed for all stops on Mardell or Quennel Lines. Luggage rules: Not available for Mardell or Quennel Lines. All journey options include step-free access only where specified.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

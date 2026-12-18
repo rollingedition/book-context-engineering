@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 63,
+ "evaluated_tokens": 923,
+ "finish_reason": "stop",
+ "item_id": "policy-0083",
+ "job_id": "formats-0-6b/answer-first/policy-0083",
+ "key": "c8e7183b3252bade14123519288d556b3ac58299795d04ecd02e57bc5bcb6e06",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 923,
+ "reply": "{\n  \"answer\": 4.3,\n  \"reasoning\": \"The published figure for the refund fee on standard tickets requested after departure is 15 per cent. Therefore, the share of the fare kept as a fee when a standard ticket is refunded after departure is 15 per cent.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

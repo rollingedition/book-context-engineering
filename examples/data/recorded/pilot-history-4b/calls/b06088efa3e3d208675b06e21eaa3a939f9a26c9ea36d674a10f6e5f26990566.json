@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 9262,
+ "finish_reason": "stop",
+ "item_id": "history-0015",
+ "job_id": "pilot-history/history-0015",
+ "key": "b06088efa3e3d208675b06e21eaa3a939f9a26c9ea36d674a10f6e5f26990566",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 9262,
+ "reply": "st-037",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

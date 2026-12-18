@@ -1,0 +1,9 @@
+pilot-v0-4b: calls 40, count mismatches 0, prompts not rebuilt 0
+pilot-v0-0-6b: calls 40, count mismatches 0, prompts not rebuilt 0
+pilot-topk-4b: calls 25, count mismatches 0, prompts not rebuilt 0
+pilot-topk-0-6b: calls 25, count mismatches 0, prompts not rebuilt 0
+pilot-notools-0-6b: calls 25, count mismatches 0, prompts not rebuilt 0
+pilot-notoolrule-0-6b: calls 25, count mismatches 0, prompts not rebuilt 0
+budget-v0-4b: calls 40, count mismatches 0, prompts not rebuilt 0
+recorded calls checked: 220
+mismatches against prompt_tokens (must be zero): 0

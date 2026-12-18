@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 4062,
+ "finish_reason": "stop",
+ "item_id": "policy-0062",
+ "job_id": "budget-v0/policy-0062",
+ "key": "7ca31361eea3d87baf9a64fd791c715fbb132003a7cfb95a048f09a9f8b4cd38",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 4062,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "v0-budget-4096",
+ "split": "dev"
+}

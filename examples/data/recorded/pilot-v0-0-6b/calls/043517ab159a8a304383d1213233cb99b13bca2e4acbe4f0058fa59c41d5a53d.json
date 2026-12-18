@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 4453,
+ "finish_reason": "stop",
+ "item_id": "policy-0100",
+ "job_id": "pilot-v0/policy-0100",
+ "key": "043517ab159a8a304383d1213233cb99b13bca2e4acbe4f0058fa59c41d5a53d",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 4453,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

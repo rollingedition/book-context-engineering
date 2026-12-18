@@ -1,0 +1,9 @@
+v0, all kinds: 0.450 (95% interval 0.300 to 0.600; n = 40; recorded 4B; dev)
+v0 packed to 4,096 tokens, all kinds: 0.300 (95% interval 0.150 to 0.450; n = 40; recorded 4B; dev)
+packed minus v0, paired: -0.150 (95% interval -0.275 to -0.025; n = 40 paired; recorded 4B; dev)
+items right only with the budget: 1
+items right only in v0: 7
+items right only in v0, gold clause dropped by packing: 1
+items right only in v0, policy: 3
+items right only in v0, tools: 0
+items right only in v0, history: 4

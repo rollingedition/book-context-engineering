@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 55,
+ "evaluated_tokens": 1083,
+ "finish_reason": "stop",
+ "item_id": "policy-0025",
+ "job_id": "formats-0-6b/answer-first/policy-0025",
+ "key": "b95317fa63bf422724adee9e3e5624222053e85b004f65cb59c528822e62290b",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1083,
+ "reply": "{\n  \"answer\": 6.3,\n  \"reasoning\": \"The tariff clause [6.3] states that the number of large dogs allowed per passenger is set at 1. This is the maximum number of large dogs a single traveller can have.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

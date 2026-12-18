@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 12,
+ "evaluated_tokens": 1495,
+ "finish_reason": "stop",
+ "item_id": "-",
+ "job_id": "bootstrap-0-6b-dab6b8a293da",
+ "key": "dab6b8a293da894325e1315b7c70bfb59689c12aca43d15683e37aa7fc47a78c",
+ "kind": "dspy",
+ "max_tokens": 256,
+ "prompt_tokens": 1495,
+ "reply": "<answer>\nNOT IN TARIFF\n</answer>",
+ "reused_tokens": 0,
+ "setting": "bootstrap",
+ "split": "train"
+}

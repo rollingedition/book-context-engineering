@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 3,
+ "evaluated_tokens": 1451,
+ "finish_reason": "stop",
+ "item_id": "policy-0013",
+ "job_id": "final-dev-4b-dcf2df072082",
+ "key": "dcf2df0720821939bf9ef29f9675419eb38f669d6450691c2c3f5c90bd4d3222",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1451,
+ "reply": "40 minutes",
+ "reused_tokens": 0,
+ "setting": "final-spec",
+ "split": "dev"
+}

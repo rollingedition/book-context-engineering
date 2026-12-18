@@ -1,0 +1,36 @@
+0.6B, 0 shots, shot answers a value, of 0: 0
+0.6B, 0 shots, shot answers NOT IN TARIFF, of 0: 0
+0.6B, 0 shots, shot answers a clause ID, of 0: 0
+0.6B, 0 shots, correct, of 25 (below the 0.3 floor; no accuracy claim): 4
+0.6B, 0 shots, declined, of 25: 0
+0.6B, 0 shots, false declines, of 25: 0
+0.6B, 0 shots, clause ID or header where a value is asked, of 25: 3
+0.6B, 0 shots, value copied from a shot, of 25: 0
+0.6B, 0 shots, tool-call JSON, of 25: 0
+0.6B, 1 shots, shot answers a value, of 1: 1
+0.6B, 1 shots, shot answers NOT IN TARIFF, of 1: 0
+0.6B, 1 shots, shot answers a clause ID, of 1: 0
+0.6B, 1 shots, correct, of 25 (below the 0.3 floor; no accuracy claim): 4
+0.6B, 1 shots, declined, of 25: 1
+0.6B, 1 shots, false declines, of 25: 0
+0.6B, 1 shots, clause ID or header where a value is asked, of 25: 11
+0.6B, 1 shots, value copied from a shot, of 25: 5
+0.6B, 1 shots, tool-call JSON, of 25: 0
+0.6B, 3 shots, shot answers a value, of 3: 2
+0.6B, 3 shots, shot answers NOT IN TARIFF, of 3: 1
+0.6B, 3 shots, shot answers a clause ID, of 3: 0
+0.6B, 3 shots, correct, of 25 (below the 0.3 floor; no accuracy claim): 5
+0.6B, 3 shots, declined, of 25: 15
+0.6B, 3 shots, false declines, of 25: 12
+0.6B, 3 shots, clause ID or header where a value is asked, of 25: 5
+0.6B, 3 shots, value copied from a shot, of 25: 1
+0.6B, 3 shots, tool-call JSON, of 25: 0
+0.6B, 8 shots, shot answers a value, of 8: 2
+0.6B, 8 shots, shot answers NOT IN TARIFF, of 8: 2
+0.6B, 8 shots, shot answers a clause ID, of 8: 4
+0.6B, 8 shots, correct, of 25 (below the 0.3 floor; no accuracy claim): 4
+0.6B, 8 shots, declined, of 25: 15
+0.6B, 8 shots, false declines, of 25: 12
+0.6B, 8 shots, clause ID or header where a value is asked, of 25: 8
+0.6B, 8 shots, value copied from a shot, of 25: 3
+0.6B, 8 shots, tool-call JSON, of 25: 0

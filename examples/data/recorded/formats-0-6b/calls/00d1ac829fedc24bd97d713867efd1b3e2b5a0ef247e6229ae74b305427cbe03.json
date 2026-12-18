@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 56,
+ "evaluated_tokens": 880,
+ "finish_reason": "stop",
+ "item_id": "policy-0097",
+ "job_id": "formats-0-6b/reason-first/policy-0097",
+ "key": "00d1ac829fedc24bd97d713867efd1b3e2b5a0ef247e6229ae74b305427cbe03",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 880,
+ "reply": "{\n  \"reasoning\": \"The tariff clause 11.10 applies to the Sallow Line and states that the delay on night services needed for compensation is 45 minutes. The answer is 45 minutes.\",\n  \"answer\": 45\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 38,
+ "evaluated_tokens": 1030,
+ "finish_reason": "stop",
+ "item_id": "tools-0024",
+ "job_id": "tools-0-6b/near-miss-wording-1/tools-0024",
+ "key": "dee912a9ce14326acf1b31bbefb8a8009f319f36eab71ab55c5b54417a03f054",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1030,
+ "reply": "{\"name\": \"quote_season_fare\", \"arguments\": {\"destination\": \"st-011\", \"origin\": \"st-030\", \"months\": 1}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-1",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 100,
+ "evaluated_tokens": 1907,
+ "finish_reason": "stop",
+ "item_id": "late-17",
+ "job_id": "history-summaries-4b/summary-write/late-17",
+ "key": "801fd5b1046e6bc35d229dbc842d109131c8d8e316b6462c727b691e1dd7a77d",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1907,
+ "reply": "Travel date: 2027-01-31. Passengers: 4. Route: Yarrow Fold to Vetch Cross (Quennel Line). Ticket class: Standard/First. Railcard: Not held. All stops on the Quennel Line have step-free access. No buffet available. First night service: 18:37 (departures). Luggage rules and quiet carriage details available per line. Step-free access confirmed for all lines queried.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

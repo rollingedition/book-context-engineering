@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 42,
+ "evaluated_tokens": 1044,
+ "finish_reason": "stop",
+ "item_id": "policy-0105",
+ "job_id": "formats-4b/json/policy-0105",
+ "key": "0d473c400e4be375a2f1f3e8aeaa6d48ce1266d67fdebd42c2eb42f5e0aa6dc4",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1044,
+ "reply": "{\"answer\":\"The tariff clauses provided do not specify a deadline for submitting a claim after a late train on the Tollmere Line. Therefore, no specific date or deadline can be determined from the given information.\"}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

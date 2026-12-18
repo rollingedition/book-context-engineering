@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 16520,
+ "finish_reason": "stop",
+ "item_id": "history-0087",
+ "job_id": "retime-4b/v0-16384/history-0087",
+ "key": "72e2bbdfb2c19f376078267397aa509a0f579e01c2350f6cabf2c93c005c23cf",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 16520,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "v0-16384",
+ "split": "dev"
+}

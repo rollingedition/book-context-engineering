@@ -1,0 +1,7 @@
+full prompt tokens at every position: 2,048 (checked on all 60 prompts)
+accuracy, gold first: 0.800 (95% interval 0.600 to 0.950; n = 20; recorded 4B; dev, all 20)
+accuracy, gold middle: 0.450 (95% interval 0.250 to 0.700; n = 20; recorded 4B; dev, all 20)
+accuracy, gold last: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 4B; dev, all 20)
+accuracy, gold middle minus first: -0.350 (95% interval -0.550 to -0.150; n = 20 paired; recorded 4B; dev, all 20)
+accuracy, gold last minus first: no difference this run can detect at n = 20: -0.250 (95% interval -0.550 to 0.050; n = 20 paired; recorded 4B; dev, all 20)
+accuracy, gold middle minus last: no difference this run can detect at n = 20: -0.100 (95% interval -0.300 to 0.150; n = 20 paired; recorded 4B; dev, all 20)

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 40,
+ "evaluated_tokens": 1670,
+ "finish_reason": "stop",
+ "item_id": "tools-0004",
+ "job_id": "tools-4b/list-6/tools-0004",
+ "key": "c601db3d30002c14cddf93be630ad5b6a721acff2fa7c17482679ca10ce0b1a1",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1670,
+ "reply": "{\"name\": \"request_refund\", \"arguments\": {\"traveller_id\": \"t-00487\", \"booking_ref\": \"bk-161953\"}}",
+ "reused_tokens": 0,
+ "setting": "list-6",
+ "split": "dev"
+}

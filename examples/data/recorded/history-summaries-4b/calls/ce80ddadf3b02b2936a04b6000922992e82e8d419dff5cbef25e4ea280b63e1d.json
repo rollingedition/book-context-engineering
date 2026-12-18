@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 89,
+ "evaluated_tokens": 1885,
+ "finish_reason": "stop",
+ "item_id": "late-20",
+ "job_id": "history-summaries-4b/summary-write/late-20",
+ "key": "ce80ddadf3b02b2936a04b6000922992e82e8d419dff5cbef25e4ea280b63e1d",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1885,
+ "reply": "Travel date: 2027-02-06  \nPassengers: 3  \nStations: Nettle Hythe to Dapple Gate  \nTicket class: Standard or First (available)  \nRailcard: Adult railcard held  \nNo specific luggage rules, step-free access, or buffet details provided for lines. First night service times not available. Quiet carriage location not confirmed. Step-free access not confirmed for all stops.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

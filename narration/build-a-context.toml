@@ -1,0 +1,44 @@
+# Chapter build-a-context's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.load-the-railway]
+say = "The code counts the clauses in each tariff version, the parts, the tokens in each tariff text, the tools the first context offers, and the items of each kind in each split. It prints the case's counts: {{out:load-the-railway:distinct clause IDs}} clause IDs across {{out:load-the-railway:parts}} parts, and {{out:load-the-railway:tools in the v0 list}} tools."
+
+[examples.context-v0-token-bill]
+say = "The code builds one policy item's prompt and counts each part's tokens. For that item the clauses take {{out:context-v0-token-bill:clauses, tokens for policy-0001}} tokens of a total of {{out:context-v0-token-bill:total prompt, tokens for policy-0001}}. Then it counts every prompt in the pilot and prints the median, which is {{out:context-v0-token-bill:median total prompt over the pilot, tokens}} tokens, with the smallest and the largest. It also counts the policy items whose kept clauses lack the gold clause, which is {{out:context-v0-token-bill:items with a gold clause whose kept clauses lack it}}. It runs no model."
+
+[examples.score-v0-recorded]
+say = "The code replays the recorded 4B on v0 for the forty pilot items, scores each reply against its gold answer, and prints the counts. Of the policy items, {{out:score-v0-recorded:recorded 4B, v0, dev pilot, policy, correct out of 25}} are right. On the tool items, the model picks the right tool {{out:score-v0-recorded:recorded 4B, v0, dev pilot, tools, right tool out of 10}} times and gets the arguments right {{out:score-v0-recorded:recorded 4B, v0, dev pilot, tools, right arguments out of 10}} times. It also checks each tool item's station IDs against the railway's station list, and prints the false declines and the false answers."
+
+[examples.live-small-model]
+say = "The code runs the live 0.6B on four dev policy items, with no tools offered and the instructions without the tool rule. It prints each reply beside its gold answer, then the number of replies it gets right, which is {{out:live-small-model:live 0.6B, no tools, correct out of 4}}, and the number of near ties."
+
+[examples.score-small-recorded]
+say = "The code replays the recorded 0.6B on the same 25 pilot policy items, with no tools and the instructions without the tool rule, and scores each reply against its gold answer. It prints the number right, which is {{out:score-small-recorded:recorded 0.6B, no tools, no tool rule, dev pilot, policy, correct out of 25}} of 25. It then counts the replies that give a clause ID or a clause header where a value is asked, which is {{out:score-small-recorded:recorded 0.6B, no tools, no tool rule, dev pilot, clause ID or header where a value is asked, out of 23}} of the 23 such items."
+
+[examples.rough-token-bill]
+say = "The code averages each part of the token bill over the forty pilot items, prints each mean, and names the part with the most tokens on average: the clauses, at {{out:rough-token-bill:mean tokens in clauses, over 40 items}} tokens. The conversation averages {{out:rough-token-bill:mean tokens in conversation, over 5 history items}} tokens over the five history items, against {{out:rough-token-bill:mean tokens in conversation, over 40 items}} over all forty. It also reads the accuracy by kind from the same replay, and draws both as one figure."
+
+[[blocks]]
+section = "build-the-first-context"
+starts = "<|im_start|>system"
+say = "The shape of a prompt with a system message and one question: the system message holds the instructions, the kept clauses and the tools; the question follows as a user message; and a marker opens the reply. Each part sits between the template's role markers."
+
+[[tables]]
+section = "score-the-answers"
+starts = "| Part |"
+say = "A table of the mean tokens per prompt for each part of the token bill, over the forty pilot items: the instructions, the clauses, the tools, the conversation, the question, and the template and joins."
+
+[[tables]]
+section = "where-the-first-version-breaks"
+starts = "| Break |"
+say = "A table of the ten breaks the first version shows. Each row names the break, what chapter 1's numbers show, and the chapter that fixes it."
+
+[terms]
+"examples/lib/score.py" = "the score module in the examples library"
+"NOT IN TARIFF" = "not in tariff"
+"INSTRUCTIONS_NO_TOOLS" = "instructions, no tools"
+
+[words]

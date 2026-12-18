@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 13,
+ "evaluated_tokens": 1683,
+ "finish_reason": "stop",
+ "item_id": "policy-0196",
+ "job_id": "heldout-4b-9c88399f41eb",
+ "key": "9c88399f41eb051326846fad9b0bb799c8ddd3de7d7ac19f4d9182c860ffb698",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1683,
+ "reply": "{\n  \"answer\": \"NOT IN TARIFF\"\n}",
+ "reused_tokens": 0,
+ "setting": "hand-tuned",
+ "split": "held-out"
+}

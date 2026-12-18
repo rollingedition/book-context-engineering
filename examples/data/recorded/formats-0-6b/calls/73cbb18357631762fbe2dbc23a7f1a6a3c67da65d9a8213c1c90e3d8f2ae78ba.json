@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 44,
+ "evaluated_tokens": 1091,
+ "finish_reason": "stop",
+ "item_id": "policy-0049",
+ "job_id": "formats-0-6b/answer-first/policy-0049",
+ "key": "73cbb18357631762fbe2dbc23a7f1a6a3c67da65d9a8213c1c90e3d8f2ae78ba",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1091,
+ "reply": "{\n  \"answer\": 10.4,\n  \"reasoning\": \"The price of a 12-month season ticket on the Sallow Line is set at GBP 84.20.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

@@ -1,0 +1,11 @@
+slug = "context-engineering"
+title = "Context Engineering"
+summary = "How to choose what a model reads on each call, and measure whether a change helped: a token budget, instructions, examples, retrieved passages, tools, history and memory, structured output and a layout for the cache, tuned with DSPy, on a railway travel assistant's task set."
+status = "live"            # draft | live | unmaintained | retired
+level = "in-practice"       # foundations | in-practice
+reader = "For engineers who build assistants on a model and need to know what it sees, what that costs and whether a change helped."
+skills = ["prompt-engineering", "retrieval-augmented-generation", "ai-agents", "llm-evaluation", "large-language-models"]   # 1 to 5; the first is primary
+line = "main"               # edition line
+core_libraries = ["bm25s", "dspy", "pydantic", "tokenizers", "torch", "transformers"]   # names only; versions are pinned with the examples
+expert_reviewer = ""        # unused since D-055: the stamp names no reviewer
+sponsor = ""                # only for a sponsored book

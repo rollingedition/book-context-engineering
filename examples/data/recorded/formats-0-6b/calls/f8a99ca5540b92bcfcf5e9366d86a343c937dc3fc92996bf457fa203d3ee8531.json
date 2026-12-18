@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 60,
+ "evaluated_tokens": 1024,
+ "finish_reason": "stop",
+ "item_id": "policy-0187",
+ "job_id": "formats-0-6b/answer-first/policy-0187",
+ "key": "f8a99ca5540b92bcfcf5e9366d86a343c937dc3fc92996bf457fa203d3ee8531",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1024,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"The tariff clause [6.2] states that assistance dogs are not permitted on night services of the Tollmere Line. Therefore, on 2027-09-05, assistance dogs are not allowed.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

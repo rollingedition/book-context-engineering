@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 6,
+ "evaluated_tokens": 279,
+ "finish_reason": "stop",
+ "item_id": "policy-0192",
+ "job_id": "passages-4b/top-1/policy-0192",
+ "key": "d2af2b0dfb10c06b119be40c429e29239dcad888006252b3223fbba722bda0f8",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 279,
+ "reply": "GBP 2.00",
+ "reused_tokens": 0,
+ "setting": "top-1",
+ "split": "dev"
+}

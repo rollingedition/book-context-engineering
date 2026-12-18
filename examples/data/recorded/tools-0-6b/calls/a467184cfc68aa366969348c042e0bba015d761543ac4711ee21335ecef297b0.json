@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 6011,
+ "finish_reason": "stop",
+ "item_id": "tools-0068",
+ "job_id": "tools-0-6b/count-48/tools-0068",
+ "key": "a467184cfc68aa366969348c042e0bba015d761543ac4711ee21335ecef297b0",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 6011,
+ "reply": "{\"name\": \"refund_quote\", \"arguments\": {\"booking_ref\": \"bk-514402\"}}",
+ "reused_tokens": 0,
+ "setting": "count-48",
+ "split": "dev"
+}

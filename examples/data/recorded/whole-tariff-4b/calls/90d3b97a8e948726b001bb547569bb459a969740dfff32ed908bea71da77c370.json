@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 2,
+ "evaluated_tokens": 28,
+ "finish_reason": "stop",
+ "item_id": "policy-0119",
+ "job_id": "whole-tariff-4b/whole-tariff/policy-0119",
+ "key": "90d3b97a8e948726b001bb547569bb459a969740dfff32ed908bea71da77c370",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 26470,
+ "reply": "16",
+ "reused_tokens": 26442,
+ "setting": "whole-tariff",
+ "split": "dev"
+}

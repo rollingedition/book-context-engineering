@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 12,
+ "evaluated_tokens": 1557,
+ "finish_reason": "stop",
+ "item_id": "policy-0015",
+ "job_id": "dev-4b-08600492efb7",
+ "key": "08600492efb7fe5814f27dc872feacfe60069b4f75c5ea5239b8ea8afe72f54c",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1557,
+ "reply": "<answer>\nNOT IN TARIFF\n</answer>",
+ "reused_tokens": 0,
+ "setting": "hand-tuned",
+ "split": "dev"
+}

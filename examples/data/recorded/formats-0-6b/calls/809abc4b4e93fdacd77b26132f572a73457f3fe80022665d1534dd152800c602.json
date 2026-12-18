@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 60,
+ "evaluated_tokens": 922,
+ "finish_reason": "stop",
+ "item_id": "policy-0010",
+ "job_id": "formats-0-6b/answer-first/policy-0010",
+ "key": "809abc4b4e93fdacd77b26132f572a73457f3fe80022665d1534dd152800c602",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 922,
+ "reply": "{\n  \"answer\": 8.2,\n  \"reasoning\": \"The notice needed to book assistance for alighting on the Mardell Line is 24 hours. The notice required on 2027-06-09 would be 24 hours.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

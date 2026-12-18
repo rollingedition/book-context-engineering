@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 29,
+ "evaluated_tokens": 12535,
+ "finish_reason": "stop",
+ "item_id": "policy-0025",
+ "job_id": "pilot-v0/policy-0025",
+ "key": "faa369206ef06332e330d7e7528d59031c72d3a86ecefb05a9450f1dbf233606",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 12535,
+ "reply": "1.12, tariff-2027-01, in force from 2027-01-04",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

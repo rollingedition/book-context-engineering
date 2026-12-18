@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 3,
+ "evaluated_tokens": 1157,
+ "finish_reason": "stop",
+ "item_id": "policy-0001",
+ "job_id": "floor-0-6b/shots-3/policy-0001",
+ "key": "3a4f380df794d4a6bf1780c5fe7ad982fcd542274823e220d27c1344f5a8105b",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1157,
+ "reply": "6.3",
+ "reused_tokens": 0,
+ "setting": "shots-3",
+ "split": "dev"
+}

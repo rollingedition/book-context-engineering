@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 40,
+ "evaluated_tokens": 1626,
+ "finish_reason": "stop",
+ "item_id": "tools-0040",
+ "job_id": "tools-0-6b/count-6/tools-0040",
+ "key": "cbdc8cff9d6df5e96ccb7ccb67b5da32ff9927b21ad309530d7d8e5f70f71a30",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1626,
+ "reply": "{\"name\": \"change_booking\", \"arguments\": {\"booking_ref\": \"bk-680945\", \"new_date\": \"2027-01-28\"}}",
+ "reused_tokens": 0,
+ "setting": "count-6",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 891,
+ "finish_reason": "stop",
+ "item_id": "policy-0167",
+ "job_id": "instructions-0-6b/short/policy-0167",
+ "key": "f38c01b1c18ea94225b95b25ef32934df677621fff201a6aaba127415c0088ff",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 891,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "short",
+ "split": "dev"
+}

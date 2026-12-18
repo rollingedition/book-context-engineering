@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 7712,
+ "finish_reason": "length",
+ "item_id": "policy-0109",
+ "job_id": "pilot-v0/policy-0109",
+ "key": "91a494d213c79e62da8d6ea55b7eaa8ed89bca40a9614e958f6823f8dd224c64",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 7712,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2027-06-01\", \"origin\": \"Mard",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

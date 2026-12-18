@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 57,
+ "evaluated_tokens": 1083,
+ "finish_reason": "stop",
+ "item_id": "policy-0025",
+ "job_id": "formats-0-6b/reason-first/policy-0025",
+ "key": "732aa51aae9f7e2f55065474a59723ae90fd6b78ab62ebcf1e1df8dfd0eb476a",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1083,
+ "reply": "{\n  \"reasoning\": \"The tariff clause [6.3, tariff-2027-01] states that the maximum number of large dogs allowed per passenger is 1. This is the relevant clause for the question.\",\n  \"answer\": \"yes\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

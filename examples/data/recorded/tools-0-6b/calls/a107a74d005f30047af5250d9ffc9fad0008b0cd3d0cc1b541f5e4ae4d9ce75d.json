@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 3786,
+ "finish_reason": "stop",
+ "item_id": "tools-0044",
+ "job_id": "tools-0-6b/mask-masked/tools-0044",
+ "key": "a107a74d005f30047af5250d9ffc9fad0008b0cd3d0cc1b541f5e4ae4d9ce75d",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 3786,
+ "reply": "{\"name\": \"refund_quote\", \"arguments\": {\"booking_ref\": \"bk-385161\"}}",
+ "reused_tokens": 0,
+ "setting": "mask-masked",
+ "split": "dev"
+}

@@ -1,0 +1,19 @@
+# The book's own readings that every chapter shares (narration/lexicon.toml; the chapter files hold their own).
+# [terms]: exact, case-sensitive replacements. [words]: whole words in any case. Shared rules already cover JSON, CSV and e.g.
+
+[terms]
+"tariff-2027-01" = "tariff twenty twenty-seven oh one"
+"tariff-2027-07" = "tariff twenty twenty-seven oh seven"
+"Qwen3-4B-Instruct-2507" = "Chwen three, four B Instruct, twenty-five oh seven"
+"Qwen3-0.6B" = "Chwen three, zero point six B"
+"BM25" = "B M twenty-five"
+"DSPy" = "dee ess pie"
+"GGUF" = "G G U F"
+"llama.cpp" = "llama dot C P P"
+"XML" = "X M L"
+"Qwen3" = "Chwen three"
+"Qwen" = "Chwen"
+"0.6B" = "zero point six B"
+"4B" = "four B"
+
+[words]

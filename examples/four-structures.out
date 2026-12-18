@@ -1,0 +1,12 @@
+prompt tokens, prose, mean on the 0.6B tokenizer: 952
+recorded 0.6B, prose, tool-call replies, out of 20: 0
+recorded 0.6B, prose, declines, out of 20: 1
+prompt tokens, xml, mean on the 0.6B tokenizer: 971
+recorded 0.6B, xml, tool-call replies, out of 20: 0
+recorded 0.6B, xml, declines, out of 20: 0
+prompt tokens, json, mean on the 0.6B tokenizer: 969
+recorded 0.6B, json, tool-call replies, out of 20: 0
+recorded 0.6B, json, declines, out of 20: 2
+recorded 4B, prose, accuracy: 0.650 (95% interval 0.450 to 0.850; n = 20; recorded 4B; dev)
+recorded 4B, JSON, accuracy: 0.750 (95% interval 0.550 to 0.900; n = 20; recorded 4B; dev)
+recorded 4B, JSON minus prose, paired: no difference this run can detect at n = 20: +0.100 (95% interval 0.000 to 0.250; n = 20 paired; recorded 4B; dev)

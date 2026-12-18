@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 9,
+ "evaluated_tokens": 763,
+ "finish_reason": "stop",
+ "item_id": "policy-0067",
+ "job_id": "formats-0-6b/json/policy-0067",
+ "key": "501fbca86ab0762bd8ac2ff47685a6876166328d61c709b93e1ce0f3c0e8cf9a",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 763,
+ "reply": "{\n  \"answer\": \"no\"\n}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

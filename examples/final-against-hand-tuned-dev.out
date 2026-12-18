@@ -1,0 +1,4 @@
+dev subset: 20 answerable policy items of split dev, in item-ID order; n = 20
+final spec, dev accuracy: 0.600 (95% interval 0.400 to 0.800; n = 20; recorded 4B; dev)
+hand-tuned, dev accuracy: 0.550 (95% interval 0.300 to 0.750; n = 20; recorded 4B; dev)
+final spec minus hand-tuned, accuracy: no difference this run can detect at n = 20: +0.050 (95% interval 0.000 to 0.150; n = 20 paired; recorded 4B; dev)

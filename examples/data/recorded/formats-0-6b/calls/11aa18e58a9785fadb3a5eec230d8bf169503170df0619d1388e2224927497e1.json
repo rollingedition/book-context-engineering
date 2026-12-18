@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 86,
+ "evaluated_tokens": 1014,
+ "finish_reason": "stop",
+ "item_id": "policy-0023",
+ "job_id": "formats-0-6b/answer-first/policy-0023",
+ "key": "11aa18e58a9785fadb3a5eec230d8bf169503170df0619d1388e2224927497e1",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1014,
+ "reply": "{\n  \"answer\": 2,\n  \"reasoning\": \"The tariff clause [2.14, tariff-2027-01] states that the standard single fare for short journeys on the Sallow Line is set at GBP 23.30. Therefore, the charge for moving a single ticket on the Sallow line to a different train is GBP 23.30.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

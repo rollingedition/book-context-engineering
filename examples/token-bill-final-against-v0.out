@@ -1,0 +1,15 @@
+held-out items by kind: policy 50, tools 30, history 25, memory 15
+held-out policy items answerable and eligible (the set the final spec is billed on): n = 50
+final part directory - tokens: median 565, largest 565
+final part instruction - tokens: median 85, largest 85
+final part passages - tokens: median 772, largest 1,022
+final part question - tokens: median 31, largest 37
+v0 part clauses - tokens: median 4,825, largest 10,845
+v0 part conversation - tokens: median 0, largest 0
+v0 part instructions - tokens: median 140, largest 140
+v0 part question - tokens: median 31, largest 37
+v0 part template and joins - tokens: median 19, largest 19
+v0 part tools - tokens: median 1,829, largest 1,829
+final spec, whole prompt: median 1,469, largest 1,720
+v0, whole prompt: median 6,844, largest 12,865
+final minus v0 per item: fewer on 50, more on 0, equal on 0; n = 50

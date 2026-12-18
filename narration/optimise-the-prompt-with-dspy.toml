@@ -1,0 +1,59 @@
+# Chapter optimise-the-prompt-with-dspy's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.program-and-metric]
+say = "The code shows the program's two inputs and its one output, and the start of its instruction. It counts the context tokens of the dev subset, and it runs the metric on three answers settled by hand: four point five for four point five zero is correct, forty-five is not, and a declined answer is wrong against a number. It prints the subset's size, {{out:program-and-metric:dev subset}}, and the three checks, {{out:program-and-metric:metric checks passed}}."
+
+[examples.gepa-replayed]
+say = "The code replays GEPA from its recording, with a budget of forty metric calls, seed zero and one thread. It prints what GEPA changed in the instruction, which here is nothing, then the score of its one candidate on the twenty dev items, and the calls it used. The output says the run used {{out:gepa-replayed:metric calls used}}, and that the recording answered {{out:gepa-replayed:calls answered from the recording}} of its calls. It gives the prompt tokens the optimiser spent, {{out:gepa-replayed:prompt tokens spent by the optimiser}}, and the mean per call."
+
+[examples.bootstrap-replayed]
+say = "The code replays BootstrapFewShot on the zero point six B, over the train items, from its recording. It prints how many train items it searched and the demonstrations the bootstrap kept, with their item IDs, and the calls it made. The output keeps one demonstration, {{out:bootstrap-replayed:item IDs of the kept demonstrations}}. No accuracy is printed, because this model is below the floor."
+
+[examples.final-against-v0-dev]
+say = "The code reads the final spec's recorded replies and v0's recorded replies on the same pilot items, and it scores both. It counts each prompt's tokens, and it prints the accuracy of each with its interval, and the paired difference. The output gives the final spec's accuracy, {{out:final-against-v0-dev:final spec, dev accuracy}}, and v0's, {{out:final-against-v0-dev:v0, dev accuracy}}. Every line in it is marked dev, not held-out."
+
+[examples.final-spec-against-v0]
+say = "The code reads the one held-out recording, and it prints how many held-out items each kind holds before it reads any of them. Then it scores the final spec and the hand-tuned program on the twenty answerable policy items drawn for the read. It prints each accuracy with its interval, each arm's declines, the calls the hand-tuned arm made, and the paired difference. Then it prints the items where the two arms disagree, one line each, with the gold value and both replies. The output gives the final spec's accuracy, {{out:final-spec-against-v0:final spec, held-out accuracy}}, and the paired difference, {{out:final-spec-against-v0:final spec minus hand-tuned, accuracy}}, which lies below zero. The figure's dev points are printed before it is drawn."
+
+[examples.final-against-hand-tuned-dev]
+say = "The code reads the final spec's recorded replies and the hand-tuned program's recorded replies on the same twenty dev policy items, and it scores both. It prints each accuracy with its interval, and the paired difference. Every line in it is marked dev, not held-out. The output gives the final spec's accuracy, {{out:final-against-hand-tuned-dev:final spec, dev accuracy}}, the hand-tuned program's, {{out:final-against-hand-tuned-dev:hand-tuned, dev accuracy}}, and the paired difference."
+
+[examples.token-bill-final-against-v0]
+say = "The code counts the tokens of the final spec's prompt and of v0's prompt for every held-out policy item. It needs no model, and it breaks each prompt into its parts. The output gives the whole-prompt medians and the largest prompt for each: the final spec's whole prompt, {{out:token-bill-final-against-v0:final spec, whole prompt}}, and v0's, {{out:token-bill-final-against-v0:v0, whole prompt}}. It ends with a count of the items on which the final spec's prompt is smaller."
+
+[examples.adapter-swap]
+say = "The code shows DSPy's default adapter for a program with no adapter set, and the start of the prompt each of two adapters renders for one dev item, rendered without a model. Then it runs the hand-tuned program under the two adapters on the same twenty dev items, from the recording. It counts each adapter's prompt tokens and how many replies it could parse, then the accuracy of each with its interval, and the paired difference. The output gives the replies each adapter could parse: {{out:adapter-swap:ChatAdapter, replies parsed}} for the chat adapter, and {{out:adapter-swap:XMLAdapter, replies parsed}} for the XML adapter. The accuracy difference is printed after a line that says what was expected."
+
+[[tables]]
+section = "the-final-context-spec"
+starts = "| Part |"
+say = "A table with one row for each part of the final spec. The columns name the part, say what the spec does with it, and give the chapter where its value was set. The rows run from the instruction at the top, through the examples, the directory, the tools, the passages and the state, to the output, the layout, the models and the optimiser at the bottom."
+
+[terms]
+"use_native_function_calling" = "use native function calling"
+"GEPA" = "gee pa"
+"GRPO" = "G R P O"
+"MIPROv2" = "mipro v two"
+"MIPRO" = "mipro"
+"BootstrapFewShot" = "bootstrap few shot"
+"XMLAdapter" = "X M L adapter"
+"ChatAdapter" = "chat adapter"
+"LiteLLM" = "lite L L M"
+"lm15" = "L M fifteen"
+"BM25" = "B M twenty five"
+"lib.spec" = "lib dot spec"
+"same value yes; final spec reply has words yes" = "the same value; the final spec's reply adds a unit word"
+"spec-1" = "spec one"
+"0.6B" = "zero point six B"
+"4B" = "four B"
+"v0" = "v zero"
+"max_metric_calls" = "max metric calls"
+"3.5.0" = "three point five point zero"
+"=" = "equals"
+"##" = "hash hash"
+"<context>" = "context tag"
+
+[words]

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 11,
+ "evaluated_tokens": 1661,
+ "finish_reason": "stop",
+ "item_id": "-",
+ "job_id": "bootstrap-0-6b-21f48416bfb1",
+ "key": "21f48416bfb120b5d67775176de651a46d70bb49b4368ec96b325d23d8b9ae0d",
+ "kind": "dspy",
+ "max_tokens": 256,
+ "prompt_tokens": 1661,
+ "reply": "<answer>\n{9.7}\n</answer>",
+ "reused_tokens": 0,
+ "setting": "bootstrap",
+ "split": "train"
+}

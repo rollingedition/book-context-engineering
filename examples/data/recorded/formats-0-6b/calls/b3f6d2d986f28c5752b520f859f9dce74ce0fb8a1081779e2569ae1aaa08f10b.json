@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 966,
+ "finish_reason": "length",
+ "item_id": "policy-0065",
+ "job_id": "formats-0-6b/free/policy-0065",
+ "key": "b3f6d2d986f28c5752b520f859f9dce74ce0fb8a1081779e2569ae1aaa08f10b",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 966,
+ "reply": "yes, clause ID: 3.2, station or traveller ID: 12345, date: 2027-08",
+ "reused_tokens": 0,
+ "setting": "free",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 12,
+ "evaluated_tokens": 1603,
+ "finish_reason": "stop",
+ "item_id": "-",
+ "job_id": "gepa-4b-ceea746eb2da",
+ "key": "ceea746eb2da8a958f1c581a243118fb701af065e3fd0faf12df98d36f595121",
+ "kind": "dspy",
+ "max_tokens": 256,
+ "prompt_tokens": 1603,
+ "reply": "<answer>\n85 centimetres\n</answer>",
+ "reused_tokens": 0,
+ "setting": "gepa",
+ "split": "train"
+}

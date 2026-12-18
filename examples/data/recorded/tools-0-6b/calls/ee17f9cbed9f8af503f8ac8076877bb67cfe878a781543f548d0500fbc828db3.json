@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 58,
+ "evaluated_tokens": 1687,
+ "finish_reason": "stop",
+ "item_id": "tools-0013",
+ "job_id": "tools-0-6b/count-6/tools-0013",
+ "key": "ee17f9cbed9f8af503f8ac8076877bb67cfe878a781543f548d0500fbc828db3",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1687,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2027-02-08\", \"destination\": \"osier bank\", \"origin\": \"willow staithe\", \"passengers\": 2, \"railcard\": \"none\"}}",
+ "reused_tokens": 0,
+ "setting": "count-6",
+ "split": "dev"
+}

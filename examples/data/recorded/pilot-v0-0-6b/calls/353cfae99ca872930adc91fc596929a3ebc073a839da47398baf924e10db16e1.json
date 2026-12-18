@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 60,
+ "evaluated_tokens": 12398,
+ "finish_reason": "stop",
+ "item_id": "tools-0074",
+ "job_id": "pilot-v0/tools-0074",
+ "key": "353cfae99ca872930adc91fc596929a3ebc073a839da47398baf924e10db16e1",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 12398,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2027-02-07\", \"destination\": \"Nettle Hythe\", \"origin\": \"Willow Staithe\", \"passengers\": 5, \"railcard\": \"senior\"}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

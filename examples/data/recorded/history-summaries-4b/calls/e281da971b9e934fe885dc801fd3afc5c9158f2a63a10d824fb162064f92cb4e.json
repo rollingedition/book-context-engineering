@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 130,
+ "evaluated_tokens": 1989,
+ "finish_reason": "stop",
+ "item_id": "late-04",
+ "job_id": "history-summaries-4b/summary-write/late-04",
+ "key": "e281da971b9e934fe885dc801fd3afc5c9158f2a63a10d824fb162064f92cb4e",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1989,
+ "reply": "Travel date: 2027-01-18  \nPassengers: 2  \nRoute: Brindle Mill to Vetch Cross (st-036 to st-032)  \nTicket class: Standard (some options include First)  \nRailcard: Adult railcard held  \nLuggage: Not specified for Tollmere/Wrenhill/Quennel Lines  \nStep-free access: Available on most stops (except one on Quennel Line)  \nQuiet carriage: Location not specified  \nBuffet: Not available on any of these lines  \nAll options have step-free access except one on Quennel Line.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

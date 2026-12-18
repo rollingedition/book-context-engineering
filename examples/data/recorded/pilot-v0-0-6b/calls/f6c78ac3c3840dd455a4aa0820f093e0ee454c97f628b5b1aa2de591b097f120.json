@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 5586,
+ "finish_reason": "length",
+ "item_id": "policy-0063",
+ "job_id": "pilot-v0/policy-0063",
+ "key": "f6c78ac3c3840dd455a4aa0820f093e0ee454c97f628b5b1aa2de591b097f120",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 5586,
+ "reply": "{\"name\": \"7.5\", \"arguments\": {\"date\": \"2027-09-24\", \"origin\": \"Wren",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

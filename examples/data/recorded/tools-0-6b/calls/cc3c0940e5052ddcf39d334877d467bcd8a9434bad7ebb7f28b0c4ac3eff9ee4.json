@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 3786,
+ "finish_reason": "stop",
+ "item_id": "tools-0021",
+ "job_id": "tools-0-6b/count-24/tools-0021",
+ "key": "cc3c0940e5052ddcf39d334877d467bcd8a9434bad7ebb7f28b0c4ac3eff9ee4",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 3786,
+ "reply": "{\"name\": \"claim_status\", \"arguments\": {\"claim_ref\": \"cl-462353\"}}",
+ "reused_tokens": 0,
+ "setting": "count-24",
+ "split": "dev"
+}

@@ -1,0 +1,14 @@
+0.6B, 0 shots, prompt tokens, all 25 items, total: 24,072
+0.6B, 0 shots, prompt tokens, mean per item: 963
+0.6B, 1 shots, prompt tokens, all 25 items, total: 25,197
+0.6B, 1 shots, prompt tokens, mean per item: 1,008
+0.6B, 3 shots, prompt tokens, all 25 items, total: 27,197
+0.6B, 3 shots, prompt tokens, mean per item: 1,088
+0.6B, 8 shots, prompt tokens, all 25 items, total: 33,597
+0.6B, 8 shots, prompt tokens, mean per item: 1,344
+0.6B, tokens each shot adds (0 to 3 shots, mean per item): 42
+0.6B, tokens each shot adds (0 to 8 shots, mean per item): 48
+4B, 0 shots, prompt tokens, 20 items, total: 19,149
+4B, 3 shots, prompt tokens, 20 items, total: 21,649
+4B, tokens each shot adds (0 to 3 shots, mean per item): 42
+4B, largest prompt in either arm, tokens: 1,170

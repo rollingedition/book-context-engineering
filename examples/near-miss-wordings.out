@@ -1,0 +1,10 @@
+items with a near-miss partner: 19 of 20 (the other items are left out)
+wording 2 identical to wording 1: 1 of 19 items
+wording 1 (the request as drawn), tool selection: 0.947 (95% interval 0.842 to 1.000; n = 19; recorded 0.6B; dev, all 19)
+wording 1 (the request as drawn), argument accuracy: 0.526 (95% interval 0.316 to 0.737; n = 19; recorded 0.6B; dev, all 19)
+wording 1 (the request as drawn), wrong picks: 1 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+wording 2 (same arguments, another frame), tool selection: 1.000 (every item the same: 19 of 19; n = 19; recorded 0.6B; dev, all 19)
+wording 2 (same arguments, another frame), argument accuracy: 0.632 (95% interval 0.421 to 0.842; n = 19; recorded 0.6B; dev, all 19)
+wording 2 (same arguments, another frame), wrong picks: 0 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+wording 2 minus baseline, tool selection: no difference this run can detect at n = 19: +0.053 (95% interval 0.000 to 0.158; n = 19 paired; recorded 0.6B; dev, all 19)
+wording 2 minus baseline, argument accuracy: no difference this run can detect at n = 19: +0.105 (95% interval 0.000 to 0.263; n = 19 paired; recorded 0.6B; dev, all 19)

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 6,
+ "evaluated_tokens": 7320,
+ "finish_reason": "stop",
+ "item_id": "history-0053",
+ "job_id": "pilot-history/history-0053",
+ "key": "718b0957e94176e22cab633c6fff78c9ddd66e0ddc48499e5b0481d6756efc77",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 7320,
+ "reply": "The ticket class is standard.",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

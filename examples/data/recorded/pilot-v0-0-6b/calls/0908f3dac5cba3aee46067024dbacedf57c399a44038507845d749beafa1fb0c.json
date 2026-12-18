@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 64,
+ "evaluated_tokens": 7615,
+ "finish_reason": "stop",
+ "item_id": "tools-0058",
+ "job_id": "pilot-v0/tools-0058",
+ "key": "0908f3dac5cba3aee46067024dbacedf57c399a44038507845d749beafa1fb0c",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 7615,
+ "reply": "{\"name\": \"book_group\", \"arguments\": {\"traveller_id\": \"t-00402\", \"origin\": \"Umber Holt\", \"destination\": \"Thistle Combe\", \"date\": \"2027-02-03\", \"passengers\": 5}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

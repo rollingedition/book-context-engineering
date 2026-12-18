@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 1336,
+ "finish_reason": "stop",
+ "item_id": "tools-0089",
+ "job_id": "tools-0-6b/mask-removed/tools-0089",
+ "key": "dc84757f2653829f5d6c8dfdbe8fcbefcc20f844679d79d027958a917341b401",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1336,
+ "reply": "{\"name\": \"get_booking\", \"arguments\": {\"booking_ref\": \"bk-714695\"}}",
+ "reused_tokens": 0,
+ "setting": "mask-removed",
+ "split": "dev"
+}

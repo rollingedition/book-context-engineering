@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 113,
+ "evaluated_tokens": 1973,
+ "finish_reason": "stop",
+ "item_id": "late-06",
+ "job_id": "history-summaries-4b/summary-write/late-06",
+ "key": "18c554bfc7be83468500ba04174c8ca6f178c695f79589f9b7d81883d36a7734",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1973,
+ "reply": "Travel date: 2027-01-26. Passengers: 2. Route: Cobble Reach to Alder Stile. Ticket class: Standard or First (available options). Railcard: Senior railcard held. Step-free access: Available on most services, including Sallow Line (not guaranteed at all stops). No buffet on Mardell or Quennel Lines. First night service on Tollmere Line: 22:00. First night service on Quennel Line: 23:00.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

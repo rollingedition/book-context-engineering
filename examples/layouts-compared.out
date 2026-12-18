@@ -1,0 +1,14 @@
+call 1 at 00:06:56 (policy): reused changing-first 0, stable-first 0 tokens
+call 2 at 00:09:22 (policy): reused changing-first 13, stable-first 662 tokens
+call 3 at 00:12:26 (policy): reused changing-first 13, stable-first 659 tokens
+call 4 at 00:16:05 (policy): reused changing-first 16, stable-first 659 tokens
+call 5 at 00:17:10 (policy): reused changing-first 13, stable-first 659 tokens
+call 6 at 00:23:20 (tool): reused changing-first 5, stable-first 23 tokens
+call 7 at 00:25:04 (tool): reused changing-first 7, stable-first 715 tokens
+call 8 at 00:26:01 (tool): reused changing-first 5, stable-first 716 tokens
+call 9 at 00:26:34 (policy): reused changing-first 5, stable-first 23 tokens
+call 10 at 00:27:49 (policy): reused changing-first 13, stable-first 659 tokens
+stable-first, policy call then tool request: 23 tokens
+stable-first, tool request then tool request: 715 tokens
+changing-first, ten calls: reused 90 of 15,035 prompt tokens
+stable-first, ten calls: reused 4,775 of 14,962 prompt tokens

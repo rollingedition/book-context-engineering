@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 73,
+ "evaluated_tokens": 1033,
+ "finish_reason": "stop",
+ "item_id": "policy-0065",
+ "job_id": "formats-0-6b/answer-first/policy-0065",
+ "key": "4cc88c83785330c6cf81dd26e8a41d52910ad67628b1119e6cf88e2c59191a5d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1033,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"Yes, a holder of a senior railcard can also get the discount on a group booking. The tariff-2027-07 clause allows combining a senior railcard with a group booking. The assistant forwards the accessibility note on file when the booking is made through the app.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

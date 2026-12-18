@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 4,
+ "evaluated_tokens": 5993,
+ "finish_reason": "stop",
+ "item_id": "policy-0085",
+ "job_id": "pilot-v0/policy-0085",
+ "key": "eaf6ab1cc2f01242011d14f47e1ae7cdcebdab224dcb1d64da9d49765408cf91",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 5993,
+ "reply": "120 hours",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

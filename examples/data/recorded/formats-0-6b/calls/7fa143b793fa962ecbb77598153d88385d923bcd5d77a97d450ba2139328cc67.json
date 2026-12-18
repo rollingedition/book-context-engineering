@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 38,
+ "evaluated_tokens": 868,
+ "finish_reason": "stop",
+ "item_id": "policy-0117",
+ "job_id": "formats-0-6b/answer-first/policy-0117",
+ "key": "7fa143b793fa962ecbb77598153d88385d923bcd5d77a97d450ba2139328cc67",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 868,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"Yes, the delay on day services of the Tollmere Line is shorter than on night services of the same line.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 40,
+ "evaluated_tokens": 938,
+ "finish_reason": "stop",
+ "item_id": "tools-0004",
+ "job_id": "tools-0-6b/near-miss-wording-1/tools-0004",
+ "key": "4cf466f49296626a80df75edb634aee6bc69b3f8bd7d2ede475cdeaca1968e42",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 938,
+ "reply": "{\"name\": \"request_refund\", \"arguments\": {\"traveller_id\": \"t-00487\", \"booking_ref\": \"bk-161953\"}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-1",
+ "split": "dev"
+}

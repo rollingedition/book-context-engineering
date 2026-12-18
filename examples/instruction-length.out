@@ -1,0 +1,9 @@
+prompt tokens, short, mean on the 0.6B tokenizer: 941
+recorded 0.6B, short, tool-call replies, out of 20: 0
+recorded 0.6B, short, declines, out of 20: 12
+prompt tokens, chapter 3 length, mean on the 0.6B tokenizer: 952
+recorded 0.6B, chapter 3 length, tool-call replies, out of 20: 0
+recorded 0.6B, chapter 3 length, declines, out of 20: 1
+prompt tokens, long, mean on the 0.6B tokenizer: 980
+recorded 0.6B, long, tool-call replies, out of 20: 0
+recorded 0.6B, long, declines, out of 20: 1

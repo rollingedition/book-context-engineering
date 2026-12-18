@@ -1,0 +1,11 @@
+recorded 0.6B, decline line last, tool-call replies, out of 20: 0
+recorded 0.6B, decline line last, clause IDs or headers where a value is asked (clause-ID items excluded), out of 20: 2
+recorded 0.6B, decline line last, declines, out of 20: 1
+recorded 0.6B, decline line last, declines on unanswerable items, out of 10: 1
+recorded 0.6B, decline line last, declines on answerable items, out of 10: 0
+recorded 0.6B, decline line last, correct out of 20 (below the 0.3 floor; no accuracy claim): 2
+recorded 0.6B, decline line first, tool-call replies, out of 20: 0
+recorded 0.6B, decline line first, clause IDs or headers where a value is asked (clause-ID items excluded), out of 20: 7
+recorded 0.6B, decline line first, declines, out of 20: 13
+recorded 0.6B, decline line first, declines on unanswerable items, out of 10: 10
+recorded 0.6B, decline line first, declines on answerable items, out of 10: 3

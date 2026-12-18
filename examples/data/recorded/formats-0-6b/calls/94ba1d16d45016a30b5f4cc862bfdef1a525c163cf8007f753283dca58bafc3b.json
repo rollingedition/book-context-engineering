@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 50,
+ "evaluated_tokens": 1029,
+ "finish_reason": "stop",
+ "item_id": "policy-0091",
+ "job_id": "formats-0-6b/json/policy-0091",
+ "key": "94ba1d16d45016a30b5f4cc862bfdef1a525c163cf8007f753283dca58bafc3b",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1029,
+ "reply": "{\n  \"answer\": \"yes\",\n  \"date\": \"2027-01-25\",\n  \"station\": \"Wrenhill\",\n  \"clause\": \"6.5\",\n  \"type\": \"yes\"\n}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

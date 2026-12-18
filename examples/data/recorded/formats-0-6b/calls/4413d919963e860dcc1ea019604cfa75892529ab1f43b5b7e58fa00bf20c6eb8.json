@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 64,
+ "evaluated_tokens": 855,
+ "finish_reason": "stop",
+ "item_id": "policy-0032",
+ "job_id": "formats-0-6b/reason-first/policy-0032",
+ "key": "4413d919963e860dcc1ea019604cfa75892529ab1f43b5b7e58fa00bf20c6eb8",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 855,
+ "reply": "{\n  \"reasoning\": \"The tariff-2027-01 clause states that the delay on day services of the Mardell Line is 20 minutes, which is shorter than the 30-minute delay on night services. The answer is yes.\",\n  \"answer\": 1\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

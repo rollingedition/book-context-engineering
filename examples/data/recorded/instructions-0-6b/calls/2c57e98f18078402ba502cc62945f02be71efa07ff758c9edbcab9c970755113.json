@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 1029,
+ "finish_reason": "stop",
+ "item_id": "policy-0172",
+ "job_id": "instructions-0-6b/long/policy-0172",
+ "key": "2c57e98f18078402ba502cc62945f02be71efa07ff758c9edbcab9c970755113",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1029,
+ "reply": "yes",
+ "reused_tokens": 0,
+ "setting": "long",
+ "split": "dev"
+}

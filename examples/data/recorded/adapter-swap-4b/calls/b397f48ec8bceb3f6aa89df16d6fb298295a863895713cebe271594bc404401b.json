@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 13,
+ "evaluated_tokens": 1625,
+ "finish_reason": "stop",
+ "item_id": "policy-0017",
+ "job_id": "adapter-swap-4b-b397f48ec8bc",
+ "key": "b397f48ec8bceb3f6aa89df16d6fb298295a863895713cebe271594bc404401b",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1625,
+ "reply": "[[ ## answer ## ]]85\n[[ ## completed ## ]]",
+ "reused_tokens": 0,
+ "setting": "chat",
+ "split": "dev"
+}

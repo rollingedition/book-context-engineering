@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 29,
+ "evaluated_tokens": 8283,
+ "finish_reason": "stop",
+ "item_id": "policy-0176",
+ "job_id": "pilot-notoolrule/policy-0176",
+ "key": "59a0e748fd0e0ead6bf2f9f7e4acd84eaf02f7b4df033a99af809410fa4c2c6d",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 8283,
+ "reply": "4.10, tariff-2027-01, in force from 2027-01-04",
+ "reused_tokens": 0,
+ "setting": "v0-notoolrule",
+ "split": "dev"
+}

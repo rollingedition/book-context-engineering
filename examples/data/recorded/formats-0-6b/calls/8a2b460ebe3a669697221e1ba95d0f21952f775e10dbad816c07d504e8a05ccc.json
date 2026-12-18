@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 98,
+ "evaluated_tokens": 1091,
+ "finish_reason": "stop",
+ "item_id": "policy-0049",
+ "job_id": "formats-0-6b/reason-first/policy-0049",
+ "key": "8a2b460ebe3a669697221e1ba95d0f21952f775e10dbad816c07d504e8a05ccc",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1091,
+ "reply": "{\n  \"reasoning\": \"The tariff clause [10.4] sets the price of a 12-month season ticket on the Sallow Line at GBP 84.20. The date provided is 2027-04-05, which is within the in-force period of the tariff [10.4]. Therefore, the cost is GBP 84.20.\",\n  \"answer\": \"84.20\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

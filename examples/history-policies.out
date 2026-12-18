@@ -1,0 +1,28 @@
+mean prompt tokens, full (95% interval 4,078 to 4,086; n = 20; dev, late conversations): 4,082; largest 4,095
+stale answers, full: 14 of 20
+recall of the current value, full: 0.300 (95% interval 0.100 to 0.500; n = 20; recorded 4B; dev, late conversations)
+mean prompt tokens, summary (95% interval 205 to 228; n = 20; dev, late conversations): 217; largest 261
+stale answers, summary: 16 of 20
+recall of the current value, summary: 0.100 (95% interval 0.000 to 0.250; n = 20; recorded 4B; dev, late conversations)
+mean prompt tokens, state (95% interval 162 to 163; n = 20; dev, late conversations): 163; largest 165
+stale answers, state: 0 of 20
+recall of the current value, state: 1.000 (95% interval 1.000 to 1.000; n = 20; recorded 4B; dev, late conversations)
+recall, summary minus full: -0.200 (95% interval -0.400 to -0.050; n = 20 paired; recorded 4B; dev, late, paired)
+prompt tokens, summary minus full: -3,865 (95% interval -3,878 to -3,852; n = 20 paired)
+recall, state minus full: +0.700 (95% interval 0.500 to 0.900; n = 20 paired; recorded 4B; dev, late, paired)
+prompt tokens, state minus full: -3,919 (95% interval -3,923 to -3,915; n = 20 paired)
+string count, old value, mean per full transcript: 3.05
+string count, new value, mean per full transcript: 1.50
+string count, old value more often than new value: 10 of 20
+recall of the current value, full, date items: 0.200 (95% interval 0.000 to 0.500; n = 10; recorded 4B; dev, late conversations, date items)
+recall of the current value, full, railcard items: 0.400 (95% interval 0.100 to 0.700; n = 10; recorded 4B; dev, late conversations, railcard items)
+recall of the current value, summary, date items: 0.000 (95% interval 0.000 to 0.000; n = 10; recorded 4B; dev, late conversations, date items)
+recall of the current value, summary, railcard items: 0.200 (95% interval 0.000 to 0.500; n = 10; recorded 4B; dev, late conversations, railcard items)
+recall of the current value, state, date items: 1.000 (95% interval 1.000 to 1.000; n = 10; recorded 4B; dev, late conversations, date items)
+recall of the current value, state, railcard items: 1.000 (95% interval 1.000 to 1.000; n = 10; recorded 4B; dev, late conversations, railcard items)
+string count, old value, date items, mean before the question: 4.20
+string count, new value, date items, mean before the question: 1.00
+string count, old value more often than new, date items: 10 of 10
+string count, old value, railcard items, mean before the question: 0.90
+string count, new value, railcard items, mean before the question: 1.00
+string count, old value more often than new, railcard items: 0 of 10

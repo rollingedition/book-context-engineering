@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 123,
+ "evaluated_tokens": 1883,
+ "finish_reason": "stop",
+ "item_id": "late-12",
+ "job_id": "history-summaries-4b/summary-write/late-12",
+ "key": "55c958beb03276e82ef0f8dea55dda39f8143d62b79493ff94699bd5dcb166e2",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1883,
+ "reply": "Travel date: 2027-02-05. Passengers: 3. Route: Juniper Crest to Dunlin Quay. Ticket class: Standard or First (available). Railcard: Senior railcard held. No specific luggage rules or buffet details provided for lines. Step-free access: Varies by route; not confirmed for all stops. First night service on Sallow Line: Not specified. Quiet carriage location: Not confirmed. All queries about specific lines (Quennel, Sallow, Wrenhill, Tollmere, Mardell) require further line-specific data.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

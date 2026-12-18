@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 43,
+ "evaluated_tokens": 6021,
+ "finish_reason": "stop",
+ "item_id": "tools-0115",
+ "job_id": "tools-0-6b/count-48/tools-0115",
+ "key": "7c4de9352f56bb1dd724bad6e73d84196a6477be63ba660b7889cd6bfcaa1667",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 6021,
+ "reply": "{\"name\": \"update_traveller_profile\", \"arguments\": {\"traveller_id\": \"bk-915340\", \"field\": \"quiet_carriage\", \"value\": \"yes\"}}",
+ "reused_tokens": 0,
+ "setting": "count-48",
+ "split": "dev"
+}

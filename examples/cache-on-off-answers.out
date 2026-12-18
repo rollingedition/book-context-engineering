@@ -1,0 +1,4 @@
+changed answers at the pins: 0 of 20 (0.6B, dev policy items, stable-first; cache off against on)
+reused tokens reported by the cache-on calls: 13,190
+prompt tokens of the 20 cache-on calls: 29,976
+largest prompt: 1,610 tokens (window 16,384)

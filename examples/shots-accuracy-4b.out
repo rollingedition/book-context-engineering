@@ -1,0 +1,15 @@
+unanswerable items, of 20: 3
+unanswerable items, distinct underlying questions: 2
+accuracy, 0 shots: 0.700 (95% interval 0.500 to 0.900; n = 20; recorded 4B; dev)
+accuracy, 3 shots: 0.700 (95% interval 0.500 to 0.900; n = 20; recorded 4B; dev)
+accuracy, 3 shots minus 0 shots, paired: no difference this run can detect at n = 20: +0.000 (95% interval -0.150 to 0.150; n = 20 paired; recorded 4B; dev)
+declined, 0 shots, count of 20: 6
+declined on unanswerable items, 0 shots, count of 3: 3
+false declines, 0 shots, count of 17: 3
+false declines, 0 shots: 0.176 (95% interval 0.000 to 0.354; n = 17; recorded 4B; dev)
+declined, 3 shots, count of 20: 5
+declined on unanswerable items, 3 shots, count of 3: 3
+false declines, 3 shots, count of 17: 2
+false declines, 3 shots: 0.118 (95% interval 0.000 to 0.294; n = 17; recorded 4B; dev)
+false declines, 3 shots minus 0 shots, paired: no difference this run can detect at n = 17: -0.059 (95% interval -0.176 to 0.000; n = 17 paired; recorded 4B; dev)
+4B, largest prompt in either arm, tokens: 1,170

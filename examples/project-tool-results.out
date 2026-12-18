@@ -1,0 +1,10 @@
+full result, tool selection: 1.000 (every item the same: 20 of 20; n = 20; recorded 0.6B; dev, all 20)
+full result, argument accuracy: 0.400 (95% interval 0.200 to 0.600; n = 20; recorded 0.6B; dev, all 20)
+full result, wrong picks: 0 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+projected result, tool selection: 1.000 (every item the same: 20 of 20; n = 20; recorded 0.6B; dev, all 20)
+projected result, argument accuracy: 0.400 (95% interval 0.200 to 0.600; n = 20; recorded 0.6B; dev, all 20)
+projected result, wrong picks: 0 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+projected minus baseline, tool selection: no difference this run can detect at n = 20: +0.000 (every item the same: 20 of 20 pairs agree; n = 20 paired; recorded 0.6B; dev, all 20)
+projected minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.000 (every item the same: 20 of 20 pairs agree; n = 20 paired; recorded 0.6B; dev, all 20)
+full result, mean prompt: 2,695 tokens (largest 2,834)
+projected result, mean prompt: 2,210 tokens (largest 2,223)

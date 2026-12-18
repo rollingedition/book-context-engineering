@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 722,
+ "finish_reason": "stop",
+ "item_id": "policy-0067",
+ "job_id": "formats-4b/free/policy-0067",
+ "key": "21492d9306b0bfd7bc6712967fcb900c47d1cc36ab43be05d1fc0e1e4cb6fdc5",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 722,
+ "reply": "no",
+ "reused_tokens": 0,
+ "setting": "free",
+ "split": "dev"
+}

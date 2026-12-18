@@ -1,0 +1,11 @@
+schema text, tokens, 4B tokenizer: 23
+prompt tokens, free text, mean, 4B tokenizer with chat template: 914
+prompt tokens, JSON with the schema, mean, 4B tokenizer with chat template: 951
+prompt tokens, JSON minus free text, mean, 4B tokenizer: 37
+output tokens, 0.6b, free, mean: 6
+output tokens, 0.6b, json, mean: 23
+output tokens, 0.6b, grammar, mean: 10
+output tokens, 0.6b, xml, mean: 8
+output tokens, 4b, free, mean: 2
+output tokens, 4b, json, mean: 8
+output tokens, 4b, grammar, mean: 8

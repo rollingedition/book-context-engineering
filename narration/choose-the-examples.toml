@@ -1,0 +1,34 @@
+# Chapter choose-the-examples's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.shots-and-tokens]
+say = "The code builds the prompts for the shot arms on both models, and counts their tokens with each model's own tokenizer and chat template. It prints each arm's total and its mean per item, and the tokens each shot adds. The two models are compared on the same three shots, and the 0.6B's figure over all eight shots is higher, because the later shots are longer. The code stops if any 4B prompt passes 4,096 tokens, and the largest is {{out:shots-and-tokens:4B, largest prompt in either arm, tokens}} tokens."
+
+[examples.shot-form-counts]
+say = "The code reads the 0.6B's recorded replies to the 25 dev policy items at none, one, three and eight shots, and checks each reply's form in code: whether it is correct, declines, falsely declines, names a clause ID or header where a value is asked, or copies a value from a shot. It prints what each arm's shots answer, a value, NOT IN TARIFF or a clause ID, and then each count out of 25. Its accuracy is below the 0.3 floor, and the example says so. The chapter's finding is in these counts: header or clause-ID replies go from {{out:shot-form-counts:0.6B, 0 shots, clause ID or header where a value is asked, of 25}} with no shots to {{out:shot-form-counts:0.6B, 1 shots, clause ID or header where a value is asked, of 25}} with one shot, and declines go from {{out:shot-form-counts:0.6B, 0 shots, declined, of 25}} with none to {{out:shot-form-counts:0.6B, 3 shots, declined, of 25}} with three. The one-shot set holds a value answer, and the three-shot set holds a decline."
+
+[examples.shots-accuracy-4b]
+say = "The code reads the recorded 4B's replies to 20 of the 25 dev items, with no shots and with three shots, and scores each one. It prints the number of unanswerable items, each arm's accuracy with its interval, the declines and false declines as counts, and the difference between the arms on the same items. With no shots the accuracy is {{out:shots-accuracy-4b:accuracy, 0 shots}}. With three shots it is {{out:shots-accuracy-4b:accuracy, 3 shots}}. The paired difference between the arms is {{out:shots-accuracy-4b:accuracy, 3 shots minus 0 shots, paired}}."
+
+[[tables]]
+section = "what-shots-do-to-the-small-model"
+starts = "| Shots | Clause ID or header"
+say = "A table of the 0.6B's form counts out of 25, with one row for each arm: no shots, one shot, three shots and eight shots. The columns are the replies that name a clause ID or header where a value is asked, the replies that copy a shot's value, the declines and the false declines. Read each row across. The header counts rise and fall from arm to arm, and the declines are {{out:shot-form-counts:0.6B, 0 shots, declined, of 25}} with no shots and {{out:shot-form-counts:0.6B, 3 shots, declined, of 25}} at three shots and at eight."
+
+[[tables]]
+section = "what-shots-do-to-the-small-model"
+starts = "| Shots | Value answers"
+say = "A table of what each shot in the 0.6B's arms answers: one row for one shot, three shots and eight shots. The columns count the shots whose answer is a value, NOT IN TARIFF, or a clause ID. Each count is out of the arm's own shots, and the replies depend on the draw, so the table describes the shots, not the replies."
+
+[terms]
+"ACL" = "A C L"
+
+[words]
+"4b" = "four B"
+
+[[tables]]
+section = "shots-on-the-larger-model"
+starts = "| Shots | Declined, of 20 |"
+say = "A table of the 4B's counts for each arm, with one row for no shots and one for three shots. The columns are the declines out of 20, the declines on the three items with no answer, and the false declines out of the 17 that have one. Both arms answer the same items, and the decline counts do not rise with the shots."

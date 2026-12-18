@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 116,
+ "evaluated_tokens": 1966,
+ "finish_reason": "stop",
+ "item_id": "late-14",
+ "job_id": "history-summaries-4b/summary-write/late-14",
+ "key": "984f0d90dd823a8a193a5f632ff7835bfef1f4873d9aacfe1a32e63ec1e9ee98",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1966,
+ "reply": "Travel date: 2027-01-19  \nPassengers: 1  \nStations: Quilt Moor to Clover Hay (Quennel Line)  \nTicket class: Standard or First  \nRailcard: Adult Railcard held  \n\nStep-free access: Yes, all stops on the Quennel Line have step-free access.  \nBuffet: No buffet available on the Quennel Line.  \nQuiet carriage: Not specified for the Tollmere Line.  \nStep-free on Tollmere Line: Not confirmed.  \n\nAll options include step-free access.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

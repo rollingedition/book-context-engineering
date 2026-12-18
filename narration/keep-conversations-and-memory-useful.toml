@@ -1,0 +1,33 @@
+# Chapter keep-conversations-and-memory-useful's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.history-probe]
+say = "The code builds five dev conversations at 2,048 and at 4,096 tokens, with the traveller's change in the second turn, and asks the 4B for the current value at each length. The output counts the conversations it missed, {{out:history-probe:missed at 2,048}} at 2,048 tokens and {{out:history-probe:missed at 4,096}} at 4,096. It names the item missed at 4,096, {{out:history-probe:missed at 4,096, by item}}, and counts the misses by kind: the date items missed were {{out:history-probe:missed at 4,096, date items}}, and the railcard items were {{out:history-probe:missed at 4,096, railcard items}}."
+
+[examples.history-policies]
+say = "The code gives the 4B the same twenty late dev conversations three ways: the full transcript, a running summary written at a checkpoint, and a trip state of fields. It counts recall of the current value for each, paired against the full transcript, and the prompt tokens. The output shows full history at {{out:history-policies:recall of the current value, full}}, and the trip state minus full at {{out:history-policies:recall, state minus full}}. It then splits recall by fact, ten conversations for dates and ten for railcards, and counts how often the old value's text appears before the question: the old date appears a mean of {{out:history-policies:string count, old value, date items, mean before the question}} times, and the old railcard a mean of {{out:history-policies:string count, old value, railcard items, mean before the question}} times."
+
+[examples.memory-across-sessions]
+say = "The code reads the 4B a store that holds one value for each of three keys, and asks one key per traveller. The output shows recall of the current value across all twenty travellers, and on the ten keys changed in the second session, where the old value is given {{out:memory-across-sessions:old value given, on the keys changed in session 2}}."
+
+[examples.retrieve-memories]
+say = "The code ranks every statement a traveller made against the question, using BM25 and no model, and checks whether the statement that states the current value ranks first, and within the top three. The output shows recall at one and at three, and how many travellers have a stale statement ranked first: {{out:retrieve-memories:top statement is a stale one}}. It then counts how many of those stale-first rankings are exact score ties, {{out:retrieve-memories:stale-first rankings that are exact score ties with the current statement}}, and how many the stale statement outscores, {{out:retrieve-memories:stale-first rankings where the stale statement outscores the current one}}."
+
+[[tables]]
+section = "recall-against-history-length"
+starts = "| Length |"
+say = "A table with one row for each length, 2,048 tokens and 4,096 tokens. It gives how many conversations the 4B missed, how many of the missed items were date items and how many were railcard items, and how many of the answers were stale. Each miss is a stale answer at both lengths."
+
+[[tables]]
+section = "how-the-policies-compare"
+starts = "| Policy |"
+say = "A table with one row for each of the three policies: full history, the running summary and the structured trip state. It gives each policy's stale answers out of twenty, and its mean prompt tokens with the largest prompt. The trip state has {{out:history-policies:stale answers, state}} stale answers; the full history and the summary have {{out:history-policies:stale answers, full}} and {{out:history-policies:stale answers, summary}}, and the full history sends by far the most tokens."
+
+[terms]
+"4,096" = "four thousand and ninety-six"
+"2,048" = "two thousand and forty-eight"
+"GDPR" = "G D P R"
+
+[words]

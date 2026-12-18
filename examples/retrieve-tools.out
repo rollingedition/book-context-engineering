@@ -1,0 +1,20 @@
+recall of the right tool in the top 1: 0.550 (n = 20 dev items)
+recall of the right tool in the top 2: 0.700 (n = 20 dev items)
+recall of the right tool in the top 3: 0.850 (n = 20 dev items)
+recall of the right tool in the top 4: 0.850 (n = 20 dev items)
+recall of the right tool in the top 5: 0.950 (n = 20 dev items)
+recall of the right tool in the top 6: 1.000 (n = 20 dev items)
+recall of the right tool in the top 7: 1.000 (n = 20 dev items)
+recall of the right tool in the top 8: 1.000 (n = 20 dev items)
+k = 5: the smallest with recall at least 0.95, chosen on these items
+top 5 by BM25, items where the needed tool is missed: 1 of 20
+all 48 tools, tool selection: 0.750 (95% interval 0.550 to 0.900; n = 20; recorded 0.6B; dev, all 20)
+all 48 tools, argument accuracy: 0.500 (95% interval 0.300 to 0.700; n = 20; recorded 0.6B; dev, all 20)
+all 48 tools, wrong picks: 4 near-miss, 1 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+top 5 by BM25, tool selection: 0.950 (95% interval 0.850 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+top 5 by BM25, argument accuracy: 0.600 (95% interval 0.400 to 0.800; n = 20; recorded 0.6B; dev, all 20)
+top 5 by BM25, wrong picks: 0 near-miss, 1 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+top 5 minus baseline, tool selection: no difference this run can detect at n = 20: +0.200 (95% interval -0.050 to 0.450; n = 20 paired; recorded 0.6B; dev, all 20)
+top 5 minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.100 (95% interval -0.100 to 0.300; n = 20 paired; recorded 0.6B; dev, all 20)
+all 48 tools, mean prompt: 6,022 tokens (largest 6,040)
+top 5 by BM25, mean prompt: 1,444 tokens (largest 1,568)

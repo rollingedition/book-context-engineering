@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 150,
+ "evaluated_tokens": 1957,
+ "finish_reason": "stop",
+ "item_id": "late-07",
+ "job_id": "history-summaries-4b/summary-write/late-07",
+ "key": "5f3fa7df06e0c4c0da1ab68b0ccf62bcdf254055782365d259c3196c34ef4cf7",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1957,
+ "reply": "For the journey from Gorse Ridge to Umber Holt on 2027-01-26 (1 passenger, adult railcard):  \n- All listed options have step-free access.  \n- The first train departs at 06:24.  \n- Quiet carriage on Wrenhill Line is near the front.  \n- Luggage rules for Tollmere Line: standard size bags allowed; no large items.  \n- First night service on Tollmere Line: 00:00.  \n- Sallow Line: not all stops have step-free access.  \n- Mardell Line: quiet carriage is near the front.  \n- Quennel Line: step-free access not confirmed at all stops.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

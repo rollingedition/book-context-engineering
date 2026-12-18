@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 16,
+ "evaluated_tokens": 2912,
+ "finish_reason": "stop",
+ "item_id": "policy-0154",
+ "job_id": "pilot-topk/policy-0154",
+ "key": "169a7ef2d6d74ca021ffe6b7e31e34c66b54a54f82bab44174e5b451c352add1",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2912,
+ "reply": "{\"name\": \"yes\", \"arguments\": {\"railcard\": \"adult\"}}",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

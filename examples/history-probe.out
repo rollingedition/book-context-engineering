@@ -1,0 +1,19 @@
+prompt tokens at 2,048, largest: 2,047
+missed at 2,048: 1 of 5
+stale answers at 2,048: 1 of 5
+recall of the current value at 2,048: 0.800 (95% interval 0.400 to 1.000; n = 5; recorded 4B; dev, probe conversations)
+missed at 2,048, by item: early-04 (railcard)
+missed at 2,048, date items: 0 of 3
+missed at 2,048, railcard items: 1 of 2
+new value after the change, string count, date items, mean at 2,048: 4.00
+new value after the change, string count, railcard items, mean at 2,048: 0.00
+prompt tokens at 4,096, largest: 4,095
+missed at 4,096: 1 of 5
+stale answers at 4,096: 1 of 5
+recall of the current value at 4,096: 0.800 (95% interval 0.400 to 1.000; n = 5; recorded 4B; dev, probe conversations)
+missed at 4,096, by item: early-04 (railcard)
+missed at 4,096, date items: 0 of 3
+missed at 4,096, railcard items: 1 of 2
+new value after the change, string count, date items, mean at 4,096: 8.00
+new value after the change, string count, railcard items, mean at 4,096: 0.00
+same items missed at both lengths: yes

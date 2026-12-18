@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 89,
+ "evaluated_tokens": 984,
+ "finish_reason": "stop",
+ "item_id": "policy-0023",
+ "job_id": "formats-0-6b/json/policy-0023",
+ "key": "53c001932ca387ce234c62fa08954799922de1e4537f2aea2864df9a01b0f727",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 984,
+ "reply": "{\n  \"answer\": \"23.30\",\n  \"type\": \"object\",\n  \"answer\": \"23.30\",\n  \"date\": \"2027-01-30\",\n  \"station\": \"Sallow Line\",\n  \"clause\": \"2.14\",\n  \"ticket\": \"single\",\n  \"date\": \"2027-01-30\"\n}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

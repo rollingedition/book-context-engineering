@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 39,
+ "evaluated_tokens": 1982,
+ "finish_reason": "stop",
+ "item_id": "late-01",
+ "job_id": "history-summaries-4b/summary-write/late-01",
+ "key": "1b3b9e7440d67e3e55b5404e2eea11072d49ed176bed1f03ad43c0b16deabc7a",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1982,
+ "reply": "No specific night service times available for the Mardell Line. Current data does not include night service details for this line. For accurate information, please consult the official timetable or contact customer service.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

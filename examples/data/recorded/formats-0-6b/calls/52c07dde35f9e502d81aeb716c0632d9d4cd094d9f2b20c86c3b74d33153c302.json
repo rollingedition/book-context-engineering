@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 55,
+ "evaluated_tokens": 1033,
+ "finish_reason": "stop",
+ "item_id": "policy-0065",
+ "job_id": "formats-0-6b/reason-first/policy-0065",
+ "key": "52c07dde35f9e502d81aeb716c0632d9d4cd094d9f2b20c86c3b74d33153c302",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1033,
+ "reply": "{\n  \"reasoning\": \"The tariff-2027-01 states that combining a senior railcard with a group booking is permitted. This allows the holder to also get the discount on a group booking.\",\n  \"answer\": \"3.2\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

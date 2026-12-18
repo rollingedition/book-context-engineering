@@ -1,0 +1,9 @@
+unedited call, prompt tokens: 1,461
+tool block starts at token: 707
+timestamp at the top, tokens reused: 3
+traveller identifier at the top, tokens reused: 3
+tools reordered, tokens reused: 715
+one tool removed, tokens reused: 1,126
+tool removed: refund_status (fourth of 6)
+tokens into the tool list where the removal's change starts: 419
+tokens evaluated again after the removal: 335

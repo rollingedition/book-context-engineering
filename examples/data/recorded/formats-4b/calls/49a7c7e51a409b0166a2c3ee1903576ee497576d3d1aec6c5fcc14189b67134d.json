@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 8,
+ "evaluated_tokens": 889,
+ "finish_reason": "stop",
+ "item_id": "policy-0083",
+ "job_id": "formats-4b/json/policy-0083",
+ "key": "49a7c7e51a409b0166a2c3ee1903576ee497576d3d1aec6c5fcc14189b67134d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 889,
+ "reply": "{\"answer\":\"15 per cent\"}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

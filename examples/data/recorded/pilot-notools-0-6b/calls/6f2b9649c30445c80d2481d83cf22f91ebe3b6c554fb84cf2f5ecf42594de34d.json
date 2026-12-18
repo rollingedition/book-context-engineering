@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 3757,
+ "finish_reason": "length",
+ "item_id": "policy-0063",
+ "job_id": "pilot-notools/policy-0063",
+ "key": "6f2b9649c30445c80d2481d83cf22f91ebe3b6c554fb84cf2f5ecf42594de34d",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 3757,
+ "reply": "{\"name\": \"tariff-2027-01\", \"arguments\": {\"date\": \"2027-09-24",
+ "reused_tokens": 0,
+ "setting": "v0-notools",
+ "split": "dev"
+}

@@ -1,0 +1,3 @@
+recall of the current value, read by key: 1.000 (95% interval 1.000 to 1.000; n = 20; recorded 4B; dev, all 20)
+recall, on the keys changed in session 2: 1.000 (95% interval 1.000 to 1.000; n = 10; recorded 4B; dev, changed)
+old value given, on the keys changed in session 2: 0 of 10

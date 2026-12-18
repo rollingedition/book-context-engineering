@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 49,
+ "evaluated_tokens": 972,
+ "finish_reason": "stop",
+ "item_id": "tools-0077",
+ "job_id": "tools-0-6b/near-miss-wording-2/tools-0077",
+ "key": "cdb1e3372bf0513f7641948d511a8cdd9a5670d40dbb648d95b7efee368be8f0",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 972,
+ "reply": "{\"name\": \"claim_delay_compensation\", \"arguments\": {\"booking_ref\": \"bk-352255\", \"delay_minutes\": 21, \"traveller_id\": \"t-00225\"}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-2",
+ "split": "dev"
+}

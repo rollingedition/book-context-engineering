@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 95,
+ "evaluated_tokens": 793,
+ "finish_reason": "stop",
+ "item_id": "policy-0067",
+ "job_id": "formats-0-6b/reason-first/policy-0067",
+ "key": "8b81e13d185bd2caefe1b6d1da62446fbf6e4e83b0805a890771431386c62f7d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 793,
+ "reply": "{\n  \"reasoning\": \"The tariff clause 5.6 states that the bicycle spaces on night services of the Tollmere Line are 3. The records of the journey details are kept where the request arrives before the cut-off. The question is about a folded bicycle on the Quennel line during night services. The tariff clause 5.6 does not mention the Quennel line, so no information is available.\",\n  \"answer\": \"no\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

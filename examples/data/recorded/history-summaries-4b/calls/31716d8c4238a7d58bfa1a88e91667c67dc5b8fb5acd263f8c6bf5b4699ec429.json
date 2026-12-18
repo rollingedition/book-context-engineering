@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 83,
+ "evaluated_tokens": 2006,
+ "finish_reason": "stop",
+ "item_id": "late-02",
+ "job_id": "history-summaries-4b/summary-write/late-02",
+ "key": "31716d8c4238a7d58bfa1a88e91667c67dc5b8fb5acd263f8c6bf5b4699ec429",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 2006,
+ "reply": "Travel date: 2027-02-13  \nPassengers: 3  \nStations: Cairn Ferry to Mallow Green  \nTicket class: Standard (some options include First)  \nRailcard: Young Railcard (applied)  \nBest option: 09:58 departure, 10:37 arrival, 75 seats available, step-free access.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

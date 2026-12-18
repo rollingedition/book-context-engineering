@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 9,
+ "evaluated_tokens": 1026,
+ "finish_reason": "stop",
+ "item_id": "policy-0025",
+ "job_id": "formats-0-6b/xml/policy-0025",
+ "key": "eb908e5a34864403cbfa952e4a88996641c6acd73e5c56d7d6377a6cf84b710b",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1026,
+ "reply": "<answer>6.3</answer>",
+ "reused_tokens": 0,
+ "setting": "xml",
+ "split": "dev"
+}

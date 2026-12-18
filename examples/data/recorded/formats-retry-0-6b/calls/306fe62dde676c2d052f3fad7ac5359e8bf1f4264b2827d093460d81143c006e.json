@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 6,
+ "evaluated_tokens": 1120,
+ "finish_reason": "stop",
+ "item_id": "policy-0091",
+ "job_id": "formats-retry-0-6b/retry-json/policy-0091",
+ "key": "306fe62dde676c2d052f3fad7ac5359e8bf1f4264b2827d093460d81143c006e",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1120,
+ "reply": "{\"answer\": \"yes\"}",
+ "reused_tokens": 0,
+ "setting": "retry-json",
+ "split": "dev"
+}

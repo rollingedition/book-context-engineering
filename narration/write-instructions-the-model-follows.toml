@@ -1,0 +1,32 @@
+# Chapter write-instructions-the-model-follows's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[[blocks]]
+section = "write-instructions-the-model-follows"
+starts = "You are the travel assistant for Ostrell Rail."
+say = "The chapter 3 instruction, in full, as three lines: a role, the answer form, and the decline line last, which reads if the tariff does not say, reply exactly, NOT IN TARIFF. The system message holds it, then the five clauses the prompt keeps. Read it once; chapters 4 to 9 keep it."
+
+[examples.tool-rule-on-the-small-model]
+say = "The code gives the recorded 0.6B's replies to the same 25 dev pilot policy items with the tool rule and with no tool rule, and no tools offered in either. It counts the replies that are tool calls and the correct answers. With the tool rule, {{out:tool-rule-on-the-small-model:recorded 0.6B, tool rule, no tools offered, replies that are tool calls, out of 25}} of the replies are tool calls. Without the rule, {{out:tool-rule-on-the-small-model:recorded 0.6B, no tool rule, no tools offered, replies that are tool calls, out of 25}} are. The correct counts, given once as the small model's floor with no interval, are {{out:tool-rule-on-the-small-model:recorded 0.6B, tool rule, no tools offered, dev pilot policy, correct out of 25}} with the rule and {{out:tool-rule-on-the-small-model:recorded 0.6B, no tool rule, no tools offered, dev pilot policy, correct out of 25}} without it."
+
+[examples.rule-placement]
+say = "The code takes the 0.6B's replies to the same 20 dev items, with the decline line last and then first, and counts four things in each set: tool-call replies, replies that give a clause ID or a header where a value is asked, declines, and the declines on unanswerable and on answerable items. For the prose arm, with the line last, it also prints the correct count once, labelled as below the accuracy floor. Declines with the line first are {{out:rule-placement:recorded 0.6B, decline line first, declines, out of 20}}, against {{out:rule-placement:recorded 0.6B, decline line last, declines, out of 20}} with it last. The declines on unanswerable items are {{out:rule-placement:recorded 0.6B, decline line first, declines on unanswerable items, out of 10}} first and {{out:rule-placement:recorded 0.6B, decline line last, declines on unanswerable items, out of 10}} last. On answerable items they are {{out:rule-placement:recorded 0.6B, decline line first, declines on answerable items, out of 10}} first and {{out:rule-placement:recorded 0.6B, decline line last, declines on answerable items, out of 10}} last. Tool-call replies are {{out:rule-placement:recorded 0.6B, decline line first, tool-call replies, out of 20}} with the line first and {{out:rule-placement:recorded 0.6B, decline line last, tool-call replies, out of 20}} with it last. The clause-or-header replies are {{out:rule-placement:recorded 0.6B, decline line first, clause IDs or headers where a value is asked (clause-ID items excluded), out of 20}} first and {{out:rule-placement:recorded 0.6B, decline line last, clause IDs or headers where a value is asked (clause-ID items excluded), out of 20}} last. The correct count with the line last is {{out:rule-placement:recorded 0.6B, decline line last, correct out of 20 (below the 0.3 floor; no accuracy claim)}}, below the floor."
+
+[examples.instruction-length]
+say = "The code writes the same rules short, at the chapter 3 length and long, and prints each version's mean prompt size on the 0.6B's tokenizer, then the 0.6B's declines on the same 20 dev items. The mean prompt is {{out:instruction-length:prompt tokens, short, mean on the 0.6B tokenizer}} tokens short, {{out:instruction-length:prompt tokens, chapter 3 length, mean on the 0.6B tokenizer}} at the chapter 3 length and {{out:instruction-length:prompt tokens, long, mean on the 0.6B tokenizer}} long. The declines are {{out:instruction-length:recorded 0.6B, short, declines, out of 20}} short, against {{out:instruction-length:recorded 0.6B, chapter 3 length, declines, out of 20}} at the chapter 3 length and {{out:instruction-length:recorded 0.6B, long, declines, out of 20}} long."
+
+[examples.four-structures]
+say = "The code gives the same rules as prose, as XML tags and as JSON. For the 0.6B it prints each version's mean prompt size and its declines on 20 dev items. For the 4B it prints the accuracy of prose and of JSON on the same 20 items, and the paired difference, JSON minus prose."
+
+[examples.decline-both-errors]
+say = "The code scores the 4B on {{out:decline-both-errors:recorded 4B, dev items in the comparison}} dev items: {{out:decline-both-errors:recorded 4B, dev items in the comparison, unanswerable}} unanswerable and {{out:decline-both-errors:recorded 4B, dev items in the comparison, answerable}} answerable. It prints the unanswerable items' distinct underlying questions, and what the false answers were without the rule: the reply no, {{out:decline-both-errors:recorded 4B, false answers without the decline rule, replies that are no, out of 10}} times, and other replies, {{out:decline-both-errors:recorded 4B, false answers without the decline rule, other replies, out of 10}} times. Of the false declines with the rule, {{out:decline-both-errors:recorded 4B, false declines with the decline rule, gold clause in the top five, out of 4}} had a gold clause in the top five. It prints each error over its own items with its interval, each paired difference, and accuracy over all items, with and without the rule."
+
+[terms]
+"+1.000" = "plus one point zero zero zero"
+"ICLR" = "I C L R"
+"AbstentionBench" = "Abstention Bench"
+"LLaMA" = "lah-mah"
+
+[words]

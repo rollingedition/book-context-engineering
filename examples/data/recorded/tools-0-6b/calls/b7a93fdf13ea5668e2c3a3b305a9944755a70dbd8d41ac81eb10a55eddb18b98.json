@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 27,
+ "evaluated_tokens": 3789,
+ "finish_reason": "stop",
+ "item_id": "tools-0089",
+ "job_id": "tools-0-6b/count-24/tools-0089",
+ "key": "b7a93fdf13ea5668e2c3a3b305a9944755a70dbd8d41ac81eb10a55eddb18b98",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 3789,
+ "reply": "{\"name\": \"list_bookings\", \"arguments\": {\"traveller_id\": \"bk-714695\"}}",
+ "reused_tokens": 0,
+ "setting": "count-24",
+ "split": "dev"
+}

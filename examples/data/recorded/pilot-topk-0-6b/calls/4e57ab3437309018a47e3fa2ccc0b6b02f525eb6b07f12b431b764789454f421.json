@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 2848,
+ "finish_reason": "length",
+ "item_id": "policy-0023",
+ "job_id": "pilot-topk/policy-0023",
+ "key": "4e57ab3437309018a47e3fa2ccc0b6b02f525eb6b07f12b431b764789454f421",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2848,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2027-01-30\", \"origin\": \"st-",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

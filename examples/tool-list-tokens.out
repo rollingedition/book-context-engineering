@@ -1,0 +1,9 @@
+station directory and tool rule, no tools: 752 tokens (mean on 20 dev items)
+one tool definition, mean over the 48 tools: 109.7 tokens (smallest 73, largest 197)
+station directory alone: 562 tokens
+dev items whose needed tool takes a station ID: 8 of 20
+6 tools, mean prompt: 1,672 tokens (largest 1,690; 20 dev items, 4B tokenizer)
+12 tools, mean prompt: 2,581 tokens (largest 2,599; 20 dev items, 4B tokenizer)
+24 tools, mean prompt: 3,794 tokens (largest 3,812; 20 dev items, 4B tokenizer)
+48 tools, mean prompt: 6,018 tokens (largest 6,036; 20 dev items, 4B tokenizer)
+prompt ceiling this book sets for the 4B: 4,096 tokens (a book limit, not the model's)

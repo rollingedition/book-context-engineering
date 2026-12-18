@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 202,
+ "finish_reason": "stop",
+ "item_id": "late-10",
+ "job_id": "history-policies-4b/summary/late-10",
+ "key": "1912e56da8fa016e9f8565da83b9a42f28ee110f03b457b4485b10df82b29a3c",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 202,
+ "reply": "young",
+ "reused_tokens": 0,
+ "setting": "summary",
+ "split": "dev"
+}

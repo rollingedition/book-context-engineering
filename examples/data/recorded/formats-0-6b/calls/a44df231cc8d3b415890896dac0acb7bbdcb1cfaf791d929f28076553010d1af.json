@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 37,
+ "evaluated_tokens": 855,
+ "finish_reason": "stop",
+ "item_id": "policy-0032",
+ "job_id": "formats-0-6b/answer-first/policy-0032",
+ "key": "a44df231cc8d3b415890896dac0acb7bbdcb1cfaf791d929f28076553010d1af",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 855,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"Yes, the delay on day services of the same line is shorter than on night services of the same line.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

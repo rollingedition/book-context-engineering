@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 40,
+ "evaluated_tokens": 1457,
+ "finish_reason": "stop",
+ "item_id": "tools-0115",
+ "job_id": "tools-0-6b/retrieve-top-5/tools-0115",
+ "key": "b42391530229674d9244778afbcf9feb0b678ce93a5d4c7c1f60d74ceb9dd4c3",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1457,
+ "reply": "{\"name\": \"change_booking\", \"arguments\": {\"booking_ref\": \"bk-915340\", \"new_date\": \"2027-01-26\"}}",
+ "reused_tokens": 0,
+ "setting": "retrieve-top-5",
+ "split": "dev"
+}

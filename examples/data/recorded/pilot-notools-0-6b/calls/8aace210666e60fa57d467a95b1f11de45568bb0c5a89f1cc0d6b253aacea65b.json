@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 21,
+ "evaluated_tokens": 6627,
+ "finish_reason": "stop",
+ "item_id": "policy-0028",
+ "job_id": "pilot-notools/policy-0028",
+ "key": "8aace210666e60fa57d467a95b1f11de45568bb0c5a89f1cc0d6b253aacea65b",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 6627,
+ "reply": "{\"name\": \"yes\", \"date\": \"2027-04-09\"}",
+ "reused_tokens": 0,
+ "setting": "v0-notools",
+ "split": "dev"
+}

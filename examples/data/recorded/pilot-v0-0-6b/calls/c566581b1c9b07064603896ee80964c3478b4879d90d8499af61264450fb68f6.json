@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 10166,
+ "finish_reason": "length",
+ "item_id": "policy-0176",
+ "job_id": "pilot-v0/policy-0176",
+ "key": "c566581b1c9b07064603896ee80964c3478b4879d90d8499af61264450fb68f6",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 10166,
+ "reply": "{\"name\": \"report_lost_property\", \"arguments\": {\"date\": \"2027-08-20\", \"item\": \"Sallow",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

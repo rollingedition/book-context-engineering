@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 2788,
+ "finish_reason": "length",
+ "item_id": "policy-0148",
+ "job_id": "pilot-topk/policy-0148",
+ "key": "a48fe1ff85da58ded6981915439e38fca6dadece0a6a5929bd162e9b05259033",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2788,
+ "reply": "{\"name\": \"book_bike_space\", \"arguments\": {\"booking_ref\": \"bk-12345\", \"traveller_id\": \"",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

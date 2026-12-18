@@ -1,0 +1,13 @@
+items in the pilot: 40
+instructions, tokens for policy-0001: 140
+clauses, tokens for policy-0001: 10,516
+tools, tokens for policy-0001: 1,829
+conversation, tokens for policy-0001: 0
+question, tokens for policy-0001: 27
+template and joins, tokens for policy-0001: 19
+total prompt, tokens for policy-0001: 12,531
+median total prompt over the pilot, tokens: 7,611
+smallest total prompt over the pilot, tokens: 2,019 for policy-0119
+largest total prompt over the pilot, tokens: 14,514 for history-0072
+items with a gold clause whose kept clauses lack it: 2 of 22
+of those, items that kept the other version's copy of a gold clause: 0 of 2

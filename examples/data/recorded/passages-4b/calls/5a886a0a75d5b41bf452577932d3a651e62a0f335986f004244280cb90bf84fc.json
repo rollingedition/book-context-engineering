@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 4,
+ "evaluated_tokens": 507,
+ "finish_reason": "stop",
+ "item_id": "policy-0093",
+ "job_id": "passages-4b/top-3/policy-0093",
+ "key": "5a886a0a75d5b41bf452577932d3a651e62a0f335986f004244280cb90bf84fc",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 507,
+ "reply": "3.00",
+ "reused_tokens": 0,
+ "setting": "top-3",
+ "split": "dev"
+}

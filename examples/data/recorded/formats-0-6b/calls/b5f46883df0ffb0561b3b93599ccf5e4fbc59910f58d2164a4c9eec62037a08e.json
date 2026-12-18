@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 80,
+ "evaluated_tokens": 1059,
+ "finish_reason": "stop",
+ "item_id": "policy-0091",
+ "job_id": "formats-0-6b/reason-first/policy-0091",
+ "key": "b5f46883df0ffb0561b3b93599ccf5e4fbc59910f58d2164a4c9eec62037a08e",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1059,
+ "reply": "{\n  \"reasoning\": \"The rule is that carriage of a large dogs on night services of the Wrenhill Line is not permitted. The date provided (2027-01-25) is after the in-force date of the tariff (2027-01-04). Therefore, the answer is no.\",\n  \"answer\": \"no\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

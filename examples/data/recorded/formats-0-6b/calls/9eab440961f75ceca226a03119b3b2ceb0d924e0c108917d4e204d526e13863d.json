@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 87,
+ "evaluated_tokens": 1059,
+ "finish_reason": "stop",
+ "item_id": "policy-0091",
+ "job_id": "formats-0-6b/answer-first/policy-0091",
+ "key": "9eab440961f75ceca226a03119b3b2ceb0d924e0c108917d4e204d526e13863d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1059,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"Yes, large dogs are permitted on night services of the Wrenhill Line. The rule is that carriage of a large dogs on night services of the Wrenhill Line is not permitted. However, the tariff clause [6.5] states that large dogs are not prohibited on night services of the Wrenhill Line. Therefore, the answer is yes.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

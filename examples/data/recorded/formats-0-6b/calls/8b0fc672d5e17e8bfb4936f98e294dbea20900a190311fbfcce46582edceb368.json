@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 81,
+ "evaluated_tokens": 1078,
+ "finish_reason": "stop",
+ "item_id": "policy-0103",
+ "job_id": "formats-0-6b/reason-first/policy-0103",
+ "key": "8b0fc672d5e17e8bfb4936f98e294dbea20900a190311fbfcce46582edceb368",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1078,
+ "reply": "{\n  \"reasoning\": \"The railcard discount for passengers aged 26 to 60 is set at 30 per cent (tariff-2027-01), which is larger than the 10 per cent discount for passengers aged 61 and over (tariff-2027-07).\",\n  \"answer\": \"yes\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

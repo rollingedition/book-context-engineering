@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 52,
+ "evaluated_tokens": 1552,
+ "finish_reason": "stop",
+ "item_id": "tools-0057",
+ "job_id": "final-dev-4b-647e5fa02e09",
+ "key": "647e5fa02e0961c2a81103adebfe5f07b2b5ee7c4b4ff3a10b1bdd5e82d41c45",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1552,
+ "reply": "{\"name\": \"quote_season_ticket\", \"arguments\": {\"traveller_id\": \"t-00419\", \"origin\": \"st-004\", \"destination\": \"st-033\", \"months\": 1}}",
+ "reused_tokens": 0,
+ "setting": "final-spec",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 1469,
+ "finish_reason": "stop",
+ "item_id": "tools-0045",
+ "job_id": "tools-0-6b/retrieve-top-5/tools-0045",
+ "key": "04fb28da940f2f83cb625718e40f970122aa55fc055abe79efedbcea5f74e632",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1469,
+ "reply": "{\"name\": \"claim_status\", \"arguments\": {\"claim_ref\": \"cl-954524\"}}",
+ "reused_tokens": 0,
+ "setting": "retrieve-top-5",
+ "split": "dev"
+}

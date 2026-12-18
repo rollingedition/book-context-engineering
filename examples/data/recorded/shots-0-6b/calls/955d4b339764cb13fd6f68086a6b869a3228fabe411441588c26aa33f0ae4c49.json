@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 1443,
+ "finish_reason": "stop",
+ "item_id": "policy-0028",
+ "job_id": "shots-0-6b/shots-8/policy-0028",
+ "key": "955d4b339764cb13fd6f68086a6b869a3228fabe411441588c26aa33f0ae4c49",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1443,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "shots-8",
+ "split": "dev"
+}

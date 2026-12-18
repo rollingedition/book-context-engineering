@@ -1,0 +1,23 @@
+0.6B, free: invalid replies 0 of 20 (cut off 0; stopped at the limit but valid 1; recorded 0.6B; dev, 20 items)
+0.6B, json: invalid replies 4 of 20 (cut off 0; stopped at the limit but valid 0; recorded 0.6B; dev, 20 items)
+0.6B, grammar: invalid replies 0 of 20 (cut off 0; stopped at the limit but valid 0; recorded 0.6B; dev, 20 items)
+0.6B, xml: invalid replies 1 of 20 (cut off 0; stopped at the limit but valid 0; recorded 0.6B; dev, 20 items)
+0.6B, json, invalid rate: 0.200 (95% interval 0.050 to 0.400; n = 20; recorded 0.6B; dev, 20 items)
+0.6B, grammar, invalid rate: 0.000 (95% interval 0.000 to 0.000; n = 20; recorded 0.6B; dev, 20 items)
+0.6B, invalid rate, JSON minus grammar: +0.200 (95% interval 0.050 to 0.400; n = 20 paired; recorded 0.6B; dev, 20 items)
+0.6B, json, first invalid reply: policy-0010, an object with 8 distinct keys where the schema allows 1; invalid because the object must have exactly the keys answer
+0.6B, json, first invalid reply, as recorded:
+{
+  "answer": "8.2",
+  "date": "2027-06-09",
+  "station": "Mardell",
+  "clause": "8.2",
+  "type": "number",
+  "yes/no": "yes",
+  "clause_id": "8.2",
+  "station_or_traveller_id": "Mardell",
+  "date": "2027-06-09"
+}
+4B, free: invalid replies 0 of 20 (cut off 0; stopped at the limit but valid 0; recorded 4B; dev, 20 items)
+4B, json: invalid replies 0 of 20 (cut off 0; stopped at the limit but valid 0; recorded 4B; dev, 20 items)
+4B, grammar: invalid replies 0 of 20 (cut off 0; stopped at the limit but valid 0; recorded 4B; dev, 20 items)

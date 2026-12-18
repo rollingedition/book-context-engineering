@@ -1,0 +1,11 @@
+empty system and user pair, tokens: 13
+one more message, tokens: 5
+reply opening, tokens: 3
+tools offered: 12
+tools block through the template's tool argument, tokens: 2,031
+  fixed part of the block, tokens: 84
+  marginal per tool, tools 2 to 12, tokens: 162.3
+tools as v0 writes them, tokens: 1,829
+  per tool on average, tokens: 152
+compact JSON per tool on average, tokens: 119
+0.6B thinking off, extra tokens per prompt: 4

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 7,
+ "evaluated_tokens": 23,
+ "finish_reason": "stop",
+ "item_id": "policy-0177",
+ "job_id": "whole-tariff-4b/whole-tariff/policy-0177",
+ "key": "5d6988d321599960e8fa03a56000045ca5d9576234c6630f6a7ae9be99e4582e",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 26470,
+ "reply": "GBP 49.10",
+ "reused_tokens": 26447,
+ "setting": "whole-tariff",
+ "split": "dev"
+}

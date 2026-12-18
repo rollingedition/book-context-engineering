@@ -1,0 +1,7 @@
+whole tariff prefix, tokens: 26,431
+whole tariff version: tariff-2027-01; 4B recording window: 32,768 tokens
+reused tokens (prefix plus the shared start of the user turn), calls 2 to 20, min: 26,442
+evaluated tokens, calls 2 to 20, max: 38
+accuracy, whole tariff: 0.700 (95% interval 0.500 to 0.900; n = 20; recorded 4B; dev, all 20)
+accuracy, top five: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 4B; dev, all 20)
+accuracy, whole tariff minus top five: no difference this run can detect at n = 20: +0.150 (95% interval -0.150 to 0.450; n = 20 paired; recorded 4B; dev, all 20)

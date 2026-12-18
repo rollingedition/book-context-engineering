@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 62,
+ "evaluated_tokens": 1078,
+ "finish_reason": "stop",
+ "item_id": "policy-0105",
+ "job_id": "formats-0-6b/reason-first/policy-0105",
+ "key": "4445319854559a1c861c757857ce15aa19d26f016cf2f7b4501d9b6a3e104d33",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1078,
+ "reply": "{\n  \"reasoning\": \"The notice needed to book assistance for alighting on the Mardell Line is 24 hours. The deadline for putting in a claim on the Tollmere Line is 2027-01-24.\",\n  \"answer\": \"24\"\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

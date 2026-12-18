@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 8456,
+ "finish_reason": "length",
+ "item_id": "policy-0028",
+ "job_id": "pilot-v0/policy-0028",
+ "key": "00bdc8218330414634700319e78798d61d21fb4382311a3bcc8e950aaf777e76",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 8456,
+ "reply": "{\"name\": \"yes\", \"arguments\": {\"railcard\": \"3.2\", \"date\": \"2027-04-09",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

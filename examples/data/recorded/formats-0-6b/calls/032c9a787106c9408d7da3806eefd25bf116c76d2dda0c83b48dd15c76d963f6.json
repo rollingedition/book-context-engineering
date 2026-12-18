@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 43,
+ "evaluated_tokens": 1078,
+ "finish_reason": "stop",
+ "item_id": "policy-0103",
+ "job_id": "formats-0-6b/answer-first/policy-0103",
+ "key": "032c9a787106c9408d7da3806eefd25bf116c76d2dda0c83b48dd15c76d963f6",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1078,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"Yes, the railcard discount for passengers aged 26 to 60 is larger than for passengers aged 61 and over.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

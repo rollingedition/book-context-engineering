@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 77,
+ "evaluated_tokens": 868,
+ "finish_reason": "stop",
+ "item_id": "policy-0117",
+ "job_id": "formats-0-6b/reason-first/policy-0117",
+ "key": "59307066f7c0ba07468531e3ff2129fa13b46ff706363d4009c5cd32f549462e",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 868,
+ "reply": "{\n  \"reasoning\": \"The tariff-2027-01 clause states that the delay on night services of the Tollmere Line needed for compensation is 30 minutes. The question is about day services, which is covered by tariff-2027-01. The answer is based on the tariff clause.\",\n  \"answer\": 1\n}",
+ "reused_tokens": 0,
+ "setting": "reason-first",
+ "split": "dev"
+}

@@ -1,0 +1,39 @@
+needed tool in the case's six-tool list: 4 of 20
+needed tool in v0's twelve-tool list: 9 of 20
+chapter 1's pilot tool items, needed tool in v0's twelve-tool list: 6 of 10
+items with a near-miss partner in the list, 6 tools: 0 of 20
+items with a near-miss partner in the list, 12 tools: 0 of 20
+items with a near-miss partner in the list, 24 tools: 19 of 20
+items with a near-miss partner in the list, 48 tools: 19 of 20
+0.6B 6-tool baseline (floor 0.300): tool selection clears the floor; argument accuracy clears the floor
+0.6B, 6 tools, tool selection: 0.950 (95% interval 0.850 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 6 tools, argument accuracy: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 6 tools, wrong picks: 0 near-miss, 0 unrelated, 1 with no tool call, 0 naming a tool not in the list.
+0.6B, 12 tools, tool selection: 0.850 (95% interval 0.650 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 12 tools, argument accuracy: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 12 tools, wrong picks: 0 near-miss, 2 unrelated, 1 with no tool call, 0 naming a tool not in the list.
+0.6B, 12 tools minus baseline, tool selection: no difference this run can detect at n = 20: -0.100 (95% interval -0.250 to 0.000; n = 20 paired; recorded 0.6B; dev, all 20)
+0.6B, 12 tools minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.000 (95% interval -0.100 to 0.150; n = 20 paired; recorded 0.6B; dev, all 20)
+0.6B, 24 tools, tool selection: 0.850 (95% interval 0.700 to 1.000; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 24 tools, argument accuracy: 0.550 (95% interval 0.350 to 0.750; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 24 tools, wrong picks: 3 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+0.6B, 24 tools minus baseline, tool selection: no difference this run can detect at n = 20: -0.100 (95% interval -0.300 to 0.100; n = 20 paired; recorded 0.6B; dev, all 20)
+0.6B, 24 tools minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.000 (95% interval -0.150 to 0.150; n = 20 paired; recorded 0.6B; dev, all 20)
+0.6B, 48 tools, tool selection: 0.750 (95% interval 0.550 to 0.900; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 48 tools, argument accuracy: 0.500 (95% interval 0.250 to 0.700; n = 20; recorded 0.6B; dev, all 20)
+0.6B, 48 tools, wrong picks: 4 near-miss, 1 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+0.6B, 48 tools minus baseline, tool selection: no difference this run can detect at n = 20: -0.200 (95% interval -0.450 to 0.000; n = 20 paired; recorded 0.6B; dev, all 20)
+0.6B, 48 tools minus baseline, argument accuracy: no difference this run can detect at n = 20: -0.050 (95% interval -0.200 to 0.100; n = 20 paired; recorded 0.6B; dev, all 20)
+4B, 6 tools, tool selection: 1.000 (every item the same: 20 of 20; n = 20; recorded 4B; dev, all 20)
+4B, 6 tools, argument accuracy: 0.850 (95% interval 0.650 to 1.000; n = 20; recorded 4B; dev, all 20)
+4B, 6 tools, wrong picks: 0 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+4B, 24 tools, tool selection: 1.000 (every item the same: 20 of 20; n = 20; recorded 4B; dev, all 20)
+4B, 24 tools, argument accuracy: 0.850 (95% interval 0.700 to 1.000; n = 20; recorded 4B; dev, all 20)
+4B, 24 tools, wrong picks: 0 near-miss, 0 unrelated, 0 with no tool call, 0 naming a tool not in the list.
+4B, 24 tools minus baseline, tool selection: no difference this run can detect at n = 20: +0.000 (every item the same: 20 of 20 pairs agree; n = 20 paired; recorded 4B; dev, all 20)
+4B, 24 tools minus baseline, argument accuracy: no difference this run can detect at n = 20: +0.000 (every item the same: 20 of 20 pairs agree; n = 20 paired; recorded 4B; dev, all 20)
+figure, lower panel, 0.6B, 6 tools, mean prompt: 1,650 tokens (largest 1,690)
+figure, lower panel, 0.6B, 12 tools, mean prompt: 2,553 tokens (largest 2,597)
+figure, lower panel, 0.6B, 24 tools, mean prompt: 3,798 tokens (largest 3,816)
+figure, lower panel, 0.6B, 48 tools, mean prompt: 6,022 tokens (largest 6,040)
+figure: figures/accuracy-and-tokens-by-tool-count.svg

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 100,
+ "evaluated_tokens": 892,
+ "finish_reason": "stop",
+ "item_id": "policy-0010",
+ "job_id": "formats-0-6b/json/policy-0010",
+ "key": "7fc9176279284e4fd3c7ae457184093b182486503cc05aceb773e5bf44671b5f",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 892,
+ "reply": "{\n  \"answer\": \"8.2\",\n  \"date\": \"2027-06-09\",\n  \"station\": \"Mardell\",\n  \"clause\": \"8.2\",\n  \"type\": \"number\",\n  \"yes/no\": \"yes\",\n  \"clause_id\": \"8.2\",\n  \"station_or_traveller_id\": \"Mardell\",\n  \"date\": \"2027-06-09\"\n}",
+ "reused_tokens": 0,
+ "setting": "json",
+ "split": "dev"
+}

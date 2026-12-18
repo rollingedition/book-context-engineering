@@ -1,0 +1,33 @@
+# Chapter ask-for-structured-output's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.four-formats-validity]
+say = "The code reads the recorded 0.6B's replies in four forms, and the recorded 4B's in three, on the same 20 dev items. For each form it counts the replies that don't parse, and the replies that stopped at the token limit, which it counts apart whether or not they parse. It prints the 0.6B's first invalid JSON reply in full, with the reason it fails. It gives the 0.6B's JSON and grammar invalid rates with their intervals, and the paired difference between them. For the 4B's grammar arm it checks that every invalid reply was cut off, because a constrained reply parses unless it stops early."
+
+[examples.schema-tokens]
+say = "The code counts the schema's text on the 4B's tokenizer, then the mean prompt for the free-text form and for the JSON form, and the difference between them, with the chat template around each prompt. Each figure is on its own line. Then it counts each arm's replies in output tokens, on each model's own tokenizer, and prints one mean for each."
+
+[examples.validity-against-accuracy]
+say = "The code scores the recorded 4B's replies on the same 20 dev items in three forms, by the normalised match on the parsed value, where an invalid reply counts as wrong. It prints each form's accuracy with its interval, and two paired differences, each against free text, with the interval for each."
+
+[examples.scorer-exact-against-parsed]
+say = "The code scores the recorded 4B's replies to the dev policy items that chapter 1 scored, twice: once by exact match on the parsed value, and once by the normalised match. It prints each rate, the right values that exact match marks wrong, the replies that open with a clause header, each of the 4B's header replies with its gold answer, and the recorded 0.6B's reply to one policy item, which opens with a header."
+
+[examples.reason-then-answer]
+say = "The code gives the recorded 0.6B the same 20 dev items with the reasoning field first, and then with the answer field first. It counts each arm's invalid replies and the replies that stopped at the token limit, the reason each invalid reply fails, and how many invalid replies hold a number in their answer. It gives the paired difference in invalid rate, answer first minus reason first, with its interval, and the mean output tokens of each arm."
+
+[examples.retry-counts]
+say = "The code counts the recorded 0.6B's invalid JSON replies, and prints the reason each one fails, as counts. It prices one retry for each: the first prompt, the bad reply and its reason, with the calls, the total prompt tokens and the largest prompt on their own lines. Then it counts how many of those invalid replies the recorded retries made valid."
+
+[terms]
+"GBNF" = "G B N F"
+"NO" = "upper-case no"
+"dottxt" = "dot text"
+"Llama-3-8B-Instruct" = "Llama three, eight B, instruct"
+"YYYY-MM-DD" = "year, month, day"
+"<answer>" = "an answer tag"
+"</answer>" = "a closing answer tag"
+
+[words]

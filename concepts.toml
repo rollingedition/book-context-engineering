@@ -1,0 +1,461 @@
+# The terms this book defines, each quoted from its own sentence (writing standards W-77 to W-80): every field, and
+# every relation type a book may use. Terms are defined in the chapter that first needs them; a term used earlier is
+# linked to its defining section (W-79).
+
+context = "prompt-engineering"             # the context of every concept below that names none of its own
+
+# Chapter 1 builds the first context and counts it
+[[concepts]]
+id = "context"
+term = "context"
+definition = "A context is everything that the model reads on one call, from the system message to the question, rendered through its chat template."
+section = "build-the-first-context"
+example = "context-v0-token-bill"
+
+[concepts.relations]
+close-to = ["natural-language-processing/context"]
+contrasts-with = ["retrieval-augmented-generation/context"]
+
+[[concepts]]
+id = "gold-clause"
+term = "gold clause"
+definition = "An item's gold clauses are the clauses that its answer rests on."
+section = "what-the-assistant-answers"
+example = "context-v0-token-bill"
+
+[concepts.relations]
+prerequisite-of = ["recall-at-k"]
+
+[[concepts]]
+id = "dev-split"
+term = "dev split"
+definition = "Dev items are the ones a builder may read while choosing a context."
+section = "what-the-assistant-answers"
+example = "context-v0-token-bill"
+
+[concepts.relations]
+contrasts-with = ["held-out"]
+close-to = ["model-evaluation/dev-split"]
+
+[[concepts]]
+id = "token-bill"
+term = "token bill"
+definition = "We call the count of each part of one prompt its token bill, and the bill for the whole prompt is the sum of its parts."
+section = "count-what-each-part-costs"
+example = "context-v0-token-bill"
+
+[[concepts]]
+id = "passage-header"
+term = "passage header"
+definition = "Each passage carries a passage header, the line `[ID, version, in force from date]`, which chapter 1 showed."
+section = "stale-and-current-versions"
+example = "stale-versions"
+
+[[concepts]]
+id = "decline"
+term = "decline"
+definition = "A decline is the fixed reply `NOT IN TARIFF`, and it is an answer like any other."
+section = "score-the-answers"
+example = "score-v0-recorded"
+
+[concepts.relations]
+close-to = ["ai-agents/decline", "llm-evaluation/decline-phrase"]
+
+[[concepts]]
+id = "false-decline"
+term = "false decline"
+definition = "A false decline is `NOT IN TARIFF` on an item the tariff does answer."
+section = "score-the-answers"
+example = "score-v0-recorded"
+
+[concepts.relations]
+broader = ["decline"]
+same-as = ["llm-evaluation/false-refusal"]
+
+[[concepts]]
+id = "false-answer"
+term = "false answer"
+definition = "A false answer is any reply but the decline on an item the tariff doesn't answer."
+section = "score-the-answers"
+example = "score-v0-recorded"
+
+[concepts.relations]
+same-as = ["llm-evaluation/false-answer"]
+contrasts-with = ["false-decline"]
+
+# Chapter 2 counts tokens and sets a budget
+[[concepts]]
+id = "token"
+term = "token"
+definition = "A token is the unit a model reads and writes: whatever its tokenizer cuts the text into."
+section = "what-a-token-is"
+example = "tokens-by-hand"
+
+[concepts.relations]
+same-as = ["natural-language-processing/token", "large-language-models/token"]
+close-to = ["semantic-search/token"]
+prerequisite-of = ["token-budget"]
+
+[[concepts]]
+id = "tokenizer"
+term = "tokenizer"
+definition = "A tokenizer is the fixed procedure that cuts text into a model's tokens, and another model's tokenizer cuts the same text differently."
+section = "count-with-the-pinned-tokenizer"
+example = "three-tokenizers"
+
+[concepts.relations]
+same-as = ["large-language-models/tokenizer"]
+close-to = ["natural-language-processing/tokenizer"]
+prerequisite-of = ["token-budget"]
+
+[[concepts]]
+id = "chat-template"
+term = "chat template"
+definition = "The chat template is the layout that a tuned model learned, with special tokens around each message, and its tokens count against the budget like any word of the text."
+section = "overhead-from-the-chat-template"
+example = "template-overhead"
+
+[concepts.relations]
+same-as = ["large-language-models/chat-template"]
+
+[[concepts]]
+id = "context-window"
+term = "context window"
+definition = "the context window is the most tokens a model can hold at once, prompt and answer together."
+section = "a-budget-belongs-to-a-model"
+example = "how-many-fit"
+
+[concepts.relations]
+same-as = ["search-and-recommendation/context-window"]
+
+[[concepts]]
+id = "token-budget"
+term = "token budget"
+definition = "A token budget is the most tokens one call's prompt may use for a given model, after a reserve is kept for the reply."
+section = "a-budget-belongs-to-a-model"
+example = "pack-to-budget"
+
+[concepts.relations]
+close-to = ["large-language-models/token-budget"]
+computed-from = ["context-window"]
+prerequisite-of = ["packing"]
+
+[[concepts]]
+id = "packing"
+term = "packing"
+definition = "Packing fills a budget by priority. The most important parts go in first, a part that would take the prompt over the budget is dropped whole, and no part is cut in half."
+section = "pack-a-context-to-its-budget"
+example = "pack-to-budget"
+
+[[concepts]]
+id = "bootstrap-interval"
+term = "bootstrap interval"
+definition = "A bootstrap interval estimates the margin of a rate from the items you have."
+section = "intervals-over-items"
+example = "v0-with-interval"
+
+[concepts.relations]
+close-to = ["model-evaluation/bootstrap-interval"]
+prerequisite-of = ["paired-comparison"]
+
+[[concepts]]
+id = "paired-comparison"
+term = "paired comparison"
+definition = "A paired comparison subtracts, item by item, the baseline's verdict from the variant's."
+section = "intervals-over-items"
+example = "v0-with-interval"
+
+[concepts.relations]
+same-as = ["artificial-intelligence/paired-comparison"]
+close-to = ["model-evaluation/paired-comparison", "llm-observability/paired-comparison"]
+
+# Chapter 4 chooses the examples
+[[concepts]]
+id = "shot"
+term = "shot"
+definition = "one solved question, a traveller's question about the tariff with the answer it should get, sent as an earlier turn of the conversation."
+section = "choose-the-examples"
+example = "shots-and-tokens"
+
+[[concepts]]
+id = "in-context-learning"
+term = "in-context learning"
+definition = "the model using examples in its prompt, with no training on them and no change to its weights."
+section = "shots-and-what-they-cost"
+example = "shot-form-counts"
+
+[concepts.relations]
+close-to = ["supervised-learning/in-context-learning"]
+
+[[concepts]]
+id = "copied-value"
+term = "copied value"
+definition = "A copied value is a reply that is wrong, is not a decline, and gives the same value as one of the arm's shots."
+section = "copied-values"
+example = "shot-form-counts"
+
+[concepts.relations]
+measured-from = ["shot"]
+
+[[concepts]]
+id = "arm"
+term = "arm"
+definition = "An arm is one version of the prompt in a comparison, run on the same items as the others."
+section = "where-a-rule-goes"
+example = "decline-both-errors"
+
+[concepts.relations]
+close-to = ["experimentation/arm"]
+
+# Chapter 5 places the retrieved passages
+[[concepts]]
+id = "bm25"
+term = "BM25"
+definition = "BM25 scores each clause by the words it shares with the question, giving rarer words more weight and long clauses less."
+section = "rank-the-clauses"
+example = "recall-at-k"
+
+[concepts.relations]
+same-as = ["retrieval-augmented-generation/bm25", "search-and-recommendation/bm25"]
+prerequisite-of = ["recall-at-k"]
+implemented-by = ["bm25s"]
+
+[[concepts]]
+id = "recall-at-k"
+term = "recall at k"
+definition = "Recall at k is the share of an item's gold clauses that are in the top k, averaged over items"
+section = "rank-the-clauses"
+example = "recall-at-k"
+
+# Chapter 6 offers only the tools needed
+
+[concepts.relations]
+same-as = ["search-and-recommendation/recall-at-k"]
+
+[[concepts]]
+id = "tool-definition"
+term = "tool definition"
+definition = "A tool definition is text in the prompt. The model reads its name, its description and its argument schema on every call, whether the request needs the tool or not, so the whole list is billed on every call."
+section = "what-a-tool-definition-costs"
+example = "tool-list-tokens"
+
+[concepts.relations]
+close-to = ["ai-agents/tool-definition"]
+
+[[concepts]]
+id = "station-directory"
+term = "station directory"
+definition = "The station directory is one line per station with its ID, name and line."
+section = "offer-only-the-tools-needed"
+example = "tool-list-tokens"
+
+[[concepts]]
+id = "tool-selection-accuracy"
+term = "tool-selection accuracy"
+aliases = ["tool selection"]
+definition = "Tool-selection accuracy, tool selection for short, is the share of items where the model names the right tool."
+section = "tool-choice-as-the-list-grows"
+example = "choice-against-count"
+
+[concepts.relations]
+same-as = ["ai-agents/tool-selection-accuracy"]
+
+[[concepts]]
+id = "argument-accuracy"
+term = "argument accuracy"
+definition = "Argument accuracy counts an item only when the right tool is named and its argument set matches the gold exactly, a stricter test than chapter 1's scorer."
+section = "tool-choice-as-the-list-grows"
+example = "choice-against-count"
+
+[concepts.relations]
+contrasts-with = ["tool-selection-accuracy"]
+
+[[concepts]]
+id = "near-miss"
+term = "near-miss tool"
+aliases = ["near-miss", "near-miss partner"]
+definition = "A near-miss tool is the partner of the right tool: one of eleven pairs we wrote down by hand because the two tools read alike, and a near-miss pick is a pick of that partner."
+section = "near-miss-and-unrelated-tools"
+example = "near-miss-wordings"
+
+[[concepts]]
+id = "grammar"
+term = "grammar"
+definition = "A grammar is a set of rules that the decoder follows, and it allows only the tokens that keep the reply inside the rules."
+section = "masking-or-removing-a-tool"
+example = "mask-or-remove"
+
+[concepts.relations]
+same-as = ["document-parsing/grammar"]
+prerequisite-of = ["mask"]
+
+[[concepts]]
+id = "mask"
+term = "masking"
+aliases = ["mask"]
+definition = "Masking leaves the tools in the prompt and restricts what the reply may name."
+section = "masking-or-removing-a-tool"
+example = "mask-or-remove"
+
+# Chapter 7 keeps conversations and memory useful
+[[concepts]]
+id = "history-policy"
+term = "history policy"
+definition = "history policies, which are rules for what each prompt sends of the conversation so far"
+section = "keep-conversations-and-memory-useful"
+example = "history-policies"
+
+[[concepts]]
+id = "structured-trip-state"
+term = "structured trip state"
+definition = "The trip state policy sends a short record of the trip's fields and the question, with no transcript."
+section = "how-the-policies-compare"
+example = "history-policies"
+
+[concepts.relations]
+broader = ["history-policy"]
+
+[[concepts]]
+id = "compaction"
+term = "compaction"
+definition = "A summary is a form of compaction, which replaces older turns with a shorter record of them."
+section = "how-the-policies-compare"
+example = "history-policies"
+
+[concepts.relations]
+close-to = ["ai-agents/local-compaction"]
+
+[[concepts]]
+id = "context-rot"
+term = "context rot"
+definition = "Context rot is the fall in a model's accuracy as its input grows, on a task it otherwise does."
+section = "recall-against-history-length"
+example = "history-probe"
+
+[[concepts]]
+id = "memory"
+term = "memory"
+definition = "Memory is what outlives a conversation: facts that a traveller stated in one session and that the assistant should read in the next."
+section = "what-memory-keeps"
+example = "memory-across-sessions"
+
+# Chapter 8 asks for structured output
+[[concepts]]
+id = "validity"
+term = "validity"
+definition = "Each form has a validity rate, which is how often a reply parses and has the form that was asked for"
+section = "ask-for-structured-output"
+example = "four-formats-validity"
+
+# Chapter 9 orders the context for the cache
+[[concepts]]
+id = "reusable-prefix"
+term = "reusable prefix"
+definition = "Two prompts share a reusable prefix up to their first differing token"
+section = "order-context-for-the-cache"
+example = "common-prefix-by-hand"
+
+[concepts.relations]
+prerequisite-of = ["prefix-cache"]
+
+[[concepts]]
+id = "prefix-cache"
+term = "prefix cache"
+definition = "A prefix cache keeps the work that a model did on a prompt's start, so a later call whose prompt begins the same way can skip that work."
+section = "what-a-prefix-cache-reuses"
+example = "common-prefix-by-hand"
+
+[[concepts]]
+id = "prefill"
+term = "prefill"
+definition = "The work skipped is prefill, the processing of a prompt before the first new token."
+section = "what-a-prefix-cache-reuses"
+example = "common-prefix-by-hand"
+
+[concepts.relations]
+same-as = ["llm-observability/prefill"]
+prerequisite-of = ["prefix-cache"]
+
+[[concepts]]
+id = "reused-share"
+term = "reused share"
+definition = "The book calls the reused tokens, summed over the calls it counts, divided by all the prompt tokens of those calls, the reused share."
+section = "what-a-prefix-cache-reuses"
+example = "layouts-compared"
+
+[concepts.relations]
+measured-from = ["prefix-cache"]
+
+[[concepts]]
+id = "cache-breaker"
+term = "cache breaker"
+definition = "A cache breaker is an edit that changes a prompt at a point before the parts that should be reused, so the reuse stops at that point."
+section = "what-breaks-a-prefix"
+example = "cache-breakers"
+
+[concepts.relations]
+contrasts-with = ["reusable-prefix"]
+
+# Chapter 10 optimises the prompt with DSPy
+[[concepts]]
+id = "dspy-program"
+term = "DSPy program"
+definition = "DSPy describes a language model pipeline as a program whose calls to a model go through declared modules, and whose parameters a compiler can change to raise a metric"
+section = "the-task-as-a-dspy-program"
+example = "program-and-metric"
+
+[[concepts]]
+id = "signature"
+term = "signature"
+definition = "A signature declares a module's inputs and outputs by name, and it carries the instruction as text."
+section = "the-task-as-a-dspy-program"
+example = "program-and-metric"
+
+[concepts.relations]
+part-of = ["dspy-program"]
+
+[[concepts]]
+id = "adapter"
+term = "adapter"
+definition = "An adapter sits between a DSPy signature and the model."
+section = "adapters-and-library-updates"
+example = "adapter-swap"
+
+[concepts.relations]
+part-of = ["dspy-program"]
+
+[[concepts]]
+id = "optimiser"
+term = "optimiser"
+definition = "An optimiser needs a metric and some items. It searches for a better instruction or better examples, and it reports a gain on the items it searched."
+section = "optimise-the-prompt-with-dspy"
+example = "gepa-replayed"
+
+[[concepts]]
+id = "held-out"
+term = "held-out"
+definition = "Held-out items are kept out of every choice and read once, to report a result."
+section = "what-the-assistant-answers"
+example = "final-spec-against-v0"
+
+[concepts.relations]
+same-as = ["llm-evaluation/held-out", "model-evaluation/held-out-set", "document-parsing/held-out-set"]
+
+[[concepts]]
+id = "gate"
+term = "gate"
+definition = "A gate is a rule that stops a change from merging."
+section = "a-gate-for-the-spec"
+example = "final-against-hand-tuned-dev"
+
+[concepts.relations]
+same-as = ["llm-evaluation/gate", "document-parsing/gate"]
+close-to = ["data-governance/gate"]
+measured-from = ["paired-comparison"]
+
+[[concepts]]
+id = "context-spec"
+term = "context spec"
+definition = "A context spec is one versioned file that says which parts go into a prompt, at what budget and in what order."
+section = "the-final-context-spec"
+example = "final-spec-against-v0"

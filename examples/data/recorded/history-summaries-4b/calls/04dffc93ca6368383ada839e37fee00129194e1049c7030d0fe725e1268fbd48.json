@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 86,
+ "evaluated_tokens": 1967,
+ "finish_reason": "stop",
+ "item_id": "late-08",
+ "job_id": "history-summaries-4b/summary-write/late-08",
+ "key": "04dffc93ca6368383ada839e37fee00129194e1049c7030d0fe725e1268fbd48",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1967,
+ "reply": "Travel date: 2027-02-04  \nPassengers: 2  \nStations: Nettle Hythe to Marl Corner  \nTicket class: Standard or First (available options)  \nRailcard: Not held  \n\nNo information available on quiet carriages, step-free access, buffet services, or luggage rules for the specified lines. Please consult the official rail operator for detailed line-specific amenities and policies.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

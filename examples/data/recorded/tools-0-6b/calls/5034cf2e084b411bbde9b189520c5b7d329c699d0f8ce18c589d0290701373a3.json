@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 46,
+ "evaluated_tokens": 3801,
+ "finish_reason": "stop",
+ "item_id": "tools-0055",
+ "job_id": "tools-0-6b/mask-masked/tools-0055",
+ "key": "5034cf2e084b411bbde9b189520c5b7d329c699d0f8ce18c589d0290701373a3",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 3801,
+ "reply": "{\"name\": \"reserve_seat\", \"arguments\": {\"traveller_id\": \"t-00492\", \"booking_ref\": \"bk-654257\", \"seat_preference\": \"window\"}}",
+ "reused_tokens": 0,
+ "setting": "mask-masked",
+ "split": "dev"
+}

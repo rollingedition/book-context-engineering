@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 61,
+ "evaluated_tokens": 1091,
+ "finish_reason": "stop",
+ "item_id": "tools-0026",
+ "job_id": "tools-0-6b/near-miss-wording-2/tools-0026",
+ "key": "bed72e25f449ec234e8e2cf2a8fa50645841995d5491ccf0750e4ac3db44cf92",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1091,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2027-02-08\", \"destination\": \"st-030\", \"origin\": \"st-026\", \"passengers\": 6, \"railcard\": \"senior\"}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-2",
+ "split": "dev"
+}

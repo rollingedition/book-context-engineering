@@ -1,0 +1,92 @@
+[
+ {
+  "line": "Sallow",
+  "name": "Sallow Line",
+  "patterns": {
+   "day": "sallow-day",
+   "night": "sallow-night"
+  },
+  "stations": [
+   "st-001",
+   "st-002",
+   "st-003",
+   "st-004",
+   "st-005",
+   "st-006",
+   "st-007",
+   "st-008"
+  ]
+ },
+ {
+  "line": "Wrenhill",
+  "name": "Wrenhill Line",
+  "patterns": {
+   "day": "wrenhill-day",
+   "night": "wrenhill-night"
+  },
+  "stations": [
+   "st-009",
+   "st-010",
+   "st-011",
+   "st-012",
+   "st-013",
+   "st-014",
+   "st-015",
+   "st-016"
+  ]
+ },
+ {
+  "line": "Mardell",
+  "name": "Mardell Line",
+  "patterns": {
+   "day": "mardell-day",
+   "night": "mardell-night"
+  },
+  "stations": [
+   "st-017",
+   "st-018",
+   "st-019",
+   "st-020",
+   "st-021",
+   "st-022",
+   "st-023",
+   "st-024"
+  ]
+ },
+ {
+  "line": "Tollmere",
+  "name": "Tollmere Line",
+  "patterns": {
+   "day": "tollmere-day",
+   "night": "tollmere-night"
+  },
+  "stations": [
+   "st-025",
+   "st-026",
+   "st-027",
+   "st-028",
+   "st-029",
+   "st-030",
+   "st-031",
+   "st-032"
+  ]
+ },
+ {
+  "line": "Quennel",
+  "name": "Quennel Line",
+  "patterns": {
+   "day": "quennel-day",
+   "night": "quennel-night"
+  },
+  "stations": [
+   "st-033",
+   "st-034",
+   "st-035",
+   "st-036",
+   "st-037",
+   "st-038",
+   "st-039",
+   "st-040"
+  ]
+ }
+]

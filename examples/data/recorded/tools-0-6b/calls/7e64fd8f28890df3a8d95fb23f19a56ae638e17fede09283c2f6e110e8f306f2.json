@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 53,
+ "evaluated_tokens": 1042,
+ "finish_reason": "stop",
+ "item_id": "tools-0009",
+ "job_id": "tools-0-6b/near-miss-wording-1/tools-0009",
+ "key": "7e64fd8f28890df3a8d95fb23f19a56ae638e17fede09283c2f6e110e8f306f2",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1042,
+ "reply": "{\"name\": \"quote_season_ticket\", \"arguments\": {\"traveller_id\": \"t-00330\", \"origin\": \"st-025\", \"destination\": \"st-024\", \"months\": 12}}",
+ "reused_tokens": 0,
+ "setting": "near-miss-wording-1",
+ "split": "dev"
+}

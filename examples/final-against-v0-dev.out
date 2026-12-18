@@ -1,0 +1,7 @@
+pilot items: 40; history items skipped (no final-spec reply exists): 5
+items both cover: n = 35 (policy 25, tools 10); dev, not held-out
+final spec, tokens per call: median 1,552, largest 1,672
+v0, tokens per call: median 6,851, largest 13,044
+final spec, dev accuracy: 0.743 (95% interval 0.600 to 0.886; n = 35; recorded 4B; dev, not held-out)
+v0, dev accuracy: 0.400 (95% interval 0.257 to 0.571; n = 35; recorded 4B; dev, not held-out)
+final spec minus v0, accuracy: +0.343 (95% interval 0.171 to 0.514; n = 35 paired; recorded 4B; dev, not held-out)

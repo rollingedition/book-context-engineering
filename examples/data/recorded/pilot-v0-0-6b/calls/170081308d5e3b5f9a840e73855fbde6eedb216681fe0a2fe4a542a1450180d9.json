@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 25,
+ "evaluated_tokens": 9596,
+ "finish_reason": "stop",
+ "item_id": "tools-0068",
+ "job_id": "pilot-v0/tools-0068",
+ "key": "170081308d5e3b5f9a840e73855fbde6eedb216681fe0a2fe4a542a1450180d9",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 9596,
+ "reply": "{\"name\": \"request_refund\", \"arguments\": {\"booking_ref\": \"bk-514402\"}}",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

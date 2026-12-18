@@ -1,0 +1,5 @@
+0.6B cache record, recorded calls: 40 (20 cold, 20 warm), prompt tokens 59,952, reused 13,190, evaluated 46,762
+warm calls with a call before them in the arm, where the book's count equals the runtime's: 19 of 19
+first warm call, no call before it in the arm: book 0 tokens, runtime 659 tokens
+book's common-prefix total over the warm calls: 12,531 tokens
+runtime's reused total over the warm calls: 13,190 tokens

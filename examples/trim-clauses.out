@@ -1,0 +1,7 @@
+recall at 5, whole clauses: 0.775 (95% interval 0.600 to 0.925; n = 20; BM25, no model; dev, answerable)
+number answer in the sent text, whole clauses: 0.875 (95% interval 0.625 to 1.000; n = 8; BM25, no model; dev, number answers)
+prompt tokens, whole clauses, mean: 930
+recall at 5, extracted clauses: 0.775 (95% interval 0.600 to 0.925; n = 20; BM25, no model; dev, answerable)
+number answer in the sent text, extracted clauses: 0.875 (95% interval 0.625 to 1.000; n = 8; BM25, no model; dev, number answers)
+prompt tokens, extracted clauses, mean: 392
+number answer in the sent text, extracted minus whole: no difference this run can detect at n = 8: +0.000 (95% interval 0.000 to 0.000; n = 8 paired; BM25, no model; dev, number answers)

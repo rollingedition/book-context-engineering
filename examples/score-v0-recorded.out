@@ -1,0 +1,20 @@
+recorded 4B, v0, dev pilot, all kinds, correct out of 40: 18
+recorded 4B, v0, dev pilot, policy, correct out of 25: 14
+recorded 4B, v0, dev pilot, tools, correct out of 10: 0
+recorded 4B, v0, dev pilot, tools, right tool out of 10: 6
+recorded 4B, v0, dev pilot, tools, right arguments out of 10: 0
+tools-0026, station arguments: destination st-452 not real; origin st-101 not real
+tools-0040, station arguments: none given
+tools-0044, station arguments: none given
+tools-0051, station arguments: destination st-002 real; origin st-001 real
+tools-0057, station arguments: destination st-002 real; origin st-001 real
+tools-0058, station arguments: destination st-002 real; origin st-001 real
+tools-0068, station arguments: none given
+tools-0074, station arguments: destination st-452 not real; origin st-108 not real
+tools-0089, station arguments: none given
+tools-0112, station arguments: destination st-002 real; origin st-001 real
+tool items whose station arguments are all real station IDs: 4 of 10
+recorded 4B, v0, dev pilot, history, correct out of 5: 4
+answerable items: 27
+false declines: 4
+false answers: 0 of 3 unanswerable items

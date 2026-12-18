@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 742,
+ "finish_reason": "stop",
+ "item_id": "policy-0067",
+ "job_id": "instructions-0-6b/rule-first/policy-0067",
+ "key": "a09252f3584387bbbe19e12f9f26a2579e144a030350378e169c07b97e146db8",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 742,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "rule-first",
+ "split": "dev"
+}

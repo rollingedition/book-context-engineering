@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 51,
+ "evaluated_tokens": 1078,
+ "finish_reason": "stop",
+ "item_id": "policy-0105",
+ "job_id": "formats-0-6b/answer-first/policy-0105",
+ "key": "a7421a5a550c32758d77848bd52e087b5b1271c3b2f0b6427131b3a80760829f",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1078,
+ "reply": "{\n  \"answer\": 1,\n  \"reasoning\": \"The deadline for putting in a claim on the Tollmere Line is 24 hours after the late train. This is specified in tariff-2027-01.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

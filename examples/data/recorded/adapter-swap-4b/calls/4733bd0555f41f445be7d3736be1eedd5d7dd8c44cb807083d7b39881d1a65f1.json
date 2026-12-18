@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 16,
+ "evaluated_tokens": 1619,
+ "finish_reason": "stop",
+ "item_id": "policy-0033",
+ "job_id": "adapter-swap-4b-4733bd0555f4",
+ "key": "4733bd0555f41f445be7d3736be1eedd5d7dd8c44cb807083d7b39881d1a65f1",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1619,
+ "reply": "[[ ## answer ## ]]\nNOT IN TARIFF\n\n[[ ## completed ## ]]",
+ "reused_tokens": 0,
+ "setting": "chat",
+ "split": "dev"
+}

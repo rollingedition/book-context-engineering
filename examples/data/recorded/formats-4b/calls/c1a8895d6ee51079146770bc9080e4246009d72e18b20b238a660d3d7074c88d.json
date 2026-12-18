@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 8,
+ "evaluated_tokens": 889,
+ "finish_reason": "stop",
+ "item_id": "policy-0083",
+ "job_id": "formats-4b/grammar/policy-0083",
+ "key": "c1a8895d6ee51079146770bc9080e4246009d72e18b20b238a660d3d7074c88d",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 889,
+ "reply": "{\"answer\":\"15 per cent\"}",
+ "reused_tokens": 0,
+ "setting": "grammar",
+ "split": "dev"
+}

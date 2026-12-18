@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 10,
+ "evaluated_tokens": 2729,
+ "finish_reason": "stop",
+ "item_id": "policy-0062",
+ "job_id": "pilot-notools/policy-0062",
+ "key": "d907de218c21759854f84af84b0946cda44e7ed8a6ab2e3769d466239288ae6d",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2729,
+ "reply": "{\"name\": \"NOT IN TARIFF\"}",
+ "reused_tokens": 0,
+ "setting": "v0-notools",
+ "split": "dev"
+}

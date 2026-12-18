@@ -1,0 +1,16 @@
+v0 prompts over the pilot, smallest: 2,019 for policy-0119
+v0 prompts over the pilot, largest: 14,514 for history-0072
+items packed to 4,096 tokens: 40
+largest packed prompt, tokens: 4,093
+instructions and question kept, items: 40 of 40
+clauses kept: 821 of 1,236
+clauses dropped: 415
+conversation kept: 20 of 247
+conversation dropped: 227
+tools kept: 94 of 480
+tools dropped: 386
+items with no tool kept: 25 of 40
+items with a gold clause: 22
+v0 kept the gold clause, items: 20 of 22
+packed to 4,096, kept the gold clause, items: 17 of 22
+items whose gold clause the packing dropped: 3 items (policy-0028, policy-0159, policy-0176)

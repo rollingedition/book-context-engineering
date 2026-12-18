@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 11,
+ "evaluated_tokens": 872,
+ "finish_reason": "stop",
+ "item_id": "policy-0083",
+ "job_id": "instructions-0-6b/prose/policy-0083",
+ "key": "102f26a44221f30f67eb55a3fb858890107f64b5834a4c950f14dfd5d1ec19c3",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 872,
+ "reply": "yes, tariff-2027-07",
+ "reused_tokens": 0,
+ "setting": "prose",
+ "split": "dev"
+}

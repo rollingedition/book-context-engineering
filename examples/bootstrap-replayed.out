@@ -1,0 +1,6 @@
+bootstrap train items: 40 answerable policy items of the train split, in item-ID order
+Bootstrapped 1 full traces after 39 examples for up to 1 rounds, amounting to 40 attempts.
+demonstrations kept: 1 (at most 2; the 0.6B is below the floor, so this is a trace, not a claim)
+item IDs of the kept demonstrations: policy-0084
+calls answered from the recording: 40
+prompt tokens: 63,951

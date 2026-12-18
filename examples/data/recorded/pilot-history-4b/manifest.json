@@ -1,0 +1,53 @@
+{
+ "script": "recordings/queue.py",
+ "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+ "model_version": "a06e946bb6b655725eafa393f4a9745d460374c9",
+ "prompt_sha256": "ad85301cacc0cdf30b89e4718a8e842f49e5eb98eb96a548a574c5f46a4e891d",
+ "pins": {
+  "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+  "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "size": 2497281120,
+  "licence": "apache-2.0"
+ },
+ "thinking": "no thinking mode",
+ "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "vcpus": 4,
+ "threads": 4,
+ "llama_cpp": {
+  "llama_cpp_python": "0.3.38",
+  "system_info": "CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |"
+ },
+ "settings": {
+  "temperature": 0.0,
+  "top_k": 1,
+  "seed": 0,
+  "n_ctx": 32768,
+  "stop": [
+   "<|im_end|>"
+  ],
+  "max_tokens": {
+   "short": 32,
+   "json": 256
+  },
+  "reset_before_each_cold_call": true
+ },
+ "load_average_at_start_of_last_run": "4.00 4.00 4.01",
+ "data_manifest_sha256": "17380338e6a7e824dcc8a1a576baf8773b505ae718c40f0bd553376a4793ba87",
+ "jobs": 11,
+ "created": "2026-12-18",
+ "outputs": [
+  "calls/131d39a8720ef80b526a32cc9e157ed7a803cc96e0ac7cbbf3745d3823f165e8.json",
+  "calls/2369fbfbcaaa74bce15d00cffa704dadaeb36a7ba3b3becd58e5b3c4761d7580.json",
+  "calls/43359b951b243604ce63f39365d8f112f6c74dfaeacede918637159a34f9ae5c.json",
+  "calls/48fbb5477e4bdcf6ce2c53cc3642b31a506274ddf23e314c54183a6ebdc74f44.json",
+  "calls/718b0957e94176e22cab633c6fff78c9ddd66e0ddc48499e5b0481d6756efc77.json",
+  "calls/8d0dd73143c7c72abeeb5416d2c8d67bc8387c686d275cc4536e1232c8fdd9af.json",
+  "calls/ae2415ff1ec248b61e79ed9f93778d7aeed7740481a2caa0d6d1c4950132d500.json",
+  "calls/b06088efa3e3d208675b06e21eaa3a939f9a26c9ea36d674a10f6e5f26990566.json",
+  "calls/c94d2aa1c3890dc7918a7bac3ef4735b064beeec4cc03b14928b303a5ad44d3f.json",
+  "calls/d7776c43d61afc474877d82754d77ec02d18752ea8c0822fb71bcf9aba19b966.json",
+  "calls/ff9d1667b1a02a35983b147eda952438f71b78c45dc772eaea739f99cedfe22d.json"
+ ]
+}

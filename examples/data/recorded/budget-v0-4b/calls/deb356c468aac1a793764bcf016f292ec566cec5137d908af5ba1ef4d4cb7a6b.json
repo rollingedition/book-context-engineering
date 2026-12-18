@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 15,
+ "evaluated_tokens": 3995,
+ "finish_reason": "stop",
+ "item_id": "policy-0154",
+ "job_id": "budget-v0/policy-0154",
+ "key": "deb356c468aac1a793764bcf016f292ec566cec5137d908af5ba1ef4d4cb7a6b",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 3995,
+ "reply": "30 per cent is larger than 10 per cent. Yes.",
+ "reused_tokens": 0,
+ "setting": "v0-budget-4096",
+ "split": "dev"
+}

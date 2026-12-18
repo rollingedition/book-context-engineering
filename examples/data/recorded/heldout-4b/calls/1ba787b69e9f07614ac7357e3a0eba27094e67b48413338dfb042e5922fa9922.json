@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 1717,
+ "finish_reason": "stop",
+ "item_id": "policy-0193",
+ "job_id": "heldout-4b-1ba787b69e9f",
+ "key": "1ba787b69e9f07614ac7357e3a0eba27094e67b48413338dfb042e5922fa9922",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1717,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "hand-tuned",
+ "split": "held-out"
+}

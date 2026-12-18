@@ -1,0 +1,6 @@
+call A at 00:06:56: 1,530 tokens
+call B at 00:09:22: 1,365 tokens
+longest common prefix: 662 tokens
+share of call B reusable: 0.485
+first differing token: position 662, call A '1', call B '2'
+tokens after the prefix: call A 868, call B 703

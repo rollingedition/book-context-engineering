@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 4556,
+ "finish_reason": "length",
+ "item_id": "policy-0114",
+ "job_id": "pilot-v0/policy-0114",
+ "key": "585387ef968ed851024753ef978ec53bce6600f5e8ab10ba5eb599cf6021c6cb",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 4556,
+ "reply": "{\"name\": \"yes\", \"arguments\": {\"traveller_id\": \"t-12345\", \"date\": \"2027",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 723,
+ "finish_reason": "stop",
+ "item_id": "policy-0117",
+ "job_id": "cache-0-6b/on/policy-0117",
+ "key": "eeba60ca1990875d57f93c8856f61ac0b4ad0fddf86f5b56d0b77c14b363b96d",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1382,
+ "reply": "yes",
+ "reused_tokens": 659,
+ "setting": "cache-on",
+ "split": "dev"
+}

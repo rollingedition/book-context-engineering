@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 4,
+ "evaluated_tokens": 1066,
+ "finish_reason": "stop",
+ "item_id": "policy-0176",
+ "job_id": "passages-4b/stale-both/policy-0176",
+ "key": "1c235c10c468225afdb933bc628eb511a6d1e03ebe8e0e87be15dc5dd53d588d",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 1066,
+ "reply": "12.8",
+ "reused_tokens": 0,
+ "setting": "stale-both",
+ "split": "dev"
+}

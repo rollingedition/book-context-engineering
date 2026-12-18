@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 60,
+ "evaluated_tokens": 1680,
+ "finish_reason": "stop",
+ "item_id": "tools-0057",
+ "job_id": "tools-0-6b/count-6/tools-0057",
+ "key": "998f3c9fc9f76c9c811cc7cff0c22019f207f0582eb57b03cd727294fc60b6d8",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 1680,
+ "reply": "{\"name\": \"quote_fare\", \"arguments\": {\"date\": \"2023-04-01\", \"destination\": \"st-015\", \"origin\": \"st-004\", \"passengers\": 1, \"railcard\": \"none\"}}",
+ "reused_tokens": 0,
+ "setting": "count-6",
+ "split": "dev"
+}

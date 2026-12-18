@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 137,
+ "evaluated_tokens": 1945,
+ "finish_reason": "stop",
+ "item_id": "late-03",
+ "job_id": "history-summaries-4b/summary-write/late-03",
+ "key": "4237705c57128b9fc546283a4c1ccdc10ef0d7e6a06138ab97ecd45affbbdb94",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1945,
+ "reply": "For the journey from Heather Bend to Dunlin Quay on 2027-02-05 (1 passenger, no railcard):  \n- Step-free access: Available on most options (e.g., 07:01 departure has step-free access).  \n- Buffet: Not available on any line (Quennel, Tollmere, Sallow).  \n- Quiet carriage: Not specified for Mardell Line.  \n- Luggage rules: Not available for Wrenhill or Mardell Lines.  \n- First night service: Not applicable (Tollmere Line has no night service).  \n\nAll details are based on current line data.",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

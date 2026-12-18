@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 132,
+ "evaluated_tokens": 1966,
+ "finish_reason": "stop",
+ "item_id": "late-16",
+ "job_id": "history-summaries-4b/summary-write/late-16",
+ "key": "8059e91429c35611e16295ebca77fc0fd306462c4d0d9992e134c86fed11decf",
+ "kind": "history",
+ "max_tokens": 160,
+ "prompt_tokens": 1966,
+ "reply": "Travel date: 2027-02-04  \nPassengers: 1  \nRoute: Willow Staithe to Heather Bend (Sallow Line)  \nTicket class: Standard or First  \nRailcard: Senior railcard held  \nStep-free access: Not available at every stop (only on some services)  \nLuggage rules: Not specified for Sallow Line  \nNo buffet on Sallow, Quennel, or Tollmere Lines  \nFirst night service on Sallow Line: 22:00  \nFirst night service on Tollmere Line: 23:00  \nQuiet carriage: Not specified for Sallow Line",
+ "reused_tokens": 0,
+ "setting": "summary-write",
+ "split": "dev"
+}

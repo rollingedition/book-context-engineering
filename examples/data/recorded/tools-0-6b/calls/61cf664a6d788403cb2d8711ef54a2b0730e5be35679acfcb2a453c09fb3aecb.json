@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 24,
+ "evaluated_tokens": 6013,
+ "finish_reason": "stop",
+ "item_id": "tools-0089",
+ "job_id": "tools-0-6b/count-48/tools-0089",
+ "key": "61cf664a6d788403cb2d8711ef54a2b0730e5be35679acfcb2a453c09fb3aecb",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 6013,
+ "reply": "{\"name\": \"get_booking\", \"arguments\": {\"booking_ref\": \"bk-714695\"}}",
+ "reused_tokens": 0,
+ "setting": "count-48",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 813,
+ "finish_reason": "stop",
+ "item_id": "policy-0117",
+ "job_id": "passages-4b/top-5/policy-0117",
+ "key": "5c53b0d653691f9f12826dcd002edb44c2c3604bbc8a0def8fdec83e0ea373ce",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 813,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "top-5",
+ "split": "dev"
+}

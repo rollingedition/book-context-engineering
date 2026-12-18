@@ -1,0 +1,12 @@
+mean tokens in instructions, over 40 items: 140
+mean tokens in clauses, over 40 items: 5,127
+mean tokens in tools, over 40 items: 1,829
+mean tokens in conversation, over 40 items: 636
+mean tokens in question, over 40 items: 31
+mean tokens in template and joins, over 40 items: 52
+mean tokens in conversation, over 5 history items: 5,088
+part with the most tokens, on average: clauses 5,127
+recorded 4B, v0, dev pilot, policy, correct out of 25: 14
+recorded 4B, v0, dev pilot, tools, correct out of 10: 0
+recorded 4B, v0, dev pilot, history, correct out of 5: 4
+figure: figures/token-bill-and-accuracy.svg

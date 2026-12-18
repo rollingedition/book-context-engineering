@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 16,
+ "evaluated_tokens": 2686,
+ "finish_reason": "stop",
+ "item_id": "policy-0176",
+ "job_id": "pilot-topk/policy-0176",
+ "key": "b8047a20df82ec974a054d639dc269d0ce84a78fe7f89754353e368860cb4dd4",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2686,
+ "reply": "[12.8, tariff-2027-07]",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 65,
+ "evaluated_tokens": 793,
+ "finish_reason": "stop",
+ "item_id": "policy-0067",
+ "job_id": "formats-0-6b/answer-first/policy-0067",
+ "key": "308de1a13cf0898aa0503e5bd32fa960334cd1c85dbfbdcf698a42d5691b4bc6",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 793,
+ "reply": "{\n  \"answer\": 5.6,\n  \"reasoning\": \"The bicycle spaces on night services of the Tollmere Line is 3. Records of the journey details are kept where the request arrives before the cut-off. The customer service desk stores the number of passengers, once the ticket has been validated.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

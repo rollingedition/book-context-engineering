@@ -1,0 +1,9 @@
+inputs: context, question | output: answer
+instruction (chapter 3's prose, the one policy calls carry): You are the travel assistant for Ostrell Rail. Answer the traveller's ...
+dev subset: 20 answerable policy items of split dev, in item-ID order, n = 20
+context tokens over the dev subset: median 1359 largest 1483
+question tokens over the dev subset: largest 41
+metric: gold '4.50', reply '4.5' -> True (checked by hand: True)
+metric: gold '4.50', reply '45' -> False (checked by hand: False)
+metric: gold '4.50', reply 'I cannot say' -> False (checked by hand: False)
+metric checks passed: 3 of 3

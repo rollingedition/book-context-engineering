@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 13845,
+ "finish_reason": "length",
+ "item_id": "history-0081",
+ "job_id": "pilot-v0/history-0081",
+ "key": "5df3ae3d54675dd6bdaa6b90d1ce471f2fedec213ecce4f54ff102294630b3ec",
+ "kind": "history",
+ "max_tokens": 32,
+ "prompt_tokens": 13845,
+ "reply": "{\"date\":\"2027-02-04\",\"destination\":\"st-035\",\"options\":[{\"arrives\":\"10:32",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

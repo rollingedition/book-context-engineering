@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 32,
+ "evaluated_tokens": 2917,
+ "finish_reason": "length",
+ "item_id": "policy-0001",
+ "job_id": "pilot-topk/policy-0001",
+ "key": "75a265c67540b328cd40a0aa6f0af9c6a484c66a1cb4a6c78492804e47531787",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2917,
+ "reply": "{\"name\": \"quote_season_ticket\", \"arguments\": {\"destination\": \"st-2027-06-22\", \"months\": ",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

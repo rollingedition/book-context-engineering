@@ -1,0 +1,30 @@
+# Chapter offer-only-the-tools-needed's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.tool-list-tokens]
+say = "The code counts prompt tokens with the 4B's own tokenizer and chat template, and runs no model. It counts the station directory and the tool rule with no tools, the mean size of one tool definition, how many dev items need a station ID, and the whole prompt at six, twelve, 24 and 48 tools. The directory alone comes to {{out:tool-list-tokens:station directory alone}}, and the mean prompt grows from {{out:tool-list-tokens:6 tools, mean prompt}} at six tools to {{out:tool-list-tokens:48 tools, mean prompt}} at 48."
+
+[examples.choice-against-count]
+say = "The code scores the 0.6B at six, twelve, 24 and 48 tools, and the 4B at six and 24, on the same dev tool items. Each item's list at six and twelve tools holds its needed tool and leaves out its near-miss partner. The code prints tool selection and argument accuracy with their intervals, each difference from the six-tool arm, and the wrong picks by kind. Its first lines count how many items have the needed tool in the case's six-tool list, in v0's twelve-tool list and in chapter 1's pilot tool items, and how many have their partner listed at each count. Its last lines print the mean prompt each figure panel plots."
+
+[examples.near-miss-wordings]
+say = "The code takes the dev items that have a near-miss partner, and offers each one in a two-tool list, with the right tool and its partner. It runs two wordings of the same request, the request as drawn and the same arguments in another frame. It prints tool selection and argument accuracy for each wording, the paired difference of the second wording from the first, and the wrong picks of the first."
+
+[examples.retrieve-tools]
+say = "The code ranks each dev item's 48 tools by BM25 over their names and descriptions, and prints how often the needed tool is among the top one to eight. It chooses the smallest k that reaches the bar the example sets, and runs the 0.6B on the top k and on all 48 tools. It prints tool selection and argument accuracy for each arm, the paired differences, and the prompt tokens of each."
+
+[examples.mask-or-remove]
+say = "The code runs the 0.6B three ways on the same dev items: the 24 tools offered free, the same list with the tool name masked by a grammar to six allowed names, and only those six names with the rest removed. It prints tool selection and argument accuracy for each arm, the paired differences against the free arm, and the token where each removed prompt first differs from the full prompt."
+
+[examples.project-tool-results]
+say = "The code gives the 0.6B a journey search's result in full, and then projected to the fields the next step reads. It asks for a booking of one option in each form, and scores the booking's arguments. It prints each form's mean prompt tokens, its argument accuracy with the interval, and the paired difference between the two forms."
+
+[terms]
+"v0" = "v zero"
+"KV" = "K V"
+"<tool_response>" = "the tool response tag"
+"</tool_response>" = "the closing tool response tag"
+
+[words]

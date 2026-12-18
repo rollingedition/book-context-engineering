@@ -1,0 +1,5 @@
+accuracy, free: 0.600 (95% interval 0.400 to 0.800; n = 20; recorded 4B; dev, 20 items)
+accuracy, json: 0.600 (95% interval 0.400 to 0.800; n = 20; recorded 4B; dev, 20 items)
+accuracy, grammar: 0.600 (95% interval 0.350 to 0.800; n = 20; recorded 4B; dev, 20 items)
+accuracy, json minus free text: no difference this run can detect at n = 20: +0.000 (95% interval -0.150 to 0.150; n = 20 paired; recorded 4B; dev, 20 items)
+accuracy, grammar minus free text: no difference this run can detect at n = 20: +0.000 (95% interval -0.150 to 0.150; n = 20 paired; recorded 4B; dev, 20 items)

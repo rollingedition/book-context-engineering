@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 1,
+ "evaluated_tokens": 2943,
+ "finish_reason": "stop",
+ "item_id": "policy-0028",
+ "job_id": "pilot-topk/policy-0028",
+ "key": "5e4de9cd9810559e0be750d1321a4168497a0c60cc40df0132408e47c5b29f25",
+ "kind": "policy",
+ "max_tokens": 32,
+ "prompt_tokens": 2943,
+ "reply": "yes",
+ "reused_tokens": 0,
+ "setting": "top5",
+ "split": "dev"
+}

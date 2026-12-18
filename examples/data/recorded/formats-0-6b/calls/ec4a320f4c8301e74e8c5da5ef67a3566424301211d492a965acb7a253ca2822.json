@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 42,
+ "evaluated_tokens": 880,
+ "finish_reason": "stop",
+ "item_id": "policy-0097",
+ "job_id": "formats-0-6b/answer-first/policy-0097",
+ "key": "ec4a320f4c8301e74e8c5da5ef67a3566424301211d492a965acb7a253ca2822",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 880,
+ "reply": "{\n  \"answer\": 11.10,\n  \"reasoning\": \"The published figure for the delay on night services of the Sallow Line needed for compensation is 45 minutes.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

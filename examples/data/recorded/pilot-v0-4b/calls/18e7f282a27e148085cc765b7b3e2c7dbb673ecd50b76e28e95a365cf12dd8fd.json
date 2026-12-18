@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 5,
+ "evaluated_tokens": 5516,
+ "finish_reason": "stop",
+ "item_id": "tools-0089",
+ "job_id": "pilot-v0/tools-0089",
+ "key": "18e7f282a27e148085cc765b7b3e2c7dbb673ecd50b76e28e95a365cf12dd8fd",
+ "kind": "tools",
+ "max_tokens": 256,
+ "prompt_tokens": 5516,
+ "reply": "NOT IN TARIFF",
+ "reused_tokens": 0,
+ "setting": "v0",
+ "split": "dev"
+}

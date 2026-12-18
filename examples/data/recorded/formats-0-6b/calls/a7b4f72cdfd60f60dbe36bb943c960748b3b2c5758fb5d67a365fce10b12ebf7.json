@@ -1,0 +1,15 @@
+{
+ "completion_tokens": 45,
+ "evaluated_tokens": 1095,
+ "finish_reason": "stop",
+ "item_id": "policy-0042",
+ "job_id": "formats-0-6b/answer-first/policy-0042",
+ "key": "a7b4f72cdfd60f60dbe36bb943c960748b3b2c5758fb5d67a365fce10b12ebf7",
+ "kind": "policy",
+ "max_tokens": 256,
+ "prompt_tokens": 1095,
+ "reply": "{\n  \"answer\": 10.5,\n  \"reasoning\": \"The price of a 12-month season ticket on the Mardell Line is set at GBP 86.10.\"\n}",
+ "reused_tokens": 0,
+ "setting": "answer-first",
+ "split": "dev"
+}

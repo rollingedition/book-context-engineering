@@ -1,0 +1,40 @@
+# Chapter place-retrieved-passages's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.recall-at-k]
+say = "The code scores BM25's ranking of the same 20 dev items at the top one, three and five clauses. For each k it takes the share of each item's gold clauses that are in the top k, and averages that share over the items, with its interval. No model runs here."
+
+[examples.how-many-fit]
+say = "The code works out each model's passage budget, which is its recording window less the room for the reply and the prompt without passages, counted on that model's own tokenizer. It then counts how many of the top-ranked clauses fit, with the full prompt counted once against the window less the reply's room. The 4B's recording window is {{out:how-many-fit:4B recording window, tokens}} tokens, and the 0.6B's is {{out:how-many-fit:0.6B recording window, tokens}}. The windows are the book's recording settings, not the models' limits."
+
+[examples.top-k-sweep]
+say = "The code reads the recorded 4B's replies to the same 20 items when the prompt holds the top one, three and five clauses. It prints accuracy at each k with its interval, accuracy on the items where every gold clause is in the top k, the mean prompt length, and the paired differences against the top one. Accuracy at the top one is {{out:top-k-sweep:accuracy, top 1}}, and the difference at the top five is {{out:top-k-sweep:accuracy, top 5 minus top 1}}."
+
+[examples.gold-position-sweep]
+say = "The code reads the recorded 4B's replies to the same 20 items when the gold block sits first, in the middle or last, among whole filler clauses. Every prompt has a full length of {{out:gold-position-sweep:full prompt tokens at every position}} tokens. It prints accuracy for each place with its interval, and the paired differences: middle minus first, last minus first, and middle minus last. Accuracy with the gold block in the middle is {{out:gold-position-sweep:accuracy, gold middle}}."
+
+[examples.trim-clauses]
+say = "The code takes the top five clauses for each item, once whole and once cut to each clause's best sentence, with near-duplicates removed in both. It prints recall at five for each arm, which is the same in both arms by construction, and whether the gold answer's value is in the kept text for the items with a number answer, paired. It counts each prompt's tokens too. The mean prompt is {{out:trim-clauses:prompt tokens, extracted clauses, mean}} tokens against {{out:trim-clauses:prompt tokens, whole clauses, mean}} for whole clauses. No model reads the sentences here."
+
+[examples.whole-tariff-against-top-five]
+say = "The code reads the recorded 4B's replies with the whole tariff in the prompt, and with the top five clauses, on the same 20 items. The whole tariff is saved once as a prefix of {{out:whole-tariff-against-top-five:whole tariff prefix, tokens}} tokens, and the printout shows how many tokens each later call evaluates. It prints accuracy for both arms with the paired difference, and the evaluated counts for the calls after the first."
+
+[examples.stale-versions]
+say = "The code reads the recorded 4B's reply to the one dev item whose answer depends on an amendment, with both versions of its clause in the prompt. It prints the reply, the kind it is from a fixed set, and the answer of each version, then counts the reply as current, stale or other. The reply is the clause ID {{out:stale-versions:reply}}. One item is one case, so no rate is printed."
+
+[[tables]]
+section = "where-the-right-clause-sits"
+starts = "| Gold block placed |"
+say = "A table of the 4B's accuracy on the same 20 items, with one row for each place of the gold block: first, middle and last. Read down the column. The middle row is the lowest, and the first row is the highest, with each rate's interval and its subset given in the cell. The rates are the place's accuracy, not differences."
+
+[terms]
+"LLMLingua" = "L L M Lingua"
+"EMNLP" = "E M N L P"
+"SIGIR" = "S I G I R"
+"HoH" = "H O H"
+"TACL" = "T A C L"
+
+[words]
+"yes/no" = "yes or no"
