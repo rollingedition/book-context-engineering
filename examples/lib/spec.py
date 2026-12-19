@@ -10,7 +10,6 @@ from pathlib import Path
 from lib import cache, instructions, passages, tools
 from lib.passages import TOP_FIVE
 
-BOOK = Path(__file__).resolve().parents[2]
 SPEC_FILE = Path(__file__).resolve().parent.parent / "spec" / "context-spec.toml"  # examples/spec/
 
 

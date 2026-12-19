@@ -9,13 +9,11 @@ from __future__ import annotations
 
 import re
 from functools import lru_cache
-from pathlib import Path
 
 from lib import context, retrieval, score, stats  # lib first: threads and seeds are fixed before any library loads
 from lib.replay import Replay
 from lib.tokens import Tokens
 
-BOOK = Path(__file__).resolve().parents[2]
 CHAPTER = "place-retrieved-passages"
 ITEMS_LABEL = f"{CHAPTER}/items"            # the draw of the 20 dev items (whole-version answerable items)
 N_ITEMS = 20

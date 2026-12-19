@@ -11,8 +11,7 @@ import json
 import struct
 from pathlib import Path
 
-BOOK = Path(__file__).resolve().parents[2]
-RECORDED = BOOK / "examples" / "data" / "recorded"
+RECORDED = Path(__file__).resolve().parents[1] / "data" / "recorded"  # examples/data/: the examples run from their own folder
 
 
 class ReplayMiss(LookupError):
