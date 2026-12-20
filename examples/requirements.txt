@@ -187,7 +187,7 @@ tokenizers==0.23.3
     #   transformers
 tomlkit==0.15.3
     # via kernels
-torch==2.15.0+cpu
+torch==2.16.0
     # via -r requirements.in
 tqdm==4.70.2
     # via
