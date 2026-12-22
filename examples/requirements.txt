@@ -37,7 +37,7 @@ cycler==0.12.1
     # via matplotlib
 diskcache==5.6.4
     # via dspy
-dspy==3.5.0
+dspy==3.5.1
     # via -r requirements.in
 filelock==4.6.1
     # via
