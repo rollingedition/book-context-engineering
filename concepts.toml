@@ -15,6 +15,7 @@ example = "context-v0-token-bill"
 [concepts.relations]
 close-to = ["natural-language-processing/context"]
 contrasts-with = ["retrieval-augmented-generation/context"]
+prerequisite-of = ["context-rot", "context-spec"]
 
 [[concepts]]
 id = "gold-clause"
@@ -35,7 +36,7 @@ example = "context-v0-token-bill"
 
 [concepts.relations]
 contrasts-with = ["held-out"]
-close-to = ["model-evaluation/dev-split"]
+close-to = ["model-evaluation/dev-split", "artificial-intelligence/validation-split", "llm-evaluation/dev"]
 
 [[concepts]]
 id = "token-bill"
@@ -44,12 +45,18 @@ definition = "We call the count of each part of one prompt its token bill, and t
 section = "count-what-each-part-costs"
 example = "context-v0-token-bill"
 
+[concepts.relations]
+measured-from = ["context"]
+
 [[concepts]]
 id = "passage-header"
 term = "passage header"
 definition = "Each passage carries a passage header, the line `[ID, version, in force from date]`, which chapter 1 showed."
 section = "stale-and-current-versions"
 example = "stale-versions"
+
+[concepts.relations]
+part-of = ["context"]
 
 [[concepts]]
 id = "decline"
@@ -60,6 +67,7 @@ example = "score-v0-recorded"
 
 [concepts.relations]
 close-to = ["ai-agents/decline", "llm-evaluation/decline-phrase"]
+prerequisite-of = ["false-answer", "copied-value"]
 
 [[concepts]]
 id = "false-decline"
@@ -94,7 +102,7 @@ example = "tokens-by-hand"
 [concepts.relations]
 same-as = ["natural-language-processing/token", "large-language-models/token"]
 close-to = ["semantic-search/token"]
-prerequisite-of = ["token-budget"]
+prerequisite-of = ["token-budget", "token-bill", "tokenizer", "reusable-prefix"]
 
 [[concepts]]
 id = "tokenizer"
@@ -117,6 +125,7 @@ example = "template-overhead"
 
 [concepts.relations]
 same-as = ["large-language-models/chat-template"]
+prerequisite-of = ["context", "token-budget"]
 
 [[concepts]]
 id = "context-window"
@@ -136,9 +145,10 @@ section = "a-budget-belongs-to-a-model"
 example = "pack-to-budget"
 
 [concepts.relations]
-close-to = ["large-language-models/token-budget"]
+close-to = ["large-language-models/token-budget", "large-language-models/prompt-budget"]
 computed-from = ["context-window"]
 prerequisite-of = ["packing"]
+part-of = ["context-spec"]
 
 [[concepts]]
 id = "packing"
@@ -155,7 +165,7 @@ section = "intervals-over-items"
 example = "v0-with-interval"
 
 [concepts.relations]
-close-to = ["model-evaluation/bootstrap-interval"]
+close-to = ["model-evaluation/bootstrap-interval", "artificial-intelligence/percentile-bootstrap"]
 prerequisite-of = ["paired-comparison"]
 
 [[concepts]]
@@ -176,6 +186,10 @@ term = "shot"
 definition = "one solved question, a traveller's question about the tariff with the answer it should get, sent as an earlier turn of the conversation."
 section = "choose-the-examples"
 example = "shots-and-tokens"
+
+[concepts.relations]
+part-of = ["context"]
+prerequisite-of = ["in-context-learning"]
 
 [[concepts]]
 id = "in-context-learning"
@@ -241,6 +255,8 @@ example = "tool-list-tokens"
 
 [concepts.relations]
 close-to = ["ai-agents/tool-definition"]
+part-of = ["context"]
+prerequisite-of = ["mask", "near-miss"]
 
 [[concepts]]
 id = "station-directory"
@@ -248,6 +264,9 @@ term = "station directory"
 definition = "The station directory is one line per station with its ID, name and line."
 section = "offer-only-the-tools-needed"
 example = "tool-list-tokens"
+
+[concepts.relations]
+part-of = ["context"]
 
 [[concepts]]
 id = "tool-selection-accuracy"
@@ -278,6 +297,9 @@ definition = "A near-miss tool is the partner of the right tool: one of eleven p
 section = "near-miss-and-unrelated-tools"
 example = "near-miss-wordings"
 
+[concepts.relations]
+broader = ["ai-agents/tool"]
+
 [[concepts]]
 id = "grammar"
 term = "grammar"
@@ -287,7 +309,7 @@ example = "mask-or-remove"
 
 [concepts.relations]
 same-as = ["document-parsing/grammar"]
-prerequisite-of = ["mask"]
+prerequisite-of = ["mask", "document-parsing/constrained-decoding"]
 
 [[concepts]]
 id = "mask"
@@ -297,6 +319,9 @@ definition = "Masking leaves the tools in the prompt and restricts what the repl
 section = "masking-or-removing-a-tool"
 example = "mask-or-remove"
 
+[concepts.relations]
+broader = ["document-parsing/constrained-decoding"]
+
 # Chapter 7 keeps conversations and memory useful
 [[concepts]]
 id = "history-policy"
@@ -304,6 +329,9 @@ term = "history policy"
 definition = "history policies, which are rules for what each prompt sends of the conversation so far"
 section = "keep-conversations-and-memory-useful"
 example = "history-policies"
+
+[concepts.relations]
+part-of = ["context-spec"]
 
 [[concepts]]
 id = "structured-trip-state"
@@ -314,6 +342,7 @@ example = "history-policies"
 
 [concepts.relations]
 broader = ["history-policy"]
+contrasts-with = ["compaction"]
 
 [[concepts]]
 id = "compaction"
@@ -324,6 +353,7 @@ example = "history-policies"
 
 [concepts.relations]
 close-to = ["ai-agents/local-compaction"]
+broader = ["history-policy"]
 
 [[concepts]]
 id = "context-rot"
@@ -339,6 +369,9 @@ definition = "Memory is what outlives a conversation: facts that a traveller sta
 section = "what-memory-keeps"
 example = "memory-across-sessions"
 
+[concepts.relations]
+contrasts-with = ["ai-agents/notes"]
+
 # Chapter 8 asks for structured output
 [[concepts]]
 id = "validity"
@@ -346,6 +379,9 @@ term = "validity"
 definition = "Each form has a validity rate, which is how often a reply parses and has the form that was asked for"
 section = "ask-for-structured-output"
 example = "four-formats-validity"
+
+[concepts.relations]
+contrasts-with = ["model-evaluation/accuracy"]
 
 # Chapter 9 orders the context for the cache
 [[concepts]]
@@ -404,6 +440,9 @@ definition = "DSPy describes a language model pipeline as a program whose calls 
 section = "the-task-as-a-dspy-program"
 example = "program-and-metric"
 
+[concepts.relations]
+implemented-by = ["dspy"]
+
 [[concepts]]
 id = "signature"
 term = "signature"
@@ -413,6 +452,7 @@ example = "program-and-metric"
 
 [concepts.relations]
 part-of = ["dspy-program"]
+prerequisite-of = ["adapter"]
 
 [[concepts]]
 id = "adapter"
@@ -423,6 +463,7 @@ example = "adapter-swap"
 
 [concepts.relations]
 part-of = ["dspy-program"]
+implemented-by = ["dspy"]
 
 [[concepts]]
 id = "optimiser"
@@ -430,6 +471,9 @@ term = "optimiser"
 definition = "An optimiser needs a metric and some items. It searches for a better instruction or better examples, and it reports a gain on the items it searched."
 section = "optimise-the-prompt-with-dspy"
 example = "gepa-replayed"
+
+[concepts.relations]
+implemented-by = ["dspy"]
 
 [[concepts]]
 id = "held-out"
@@ -452,6 +496,7 @@ example = "final-against-hand-tuned-dev"
 same-as = ["llm-evaluation/gate", "document-parsing/gate"]
 close-to = ["data-governance/gate"]
 measured-from = ["paired-comparison"]
+narrower = ["llm-observability/regression-gate"]
 
 [[concepts]]
 id = "context-spec"
