@@ -8,7 +8,7 @@ A program can use only an answer it can parse, so you can ask a model for its an
 
 The travel assistant's answer doesn't stay in the chat window. The railway's code reads it. A scorer takes the value and compares it with the gold answer, and a program that stores a fare takes one field out of the reply. [Chapter 1](#where-the-first-version-breaks) showed how that goes wrong. The small model in chapter 1 sometimes opened a reply with a clause's header, its ID, version and date, where only the value belonged. The scorer marked those replies wrong.
 
-So this chapter fixes the answer's form. Each form has a validity rate, which is how often a reply parses and has the form that was asked for, and a cost, which is the schema the model reads on every call and the tokens each reply takes. Neither is accuracy. A reply can parse and still be wrong, and the chapter keeps the two questions apart.
+So this chapter fixes the answer's form, and measures each form's validity and its cost. Validity, for structured output from a language model, is how often its replies can be parsed and have the format that was asked for, such as JSON with the right fields. It says nothing about whether the content is right. The cost is the schema the model reads on every call and the tokens each reply takes. Accuracy is a separate question, because a reply can parse and still be wrong, and the chapter keeps it apart from both.
 
 ## Four output formats {#four-output-formats}
 

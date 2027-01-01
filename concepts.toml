@@ -20,7 +20,7 @@ prerequisite-of = ["context-rot", "context-spec"]
 [[concepts]]
 id = "gold-clause"
 term = "gold clause"
-definition = "An item's gold clauses are the clauses that its answer rests on."
+definition = "A gold clause is a clause of a document marked, in a test set, as holding the evidence for a question's right answer. Search is scored by whether it finds the gold clauses."
 section = "what-the-assistant-answers"
 example = "context-v0-token-bill"
 
@@ -30,7 +30,7 @@ prerequisite-of = ["recall-at-k"]
 [[concepts]]
 id = "dev-split"
 term = "dev split"
-definition = "Dev items are the ones a builder may read while choosing a context."
+definition = "A dev split, or validation split, is the part of a dataset used to compare versions and choose settings while a system is being built. It's kept apart from the training data and from the test split, which gives the final score."
 section = "what-the-assistant-answers"
 example = "context-v0-token-bill"
 
@@ -41,7 +41,7 @@ close-to = ["model-evaluation/dev-split", "artificial-intelligence/validation-sp
 [[concepts]]
 id = "token-bill"
 term = "token bill"
-definition = "We call the count of each part of one prompt its token bill, and the bill for the whole prompt is the sum of its parts."
+definition = "In this book, the token bill is the number of tokens that each part of a prompt takes up, such as the instructions, the tools and the conversation, together with their total."
 section = "count-what-each-part-costs"
 example = "context-v0-token-bill"
 
@@ -51,7 +51,7 @@ measured-from = ["context"]
 [[concepts]]
 id = "passage-header"
 term = "passage header"
-definition = "Each passage carries a passage header, the line `[ID, version, in force from date]`, which chapter 1 showed."
+definition = "A passage header is a short label at the start of each retrieved passage in a prompt, giving details such as its source, version and date. It lets a model cite the passage and tell current text from outdated text."
 section = "stale-and-current-versions"
 example = "stale-versions"
 
@@ -61,7 +61,7 @@ part-of = ["context"]
 [[concepts]]
 id = "decline"
 term = "decline"
-definition = "A decline is the fixed reply `NOT IN TARIFF`, and it is an answer like any other."
+definition = "A decline is a reply in which a system says it can't answer from what it has, instead of guessing. Also called abstention, it's the right result for a question its data doesn't cover."
 section = "score-the-answers"
 example = "score-v0-recorded"
 
@@ -72,7 +72,7 @@ prerequisite-of = ["false-answer", "copied-value"]
 [[concepts]]
 id = "false-decline"
 term = "false decline"
-definition = "A false decline is `NOT IN TARIFF` on an item the tariff does answer."
+definition = "A false decline, or false refusal, is a reply in which an assistant says it can't answer a question it should have answered. It's counted apart from false answers, because a change that makes one of them rarer often makes the other more common."
 section = "score-the-answers"
 example = "score-v0-recorded"
 
@@ -83,7 +83,7 @@ same-as = ["llm-evaluation/false-refusal"]
 [[concepts]]
 id = "false-answer"
 term = "false answer"
-definition = "A false answer is any reply but the decline on an item the tariff doesn't answer."
+definition = "A false answer is a reply that gives an answer when the system should have declined, because its sources don't contain one. The rate of false answers shows how often a system answers anyway instead of declining."
 section = "score-the-answers"
 example = "score-v0-recorded"
 
@@ -119,7 +119,7 @@ prerequisite-of = ["token-budget"]
 [[concepts]]
 id = "chat-template"
 term = "chat template"
-definition = "The chat template is the layout that a tuned model learned, with special tokens around each message, and its tokens count against the budget like any word of the text."
+definition = "A chat template is the text layout that a chat model was trained on: special tokens that mark where each system, user and assistant message begins and ends. Prompts that don't follow it tend to get worse replies."
 section = "overhead-from-the-chat-template"
 example = "template-overhead"
 
@@ -153,14 +153,14 @@ part-of = ["context-spec"]
 [[concepts]]
 id = "packing"
 term = "packing"
-definition = "Packing fills a budget by priority. The most important parts go in first, a part that would take the prompt over the budget is dropped whole, and no part is cut in half."
+definition = "In building a prompt, packing is choosing what goes in when not everything fits the token limit. The most important parts are added first, and a part that would go over the limit is left out whole."
 section = "pack-a-context-to-its-budget"
 example = "pack-to-budget"
 
 [[concepts]]
 id = "bootstrap-interval"
 term = "bootstrap interval"
-definition = "A bootstrap interval estimates the margin of a rate from the items you have."
+definition = "A bootstrap interval is a confidence interval found by resampling: draw many samples from your own data with replacement, recompute the score on each, and keep the middle 95%. It shows how much a score could move by chance, without a formula."
 section = "intervals-over-items"
 example = "v0-with-interval"
 
@@ -171,7 +171,7 @@ prerequisite-of = ["paired-comparison"]
 [[concepts]]
 id = "paired-comparison"
 term = "paired comparison"
-definition = "A paired comparison subtracts, item by item, the baseline's verdict from the variant's."
+definition = "A paired comparison scores two systems on the same items and works on the difference for each item, not on two separate averages. Both face the same items, the hard ones included, so a real difference between them is easier to see."
 section = "intervals-over-items"
 example = "v0-with-interval"
 
@@ -183,7 +183,7 @@ close-to = ["model-evaluation/paired-comparison", "llm-observability/paired-comp
 [[concepts]]
 id = "shot"
 term = "shot"
-definition = "one solved question, a traveller's question about the tariff with the answer it should get, sent as an earlier turn of the conversation."
+definition = "A shot is one worked example, an input with the output it should get, placed in a prompt to show a model how to do a task. A few-shot prompt has several; a zero-shot prompt has none."
 section = "choose-the-examples"
 example = "shots-and-tokens"
 
@@ -204,7 +204,7 @@ close-to = ["supervised-learning/in-context-learning"]
 [[concepts]]
 id = "copied-value"
 term = "copied value"
-definition = "A copied value is a reply that is wrong, is not a decline, and gives the same value as one of the arm's shots."
+definition = "In this book, a copied value is a wrong reply that repeats the value from one of the worked examples in the prompt instead of answering the question asked."
 section = "copied-values"
 example = "shot-form-counts"
 
@@ -214,7 +214,7 @@ measured-from = ["shot"]
 [[concepts]]
 id = "arm"
 term = "arm"
-definition = "An arm is one version of the prompt in a comparison, run on the same items as the others."
+definition = "An arm is one of the versions being compared in an experiment, such as the current version or a proposed change, together with the users or items that get it."
 section = "where-a-rule-goes"
 example = "decline-both-errors"
 
@@ -225,7 +225,7 @@ close-to = ["experimentation/arm"]
 [[concepts]]
 id = "bm25"
 term = "BM25"
-definition = "BM25 scores each clause by the words it shares with the question, giving rarer words more weight and long clauses less."
+definition = "BM25 is a scoring function for keyword search. It ranks documents by the query words they contain, giving rarer words more weight, counting each repeat of a word for less, and marking down long documents."
 section = "rank-the-clauses"
 example = "recall-at-k"
 
@@ -237,7 +237,7 @@ implemented-by = ["bm25s"]
 [[concepts]]
 id = "recall-at-k"
 term = "recall at k"
-definition = "Recall at k is the share of an item's gold clauses that are in the top k, averaged over items"
+definition = "Recall at k is the share of all the documents relevant to a query that appear in its first k results, usually averaged over queries. It measures how much was found, while precision at k measures how much of what came back is relevant."
 section = "rank-the-clauses"
 example = "recall-at-k"
 
@@ -261,7 +261,7 @@ prerequisite-of = ["mask", "near-miss"]
 [[concepts]]
 id = "station-directory"
 term = "station directory"
-definition = "The station directory is one line per station with its ID, name and line."
+definition = "In this book, the station directory is a list given to the model with one row for each station: its ID, its name and the railway line it is on."
 section = "offer-only-the-tools-needed"
 example = "tool-list-tokens"
 
@@ -282,7 +282,7 @@ same-as = ["ai-agents/tool-selection-accuracy"]
 [[concepts]]
 id = "argument-accuracy"
 term = "argument accuracy"
-definition = "Argument accuracy counts an item only when the right tool is named and its argument set matches the gold exactly, a stricter test than chapter 1's scorer."
+definition = "Argument accuracy is the share of test cases in which a model calls the right tool and passes it the right arguments. It's stricter than tool-selection accuracy, which checks only which tool was called."
 section = "tool-choice-as-the-list-grows"
 example = "choice-against-count"
 
@@ -293,7 +293,7 @@ contrasts-with = ["tool-selection-accuracy"]
 id = "near-miss"
 term = "near-miss tool"
 aliases = ["near-miss", "near-miss partner"]
-definition = "A near-miss tool is the partner of the right tool: one of eleven pairs we wrote down by hand because the two tools read alike, and a near-miss pick is a pick of that partner."
+definition = "A near-miss tool is one so like the right tool, in its name or description, that a model may pick it by mistake. A test set can include such pairs to see whether a model can tell similar tools apart."
 section = "near-miss-and-unrelated-tools"
 example = "near-miss-wordings"
 
@@ -315,7 +315,7 @@ prerequisite-of = ["mask", "document-parsing/constrained-decoding"]
 id = "mask"
 term = "masking"
 aliases = ["mask"]
-definition = "Masking leaves the tools in the prompt and restricts what the reply may name."
+definition = "Masking, in an agent, is keeping every tool's description in the prompt while stopping the model from choosing certain tools at a given step. The start of the prompt stays the same, so cached work on it can be reused."
 section = "masking-or-removing-a-tool"
 example = "mask-or-remove"
 
@@ -336,7 +336,7 @@ part-of = ["context-spec"]
 [[concepts]]
 id = "structured-trip-state"
 term = "structured trip state"
-definition = "The trip state policy sends a short record of the trip's fields and the question, with no transcript."
+definition = "In this book, the structured trip state is a short record of a trip's details, sent to the model with each question in place of the whole conversation."
 section = "how-the-policies-compare"
 example = "history-policies"
 
@@ -347,7 +347,7 @@ contrasts-with = ["compaction"]
 [[concepts]]
 id = "compaction"
 term = "compaction"
-definition = "A summary is a form of compaction, which replaces older turns with a shorter record of them."
+definition = "Compaction, in a language model application, is replacing the older part of a conversation with something shorter, such as a summary. It keeps the whole within the model's context window and makes each call cheaper."
 section = "how-the-policies-compare"
 example = "history-policies"
 
@@ -365,7 +365,7 @@ example = "history-probe"
 [[concepts]]
 id = "memory"
 term = "memory"
-definition = "Memory is what outlives a conversation: facts that a traveller stated in one session and that the assistant should read in the next."
+definition = "Memory, in an AI assistant, is information kept outside the model and carried from one conversation to the next, such as a user's stated preferences. The assistant saves it and adds the relevant parts to later prompts."
 section = "what-memory-keeps"
 example = "memory-across-sessions"
 
@@ -376,7 +376,7 @@ contrasts-with = ["ai-agents/notes"]
 [[concepts]]
 id = "validity"
 term = "validity"
-definition = "Each form has a validity rate, which is how often a reply parses and has the form that was asked for"
+definition = "Validity, for structured output from a language model, is how often its replies can be parsed and have the format that was asked for, such as JSON with the right fields. It says nothing about whether the content is right."
 section = "ask-for-structured-output"
 example = "four-formats-validity"
 
@@ -387,7 +387,7 @@ contrasts-with = ["model-evaluation/accuracy"]
 [[concepts]]
 id = "reusable-prefix"
 term = "reusable prefix"
-definition = "Two prompts share a reusable prefix up to their first differing token"
+definition = "A reusable prefix is the run of tokens at the start of two prompts that is identical in both. A model server can keep its work on that part in a cache, so the second prompt can cost less and its reply can start sooner."
 section = "order-context-for-the-cache"
 example = "common-prefix-by-hand"
 
@@ -404,7 +404,7 @@ example = "common-prefix-by-hand"
 [[concepts]]
 id = "prefill"
 term = "prefill"
-definition = "The work skipped is prefill, the processing of a prompt before the first new token."
+definition = "Prefill is the first phase of generating a reply, in which a language model processes the whole prompt before it writes the first new token. A long prompt makes prefill, and so the wait for that token, longer."
 section = "what-a-prefix-cache-reuses"
 example = "common-prefix-by-hand"
 
@@ -415,7 +415,7 @@ prerequisite-of = ["prefix-cache"]
 [[concepts]]
 id = "reused-share"
 term = "reused share"
-definition = "The book calls the reused tokens, summed over the calls it counts, divided by all the prompt tokens of those calls, the reused share."
+definition = "In this book, the reused share is the fraction of all the prompt tokens sent that a prefix cache can reuse from an earlier call instead of processing again."
 section = "what-a-prefix-cache-reuses"
 example = "layouts-compared"
 
@@ -446,7 +446,7 @@ implemented-by = ["dspy"]
 [[concepts]]
 id = "signature"
 term = "signature"
-definition = "A signature declares a module's inputs and outputs by name, and it carries the instruction as text."
+definition = "A signature, in the DSPy library, is a short declaration of what a language model call takes in and gives back, by name, with an instruction in plain text. DSPy builds the prompt from it, so the prompt can change without rewriting the program."
 section = "the-task-as-a-dspy-program"
 example = "program-and-metric"
 
@@ -457,7 +457,7 @@ prerequisite-of = ["adapter"]
 [[concepts]]
 id = "adapter"
 term = "adapter"
-definition = "An adapter sits between a DSPy signature and the model."
+definition = "An adapter, in the DSPy library, is the component that turns a signature, a declared set of inputs and outputs, into the prompt a model receives, then parses the reply back into those outputs."
 section = "adapters-and-library-updates"
 example = "adapter-swap"
 
@@ -468,7 +468,7 @@ implemented-by = ["dspy"]
 [[concepts]]
 id = "optimiser"
 term = "optimiser"
-definition = "An optimiser needs a metric and some items. It searches for a better instruction or better examples, and it reports a gain on the items it searched."
+definition = "An optimiser, for prompts, is a program that searches for better instructions or examples by trying versions and scoring each with a metric on a set of sample items. The gain it reports is on the items it searched, so it needs confirming on others."
 section = "optimise-the-prompt-with-dspy"
 example = "gepa-replayed"
 
@@ -478,7 +478,7 @@ implemented-by = ["dspy"]
 [[concepts]]
 id = "held-out"
 term = "held-out"
-definition = "Held-out items are kept out of every choice and read once, to report a result."
+definition = "A held-out set, also called a test split, is the part of a dataset kept out of training and every tuning decision, then scored once at the end. Because nothing was chosen on it, its score fairly estimates performance on new data."
 section = "what-the-assistant-answers"
 example = "final-spec-against-v0"
 
@@ -488,7 +488,7 @@ same-as = ["llm-evaluation/held-out", "model-evaluation/held-out-set", "document
 [[concepts]]
 id = "gate"
 term = "gate"
-definition = "A gate is a rule that stops a change from merging."
+definition = "A gate is an automated check that a change must pass before it can merge or be released. If the check fails, the change is blocked until someone fixes it or approves an exception."
 section = "a-gate-for-the-spec"
 example = "final-against-hand-tuned-dev"
 
