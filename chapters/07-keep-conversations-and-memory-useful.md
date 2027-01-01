@@ -41,7 +41,11 @@ Five conversations are a probe, not a measurement. The chapter reports the count
 
 [The probe](#recall-against-history-length) read a change that came early. This section moves the change late, after a summary has been written, and compares three history policies on the same conversations. In the probe, the new date appeared a mean of {{out:history-probe:new value after the change, string count, date items, mean at 4,096}} times after the change in its date conversations, and the new railcard appeared a mean of {{out:history-probe:new value after the change, string count, railcard items, mean at 4,096}} times after the change in its railcard conversations.
 
-Each policy trades a cost against a loss. The full policy sends the whole transcript and the question. It keeps every value, the current one included, but the newest value has to stand out among older ones. The running summary policy sends a summary and the question, with no transcript. The 4B writes the summary once, at a checkpoint of 2,048 tokens. A summary is a form of compaction, which replaces older turns with a shorter record of them. It is short, but lossy and dated: it holds what its writer kept when it was written, so a change after that moment is missing from it. The trip state policy sends a short record of the trip's fields and the question, with no transcript. It is the shortest, and it holds only the fields it names, so it holds a changed fact only when code has recorded that change.
+Each policy trades a cost against a loss. The full policy sends the whole transcript and the question. It keeps every value, the current one included, but the newest value has to stand out among older ones.
+
+The running summary policy is a form of compaction. Compaction, in a language model application, is replacing the older part of a conversation with something shorter, such as a summary. It keeps the whole within the model's context window and makes each call cheaper. In this policy the prompt holds the summary and the question, with no transcript at all, and the 4B writes the summary once, at a checkpoint of 2,048 tokens. A summary is short, but lossy and dated: it holds what its writer kept when it was written, so a change after that moment is missing from it.
+
+The trip state policy drops the transcript too, and keeps named fields instead of prose. In this book, the structured trip state is a short record of a trip's details, sent to the model with each question in place of the whole conversation. It is the shortest of the three, and it holds only the fields it names, so it holds a changed fact only when code has recorded that change.
 
 The traveller changes the fact after the checkpoint, and one chat exchange follows the change, before the question. All three policies answer the same 20 late dev conversations, and each difference is paired with the full policy.
 
@@ -79,7 +83,7 @@ This section measures one planted change per conversation. It does not count wha
 
 ## What memory keeps across sessions {#what-memory-keeps}
 
-Memory is what outlives a conversation: facts that a traveller stated in one session and that the assistant should read in the next. It is not the notes a harness keeps within one run. The store here holds three keys: the seat, the railcard and whether the traveller travels with a bicycle. In the second session, ten of the twenty dev travellers change the key their question names.
+Memory, in an AI assistant, is information kept outside the model and carried from one conversation to the next, such as a user's stated preferences. The assistant saves it and adds the relevant parts to later prompts. For the travel assistant, it is the facts that a traveller stated in one session and that the assistant should read in the next. It is not the notes a harness keeps within one run. The store here holds three keys: the seat, the railcard and whether the traveller travels with a bicycle. In the second session, ten of the twenty dev travellers change the key their question names.
 
 The store keeps one value for each key, the value written last, and the prompt holds one line per key. Each traveller's question names one key.
 
