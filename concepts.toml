@@ -8,7 +8,7 @@ context = "prompt-engineering"             # the context of every concept below 
 [[concepts]]
 id = "context"
 term = "context"
-definition = "A context is everything that the model reads on one call, from the system message to the question, rendered through its chat template."
+definition = "A context, for a language model, is everything that the model reads on one call: the instructions, the descriptions of its tools, the conversation so far, any documents added and the question. Beyond its training, that's all it has to answer from."
 section = "build-the-first-context"
 example = "context-v0-token-bill"
 
@@ -95,7 +95,7 @@ contrasts-with = ["false-decline"]
 [[concepts]]
 id = "token"
 term = "token"
-definition = "A token is the unit a model reads and writes: whatever its tokenizer cuts the text into."
+definition = "A token is the unit of text a language model reads and writes: a word, part of a word or a punctuation mark, as cut by the model's tokenizer. Model limits and prices are counted in tokens."
 section = "what-a-token-is"
 example = "tokens-by-hand"
 
@@ -107,7 +107,7 @@ prerequisite-of = ["token-budget", "token-bill", "tokenizer", "reusable-prefix"]
 [[concepts]]
 id = "tokenizer"
 term = "tokenizer"
-definition = "A tokenizer is the fixed procedure that cuts text into a model's tokens, and another model's tokenizer cuts the same text differently."
+definition = "A tokenizer is the fixed procedure that cuts text into tokens, the units a language model reads, and turns the model's output back into text. Models use different ones, so the same text can give different token counts."
 section = "count-with-the-pinned-tokenizer"
 example = "three-tokenizers"
 
@@ -130,7 +130,7 @@ prerequisite-of = ["context", "token-budget"]
 [[concepts]]
 id = "context-window"
 term = "context window"
-definition = "the context window is the most tokens a model can hold at once, prompt and answer together."
+definition = "A context window is the most text that a language model can work with at once, counted in tokens, with the prompt and the answer together. Anything that doesn't fit has to be shortened or left out."
 section = "a-budget-belongs-to-a-model"
 example = "how-many-fit"
 
@@ -140,7 +140,7 @@ same-as = ["search-and-recommendation/context-window"]
 [[concepts]]
 id = "token-budget"
 term = "token budget"
-definition = "A token budget is the most tokens one call's prompt may use for a given model, after a reserve is kept for the reply."
+definition = "A token budget is the most tokens that one model call's prompt may use, after leaving room for the reply. It keeps a prompt within the model's context window and its cost in check, and forces a choice about what to include."
 section = "a-budget-belongs-to-a-model"
 example = "pack-to-budget"
 
@@ -194,7 +194,7 @@ prerequisite-of = ["in-context-learning"]
 [[concepts]]
 id = "in-context-learning"
 term = "in-context learning"
-definition = "the model using examples in its prompt, with no training on them and no change to its weights."
+definition = "In-context learning is a model doing a task from examples placed in its input, with no training on them. Its weights don't change, so it lasts only while the examples are in the input."
 section = "shots-and-what-they-cost"
 example = "shot-form-counts"
 
@@ -249,7 +249,7 @@ same-as = ["search-and-recommendation/recall-at-k"]
 [[concepts]]
 id = "tool-definition"
 term = "tool definition"
-definition = "A tool definition is text in the prompt. The model reads its name, its description and its argument schema on every call, whether the request needs the tool or not, so the whole list is billed on every call."
+definition = "A tool definition is the text that tells a language model about a tool it can call: its name, what it does and which arguments it takes. It's sent with the prompt, so it uses tokens on every call."
 section = "what-a-tool-definition-costs"
 example = "tool-list-tokens"
 
@@ -272,7 +272,7 @@ part-of = ["context"]
 id = "tool-selection-accuracy"
 term = "tool-selection accuracy"
 aliases = ["tool selection"]
-definition = "Tool-selection accuracy, tool selection for short, is the share of items where the model names the right tool."
+definition = "Tool-selection accuracy is the share of test cases in which a model picks the right tool for the request. It doesn't say whether the arguments were right."
 section = "tool-choice-as-the-list-grows"
 example = "choice-against-count"
 
@@ -303,7 +303,7 @@ broader = ["ai-agents/tool"]
 [[concepts]]
 id = "grammar"
 term = "grammar"
-definition = "A grammar is a set of rules that the decoder follows, and it allows only the tokens that keep the reply inside the rules."
+definition = "A grammar, for a language model's output, is a set of rules for what a well-formed reply looks like, used to block each token that would break them, so that the reply keeps to a format such as JSON. It controls the form of the answer, not whether the answer is right."
 section = "masking-or-removing-a-tool"
 example = "mask-or-remove"
 
@@ -326,7 +326,7 @@ broader = ["document-parsing/constrained-decoding"]
 [[concepts]]
 id = "history-policy"
 term = "history policy"
-definition = "history policies, which are rules for what each prompt sends of the conversation so far"
+definition = "In this book, a history policy is a rule for how much of a conversation goes into each new prompt, such as all of it, a summary or a few facts. A language model sees only its prompt, so it can't use what the policy leaves out."
 section = "keep-conversations-and-memory-useful"
 example = "history-policies"
 
@@ -358,7 +358,7 @@ broader = ["history-policy"]
 [[concepts]]
 id = "context-rot"
 term = "context rot"
-definition = "Context rot is the fall in a model's accuracy as its input grows, on a task it otherwise does."
+definition = "Context rot is the drop in a language model's accuracy as its input gets longer, even when the task stays the same and the input fits the context window. A long prompt can get a worse answer than a short one with the same facts."
 section = "recall-against-history-length"
 example = "history-probe"
 
@@ -397,7 +397,7 @@ prerequisite-of = ["prefix-cache"]
 [[concepts]]
 id = "prefix-cache"
 term = "prefix cache"
-definition = "A prefix cache keeps the work that a model did on a prompt's start, so a later call whose prompt begins the same way can skip that work."
+definition = "A prefix cache is a store of the work that a language model did on the start of a prompt. A later call that starts with exactly the same tokens can reuse it while it's still stored, which cuts the wait and often the cost."
 section = "what-a-prefix-cache-reuses"
 example = "common-prefix-by-hand"
 
@@ -425,7 +425,7 @@ measured-from = ["prefix-cache"]
 [[concepts]]
 id = "cache-breaker"
 term = "cache breaker"
-definition = "A cache breaker is an edit that changes a prompt at a point before the parts that should be reused, so the reuse stops at that point."
+definition = "In this book, a cache breaker is an edit, such as a timestamp added at the top of a prompt, that stops a cache from reusing the model's work on the text after it. That text is processed again even though it hasn't changed."
 section = "what-breaks-a-prefix"
 example = "cache-breakers"
 
@@ -436,7 +436,7 @@ contrasts-with = ["reusable-prefix"]
 [[concepts]]
 id = "dspy-program"
 term = "DSPy program"
-definition = "DSPy describes a language model pipeline as a program whose calls to a model go through declared modules, and whose parameters a compiler can change to raise a metric"
+definition = "A DSPy program is Python code, written with the DSPy library, that calls a language model through declared modules instead of prompts assembled by hand. An optimiser can change the instructions and examples in those modules to raise the program's score on a chosen metric."
 section = "the-task-as-a-dspy-program"
 example = "program-and-metric"
 
@@ -501,6 +501,6 @@ narrower = ["llm-observability/regression-gate"]
 [[concepts]]
 id = "context-spec"
 term = "context spec"
-definition = "A context spec is one versioned file that says which parts go into a prompt, at what budget and in what order."
+definition = "In this book, a context spec is one versioned file that says which parts go into a language model's prompt, in what order and within what token limit."
 section = "the-final-context-spec"
 example = "final-spec-against-v0"
