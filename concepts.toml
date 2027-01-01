@@ -83,7 +83,7 @@ same-as = ["llm-evaluation/false-refusal"]
 [[concepts]]
 id = "false-answer"
 term = "false answer"
-definition = "A false answer is a reply that gives an answer when the system should have declined, because its sources don't contain one. The rate of false answers shows how often a system makes something up instead of declining."
+definition = "A false answer is a reply that gives an answer when the system should have declined, because its sources don't contain one. The rate of false answers shows how often a system answers anyway instead of declining."
 section = "score-the-answers"
 example = "score-v0-recorded"
 

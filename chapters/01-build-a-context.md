@@ -68,7 +68,7 @@ Some questions have no answer in the tariff, and the right reply says so. A decl
 
 An assistant that may decline can go wrong in two ways, and each is counted over its own denominator. A false decline, or false refusal, is a reply in which an assistant says it can't answer a question it should have answered. It's counted apart from false answers, because a change that makes one of them rarer often makes the other more common. Here a false decline is `NOT IN TARIFF` on an item the tariff does answer.
 
-The opposite error is an answer where there is none to give. A false answer is a reply that gives an answer when the system should have declined, because its sources don't contain one. The rate of false answers shows how often a system makes something up instead of declining. Here a false answer is any reply but the decline on an item the tariff doesn't answer.
+The opposite error is an answer where there is none to give. A false answer is a reply that gives an answer when the system should have declined, because its sources don't contain one. The rate of false answers shows how often a system answers anyway instead of declining. Here a false answer is any reply but the decline on an item the tariff doesn't answer.
 
 The replies come from a recording made earlier. The recorded 4B was run on each exact prompt that [v0](#build-the-first-context) sends, and the example looks each prompt up, so it reads the replies and runs no model.
 
