@@ -4,9 +4,9 @@ chapter_id: keep-conversations-and-memory-useful
 
 # Keep long conversations and memories useful
 
-A fact a traveller changes mid-conversation has to reach the model at its current value, and you can measure whether a model still gives it. You can compare three history policies, which are rules for what each prompt sends of the conversation so far: the whole transcript, a running summary and a structured trip state. You can compare them on recall and on prompt size. And you can decide how a memory store should handle a value that changes.
+A fact a traveller changes mid-conversation has to reach the model at its current value, and you can measure whether a model still gives it. You can compare three history policies, on recall and on prompt size: the whole transcript, a running summary and a structured trip state. And you can decide how a memory store should handle a value that changes.
 
-[Chapter 1](#where-the-first-version-breaks) sent the whole conversation with every prompt, and that choice has two costs. A conversation grows, so every prompt grows with it. And a fact the traveller changed has to be the one the model reads, among everything said after the change. The assistant must answer with the value the traveller holds now, and a long conversation puts that value among its own history.
+In this book, a history policy is a rule for how much of a conversation goes into each new prompt, such as all of it, a summary or a few facts. A language model sees only its prompt, so it can't use what the policy leaves out. [Chapter 1](#where-the-first-version-breaks) left nothing out. It sent the whole conversation with every prompt, and that choice has two costs. A conversation grows, so every prompt grows with it. And a fact the traveller changed has to be the one the model reads, among everything said after the change. The assistant must answer with the value the traveller holds now, and a long conversation puts that value among its own history.
 
 This chapter uses one model, the recorded 4B (Qwen3-4B-Instruct-2507). Every prompt in it is at or under 4,096 tokens, the ceiling this book sets for the 4B.
 
@@ -35,7 +35,9 @@ The same item was missed at both lengths: {{out:history-probe:missed at 4,096, b
 
 The first wording of the date question was ambiguous: the 4B read "now" as today's date and declined to give the travel date. The question was reworded once, before the measured run, and the chapter reports only that run.
 
-Five conversations are a probe, not a measurement. The chapter reports the counts only, as n = 5, and it claims nothing about a rate. Context rot is the fall in a model's accuracy as its input grows, on a task it otherwise does. Within the 4,096-token ceiling this book sets for the 4B, this case showed no context rot: no more items were missed at 4,096 than at 2,048. Longer histories were not tested on the 4B here. Chroma's *Context Rot* report, from Jul 2025, is a vendor study of 18 models that found performance varies with input length, even on simple tasks ([Chroma's Context Rot report](https://www.trychroma.com/research/context-rot)). That is what the report found. This book did not measure it.
+Five conversations are a probe, not a measurement. The chapter reports the counts only, as n = 5, and it claims nothing about a rate.
+
+The effect that the probe looked for has been measured elsewhere. Context rot is the drop in a language model's accuracy as its input gets longer, even when the task stays the same and the input fits the context window. A long prompt can get a worse answer than a short one with the same facts. Within the 4,096-token ceiling this book sets for the 4B, this case showed no context rot: no more items were missed at 4,096 than at 2,048. Longer histories were not tested on the 4B here. Chroma's *Context Rot* report, from Jul 2025, is a vendor study of 18 models that found performance varies with input length, even on simple tasks ([Chroma's Context Rot report](https://www.trychroma.com/research/context-rot)). That is what the report found. This book did not measure it.
 
 ## How the policies compare {#how-the-policies-compare}
 

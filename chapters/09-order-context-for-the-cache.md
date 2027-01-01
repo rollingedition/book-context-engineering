@@ -12,7 +12,7 @@ This chapter lays out the hand-tuned spec, the choices that chapters 3 to 8 made
 
 ## What a prefix cache reuses {#what-a-prefix-cache-reuses}
 
-A prefix cache keeps the work that a model did on a prompt's start, so a later call whose prompt begins the same way can skip that work. What the later call skips is part of its prefill. Prefill is the first phase of generating a reply, in which a language model processes the whole prompt before it writes the first new token. A long prompt makes prefill, and so the wait for that token, longer. With a cache, only the tokens after the reused part go through it.
+A prefix cache is a store of the work that a language model did on the start of a prompt. A later call that starts with exactly the same tokens can reuse it while it's still stored, which cuts the wait and often the cost. What the later call skips is part of its prefill. Prefill is the first phase of generating a reply, in which a language model processes the whole prompt before it writes the first new token. A long prompt makes prefill, and so the wait for that token, longer. With a cache, only the tokens after the reused part go through it.
 
 The reused part is the longest common prefix of two prompts, counted in tokens: every token from the start up to the first place where the two differ. Tokens after that point are processed again, however alike the rest looks. On the book's runtime the reused part is exactly that prefix. A vendor's cache reuses at most that much, because it caches only up to a marked block or from a minimum length, as the vendor rules below set out.
 
@@ -50,7 +50,7 @@ Read the output call by call. Each line gives the tokens a call reuses from the 
 
 ## What breaks a prefix {#what-breaks-a-prefix}
 
-A cache hit needs the prefix to match, so any edit near the start of a prompt ends the reuse there. A cache breaker is an edit that changes a prompt at a point before the parts that should be reused, so the reuse stops at that point. This case has four edits to watch: a timestamp near the top, a traveller ID near the top, a reordered tool list and a removed tool. [Example: cache-breakers](../examples/cache-breakers.py) makes each edit to one tool request, in the `stable-first` layout, and prints how much of the prefix survives.
+A cache hit needs the prefix to match, so any edit near the start of a prompt ends the reuse there. In this book, a cache breaker is an edit, such as a timestamp added at the top of a prompt, that stops a cache from reusing the model's work on the text after it. That text is processed again even though it hasn't changed. This case has four edits to watch: a timestamp near the top, a traveller ID near the top, a reordered tool list and a removed tool. [Example: cache-breakers](../examples/cache-breakers.py) makes each edit to one tool request, in the `stable-first` layout, and prints how much of the prefix survives.
 
 [Example: cache-breakers](../examples/cache-breakers.py)
 

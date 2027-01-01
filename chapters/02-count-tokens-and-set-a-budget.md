@@ -12,7 +12,7 @@ The travel assistant answers from Ostrell Rail's tariff, and every token of the 
 
 ## What a token is, by hand {#what-a-token-is}
 
-A token is the unit a model reads and writes: whatever its [tokenizer](#count-with-the-pinned-tokenizer) cuts the text into. A reader's first guess is that a token is a word. The guess holds for short, common words and fails for almost everything else. Each tokenizer cuts text into pieces, most of them learned from a large body of text, so a common word stays whole, while a rare word, a name or an ID comes apart into several pieces. Many tokenizers are built with byte-pair encoding, which Sennrich, Haddow and Birch introduced in 2016 for machine translation ([the paper](https://arxiv.org/abs/1508.07909)), and which encodes a rare or unknown word as a sequence of the units it learned.
+A token is the unit of text a language model reads and writes: a word, part of a word or a punctuation mark, as cut by the model's [tokenizer](#count-with-the-pinned-tokenizer). Model limits and prices are counted in tokens. A reader's first guess is that a token is a word. The guess holds for short, common words and fails for almost everything else. Each tokenizer cuts text into pieces, most of them learned from a large body of text, so a common word stays whole, while a rare word, a name or an ID comes apart into several pieces. Many tokenizers are built with byte-pair encoding, which Sennrich, Haddow and Birch introduced in 2016 for machine translation ([the paper](https://arxiv.org/abs/1508.07909)), and which encodes a rare or unknown word as a sequence of the units it learned.
 
 To see the cut on something from the case, take one sentence that a traveller might send, with a traveller ID in it. Count its words the way a person would, by spaces, and then look at the pinned tokenizer's own pieces for the same sentence:
 
@@ -24,7 +24,7 @@ A token count belongs to a tokenizer and a text, never to a word count. Every co
 
 ## Count with the pinned tokenizer {#count-with-the-pinned-tokenizer}
 
-A tokenizer is the fixed procedure that cuts text into a model's tokens, and another model's tokenizer cuts the same text differently. A count of a prompt is therefore the count of the whole prompt under the tokenizer of the model that reads it, with the [chat template](#overhead-from-the-chat-template) around the text. Each model family has its own tokenizer. The two recorded Qwen3 models, the 4B and the 0.6B (Qwen3-0.6B, [chapter 1](#score-the-answers)), share one tokenizer and differ in template. The pinned tokenizer files are the original models' own files, so the count can be reproduced.
+A tokenizer is the fixed procedure that cuts text into tokens, the units a language model reads, and turns the model's output back into text. Models use different ones, so the same text can give different token counts. A count of a prompt is therefore the count of the whole prompt under the tokenizer of the model that reads it, with the [chat template](#overhead-from-the-chat-template) around the text. Each model family has its own, so the two recorded Qwen3 models, the 4B and the 0.6B (Qwen3-0.6B, [chapter 1](#score-the-answers)), share one tokenizer and differ in template. The pinned tokenizer files are the original models' own files, so the count can be reproduced.
 
 A count made in code is still a claim about what the runtime will charge, and the recorded replies let you test it. Each recorded reply carries the runtime's own count of its prompt, as `prompt_tokens`. To test the count, the next script rebuilds the prompts of the recorded runs it lists, counts each one with the model's tokenizer and template, and compares the count with the runtime's figure for the same call:
 
@@ -61,7 +61,9 @@ One template difference depends on a setting and not on a message. With the reco
 
 ## A budget belongs to a model {#a-budget-belongs-to-a-model}
 
-Two models can read the same words and cut them differently, so the number of tokens a text costs depends on the model that reads it. A token budget is the most tokens one call's prompt may use for a given model, after a reserve is kept for the reply. It is tied to that model because the context window is: the context window is the most tokens a model can hold at once, prompt and answer together. A budget set as a token count is therefore a budget for one tokenizer.
+Two models can read the same words and cut them differently, so the number of tokens a text costs depends on the model that reads it. The limit on those tokens belongs to the model too. A context window is the most text that a language model can work with at once, counted in tokens, with the prompt and the answer together. Anything that doesn't fit has to be shortened or left out.
+
+A budget is a limit that you set inside that one. A token budget is the most tokens that one model call's prompt may use, after leaving room for the reply. It keeps a prompt within the model's context window and its cost in check, and forces a choice about what to include. Both the count and the window belong to one model, so a budget set as a token count is a budget for one tokenizer.
 
 Here one text, the travel assistant's instructions, is counted under three tokenizers: Qwen3's, which both recorded Qwen3 models use, SmolLM2's and Phi-4-mini's.
 
